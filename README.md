@@ -90,20 +90,30 @@ The scorer has no fixed claim limit. The model must accommodate the image, text 
 
 ## Examples and validation
 
-[The 59 cases](examples/cases.jsonl) cover ten original, fictional maps. Each row has an ID, an image path relative to the file, the candidate description, the three loss pairs, flags, the expected rating and a note. Direct ratings use null loss pairs. For a blind run send **only the image and description**. The targets illustrate the rubric and are not independent human judgments.
+[The 60 cases](examples/cases.jsonl) cover ten original, fictional maps. Each row has an ID, an image path relative to the file, the candidate description, the three loss pairs, flags, the expected rating and a note. Direct ratings use null loss pairs. For a blind run send **only the image and description**. The targets illustrate the rubric and are not independent human judgments.
 
-| Map and case IDs | What to check | Recorded tool call |
-|---|---|---|
-| [Alder County choropleth](examples/districts.png) · D01–D12 | Rates versus counts, missing data, class limits and the long pair | [D02](examples/audit-D02.json), [D11](examples/audit-D11.json), [D12](examples/audit-D12.json) |
-| [Walking map](examples/walk.png) · W01–W15 | Travel direction, landmark, optional road names, repetition and fluency. W11–W15 reproduce Table 1. | [W02](examples/audit-W02.json), [W11](examples/audit-W11.json), [W12](examples/audit-W12.json), [W13](examples/audit-W13.json), [W14](examples/audit-W14.json), [W15](examples/audit-W15.json) |
-| [Mere Island land cover](examples/landcover.png) · L01–L04 | Forest in the west and cropland in the east are categories without rank. | [L03](examples/audit-L03.json) |
-| [Library visits](examples/symbols.png) · V01–V04 | West End’s circle has twice Central’s diameter and four times its count. | [V03](examples/audit-V03.json) |
-| [Ferry flows](examples/flows.png) · F01–F04 | Width gives passenger volume. The largest flow runs from Northbay to Haven. | [F03](examples/audit-F03.json) |
-| [Fell Range topography](examples/terrain.png) · T01–T04 | Summit heights, the 50 m contour interval and steep descent to Fox Pass | [T03](examples/audit-T03.json) |
-| [Linden Metro schematic](examples/subway.png) · S01–S04 | Union is the only interchange. The crossing between Gardens and Quay has no transfer. | [S03](examples/audit-S03.json) |
-| [Glenford panels](examples/panels.png) · P01–P04 | Oak’s shade is unchanged, but the percentage interval rises between 2010 and 2020. | [P03](examples/audit-P03.json) |
-| [Bellwick Harbour, 1796](examples/historical.png) · H01–H04 | The historical-style reconstruction uses fathoms for depths and yards for horizontal distances. | [H03](examples/audit-H03.json) |
-| [Alder Bank excavation](examples/archaeology.png) · A01–A04 | Distinguish excavated stonework from an inferred corner and unexcavated ground. | [A03](examples/audit-A03.json) |
+Each map has a **standalone description** in [examples/descriptions](examples/descriptions). The text files reproduce the corresponding JSONL descriptions without scores or notes. The longer accounts specify the layout, labels, symbol encodings, positions, units and scale where visible. Use them to redraw the main features and relationships, then compare the result with the original. Coordinates and dimensions estimated from the image are approximate.
+
+The [Linden Metro diagram](examples/subway.png) isolates network topology on a plain background. [S02](examples/descriptions/S02.txt) gives the full station order along each line and distinguishes an interchange from an unconnected crossing. Station spacing and orientation have no geographic interpretation. For a different task, [A02](examples/descriptions/A02.txt) gives trench boundaries, wall openings and finds in a local metre grid. [P02](examples/descriptions/P02.txt) records both sets of class limits and the district assignments for each year.
+
+Compare the concise directions in W11 with the full description in W16. Both earn 5 under the same four-item route checklist. The added claims in W16 still require support. To replay the detailed case and check every quotation, run
+
+~~~sh
+python3 check_audit.py examples/audit-W16.json --text examples/descriptions/W16.txt --details
+~~~
+
+| Map and case IDs | What to check | Standalone text | Recorded tool calls |
+|---|---|---|---|
+| [Alder County choropleth](examples/districts.png) · D01–D12 | Rates versus counts, missing data, class limits and the long pair | [D12](examples/descriptions/D12.txt) | [D02](examples/audit-D02.json), [D11](examples/audit-D11.json), [D12](examples/audit-D12.json) |
+| [Walking map](examples/walk.png) · W01–W16 | Travel direction, landmark, optional road names, repetition and fluency. W11–W15 reproduce Table 1. | [W16](examples/descriptions/W16.txt) | [W02](examples/audit-W02.json), [W11](examples/audit-W11.json), [W12](examples/audit-W12.json), [W13](examples/audit-W13.json), [W14](examples/audit-W14.json), [W15](examples/audit-W15.json), [W16](examples/audit-W16.json) |
+| [Mere Island land cover](examples/landcover.png) · L01–L04 | Forest in the west and cropland in the east are categories without rank. | [L02](examples/descriptions/L02.txt) | [L02](examples/audit-L02.json), [L03](examples/audit-L03.json) |
+| [Library visits](examples/symbols.png) · V01–V04 | West End’s circle has twice Central’s diameter and four times its count. | [V02](examples/descriptions/V02.txt) | [V02](examples/audit-V02.json), [V03](examples/audit-V03.json) |
+| [Ferry flows](examples/flows.png) · F01–F04 | Width gives passenger volume. The largest flow runs from Northbay to Haven. | [F02](examples/descriptions/F02.txt) | [F02](examples/audit-F02.json), [F03](examples/audit-F03.json) |
+| [Fell Range topography](examples/terrain.png) · T01–T04 | Summit heights, the 50 m contour interval and steep descent to Fox Pass | [T02](examples/descriptions/T02.txt) | [T02](examples/audit-T02.json), [T03](examples/audit-T03.json) |
+| [Linden Metro schematic](examples/subway.png) · S01–S04 | Line A and Line B share only Union. The crossing between Gardens and Quay has no transfer. | [S02](examples/descriptions/S02.txt) | [S02](examples/audit-S02.json), [S03](examples/audit-S03.json) |
+| [Glenford panels](examples/panels.png) · P01–P04 | Oak’s shade is unchanged, but the percentage interval rises between 2010 and 2020. | [P02](examples/descriptions/P02.txt) | [P02](examples/audit-P02.json), [P03](examples/audit-P03.json) |
+| [Bellwick Harbour, 1796](examples/historical.png) · H01–H04 | The historical-style reconstruction uses fathoms for depths and yards for horizontal distances. | [H02](examples/descriptions/H02.txt) | [H02](examples/audit-H02.json), [H03](examples/audit-H03.json) |
+| [Alder Bank excavation](examples/archaeology.png) · A01–A04 | Distinguish excavated stonework from an inferred corner and unexcavated ground. | [A02](examples/descriptions/A02.txt) | [A02](examples/audit-A02.json), [A03](examples/audit-A03.json) |
 
 The saved records expose evidence used in scoring without relying on private reasoning traces. Python checks links, spans, weights, arithmetic and exact duplicate claims. A reviewer still needs to check symbol interpretation, semantic duplication, completeness of extraction and the choice of task. Inspect evidence even when two scores agree.
 

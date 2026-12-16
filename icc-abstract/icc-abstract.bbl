@@ -20,27 +20,6 @@ Banarescu, L., Bonial, C., Cai, S., Georgescu, M., Griffitt, K., Hermjakob, U.,
 \newblock In: \emph{7th Linguistic Annotation Workshop and Interoperability
   with Discourse}, pp.~178--186.
 
-\bibitem[Buckley and Kimerling, 2021]{read}
-Buckley, A.~R. and Kimerling, A.~J., 2021.
-\newblock {{\href{https://gistbok-ltb.ucgis.org/current/concept/CV-06-021}{Map
-  Reading}}}.
-\newblock {\em GIS\&T Body of Knowledge}.
-
-\bibitem[Go{\l}{\k{e}}biowska et al., 2021]{types}
-Go{\l}{\k{e}}biowska, I., Korycka-Skorupa, J. and S{\l}omska-Przech, K., 2021.
-\newblock
-  {{\href{https://gistbok-ltb.ucgis.org/current/concept/CV-04-011}{Common
-  Thematic Map Types}}}.
-\newblock {\em GIS\&T Body of Knowledge}.
-
-\bibitem[Jing et al., 2024]{faith}
-Jing, L., Li, R., Chen, Y. and Du, X., 2024.
-\newblock
-  {{\href{https://aclanthology.org/2024.findings-emnlp.290/}{FaithScore:
-  Fine-grained Evaluations of Hallucinations in Large Vision-Language
-  Models}}}.
-\newblock In: \emph{Findings of ACL: EMNLP}, pp.~5042--5063.
-
 \bibitem[Johnson et al., 2015]{scene}
 Johnson, J., Krishna, R., Stark, M., Li, L.-J., Shamma, D.~A., Bernstein, M.~S.
   and Fei-Fei, L., 2015.
@@ -49,20 +28,6 @@ Johnson, J., Krishna, R., Stark, M., Li, L.-J., Shamma, D.~A., Bernstein, M.~S.
   Retrieval Using Scene Graphs}}}.
 \newblock In: \emph{CVPR}, pp.~3668--3678.
 
-\bibitem[Kasai et al., 2022]{thumb}
-Kasai, J., Sakaguchi, K., Dunagan, L., Morrison, J., {Le Bras}, R., Choi, Y.
-  and Smith, N.~A., 2022.
-\newblock {{\href{https://aclanthology.org/2022.naacl-main.254/}{Transparent
-  Human Evaluation for Image Captioning}}}.
-\newblock In: \emph{NAACL-HLT}, pp.~3464--3478.
-
-\bibitem[Mukhopadhyay et al., 2025]{mapwise}
-Mukhopadhyay, S., Rajgaria, A., Khatiwada, P., Shrivastava, M., Roth, D. and
-  Gupta, V., 2025.
-\newblock {{\href{https://aclanthology.org/2025.naacl-long.473/}{MAPWise:
-  Evaluating Vision-Language Models for Advanced Map Queries}}}.
-\newblock In: \emph{NAACL-HLT}, pp.~9348--9378.
-
 \bibitem[Ormeling, 2014]{ormeling}
 Ormeling, F., 2014.
 \newblock
@@ -70,19 +35,6 @@ Ormeling, F., 2014.
   Maps}}}.
 \newblock In: \emph{The World of Maps}, International Cartographic Association,
   chapter~6.
-
-\bibitem[{Penn State}, n.d.]{penn}
-{Penn State}, n.d.
-\newblock
-  {{\href{https://www.ems.psu.edu/accessibility/map-meaning-accessibility-spatial-design}{From
-  Map to Meaning: Accessibility in Spatial Design}}}.
-\newblock College of Earth and Mineral Sciences.
-
-\bibitem[Rock, 2024]{analysis}
-Rock, A.~E., 2024.
-\newblock {{\href{https://gistbok-ltb.ucgis.org/current/concept/CV-06-023}{Map
-  Analysis}}}.
-\newblock {\em GIS\&T Body of Knowledge}.
 
 \bibitem[Zheng et al., 2023]{zheng}
 Zheng, L., Chiang, W.-L., Sheng, Y., Zhuang, S., Wu, Z., Zhuang, Y., Lin, Z.,

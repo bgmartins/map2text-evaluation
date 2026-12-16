@@ -1,0 +1,11 @@
+In 2024, Alder County’s western districts had higher unemployment rates than its eastern districts. The county is divided into six districts in two rows of three. White lines separate neighboring districts, while a solid outline marks the county boundary. The north arrow above the legend points to the top of the page.
+
+The legend on the right groups rates into three bands, each four percentage points wide. The swatches progress from light teal at the top to dark teal as rates increase. Each band includes its lower limit and excludes its upper limit. A separate symbol at the bottom marks districts without data.
+
+Pine occupies the northwest corner of the county. Its unemployment rate was at least 12%. Oak, directly south of Pine, falls in the 12% to under 16% band. These two districts share the darkest shade, and their names appear in white.
+
+In the northeast, Elm shares a boundary with Ash to its south. Both districts are pale teal, indicating rates from 4% to under 8%. The map leaves open whether the two rates were identical.
+
+Birch lies between Pine and Elm along the northern edge. Shown in medium teal, it is the only district in the 8% to under 12% band. Birch’s unemployment rate exceeded Elm’s by less than eight percentage points.
+
+Cedar lies directly below Birch, between Oak and Ash. It is the only district without a reported unemployment rate. Thin diagonal stripes cover Cedar, and the words “No data” appear below its name.

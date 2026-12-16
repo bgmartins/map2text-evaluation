@@ -1,0 +1,1502 @@
+{
+  "purpose": "Describe the crossings and settlements shown in the reconstruction of Bellwick Harbour in 1796.",
+  "map": [
+    {
+      "id": "M1",
+      "triple": ["Reconstruction", "depicts", "Bellwick Harbour"],
+      "qualifiers": {"year": 1796, "setting": "fictional"},
+      "anchor": "Upper left title and date, plus the reconstruction notice below the frame",
+      "importance": "essential"
+    },
+    {
+      "id": "M2",
+      "triple": ["Ferry", "connects", "Bellwick and Salt End"],
+      "qualifiers": {},
+      "anchor": "Red dashes between the quay at Bellwick and the landing at Salt End match the ferry passage in the key",
+      "importance": "essential"
+    },
+    {
+      "id": "M3",
+      "triple": ["Bellwick", "lies on", "north bank"],
+      "qualifiers": {},
+      "anchor": "Bellwick label above the quay and north at the top of the compass rose",
+      "importance": "secondary"
+    },
+    {
+      "id": "M4",
+      "triple": ["Salt End", "lies on", "south bank"],
+      "qualifiers": {},
+      "anchor": "Salt End label below the ferry landing and north at the top of the compass rose",
+      "importance": "secondary"
+    },
+    {
+      "id": "M5",
+      "triple": ["Stone Bridge", "crosses", "River Lume"],
+      "qualifiers": {},
+      "anchor": "Stone Bridge label points to the solid crossing on the left of the plan by the River Lume label",
+      "importance": "secondary"
+    },
+    {
+      "id": "M6",
+      "triple": ["Stone Bridge", "lies west of", "ferry"],
+      "qualifiers": {},
+      "anchor": "Compass rose and bridge to the left of the red dashed crossing",
+      "importance": "secondary"
+    },
+    {
+      "id": "M7",
+      "triple": ["Depths", "are given in", "fathoms"],
+      "qualifiers": {},
+      "anchor": "Lower left key pairs the numbers 3 and 5 with “Depth in fathoms”",
+      "importance": "context"
+    },
+    {
+      "id": "M8",
+      "triple": ["Title cartouche", "occupies", "upper left"],
+      "qualifiers": {},
+      "anchor": "Ornamented box above the road to Alden",
+      "importance": "context"
+    },
+    {
+      "id": "M9",
+      "triple": ["Title", "reads", "A Plan of Bellwick Harbour and the lower River Lume"],
+      "qualifiers": {},
+      "anchor": "Serif lettering including Bellwick in large capitals",
+      "importance": "context"
+    },
+    {
+      "id": "M10",
+      "triple": ["Date", "appears in", "red below the title"],
+      "qualifiers": {},
+      "anchor": "1796 between two short rules at the foot of the cartouche",
+      "importance": "context"
+    },
+    {
+      "id": "M11",
+      "triple": ["Reconstruction notice", "sits beneath", "map frame"],
+      "qualifiers": {},
+      "anchor": "Italic line centred along the bottom margin",
+      "importance": "context"
+    },
+    {
+      "id": "M12",
+      "triple": ["Map frame", "uses", "alternating dark and light blocks"],
+      "qualifiers": {},
+      "anchor": "Narrow divided band inside the outer rules on all four sides",
+      "importance": "context"
+    },
+    {
+      "id": "M13",
+      "triple": ["Sheet", "has", "landscape format"],
+      "qualifiers": {},
+      "anchor": "Horizontal edges much longer than vertical edges",
+      "importance": "context"
+    },
+    {
+      "id": "M14",
+      "triple": ["Sheet", "has", "parchment colour"],
+      "qualifiers": {},
+      "anchor": "Warm buff margins and title background",
+      "importance": "context"
+    },
+    {
+      "id": "M15",
+      "triple": ["Compass rose", "lies in", "lower right"],
+      "qualifiers": {},
+      "anchor": "Star and circles offshore southeast of Fox Isle",
+      "importance": "context"
+    },
+    {
+      "id": "M16",
+      "triple": ["Compass rose", "has", "sixteen points"],
+      "qualifiers": {},
+      "anchor": "Four long cardinal rays, four diagonal rays and eight shorter rays",
+      "importance": "context"
+    },
+    {
+      "id": "M17",
+      "triple": ["North", "points", "up"],
+      "qualifiers": {},
+      "anchor": "N above the longest vertical ray",
+      "importance": "context"
+    },
+    {
+      "id": "M18",
+      "triple": ["East", "points", "right"],
+      "qualifiers": {},
+      "anchor": "E beside the rightward ray",
+      "importance": "context"
+    },
+    {
+      "id": "M19",
+      "triple": ["Water", "is shaded", "pale blue-green"],
+      "qualifiers": {},
+      "anchor": "Wash behind the River Lume and Bellwick Harbour labels",
+      "importance": "context"
+    },
+    {
+      "id": "M20",
+      "triple": ["River Lume", "meets", "left edge just above halfway"],
+      "qualifiers": {},
+      "anchor": "Water between about two fifths and halfway down the west border",
+      "importance": "context"
+    },
+    {
+      "id": "M21",
+      "triple": ["River Lume", "bends", "southeast"],
+      "qualifiers": {},
+      "anchor": "Channel curves down and right beyond Stone Bridge",
+      "importance": "context"
+    },
+    {
+      "id": "M22",
+      "triple": ["River Lume", "widens into", "Bellwick Harbour"],
+      "qualifiers": {},
+      "anchor": "Diverging banks between the bridge and the two ferry landings",
+      "importance": "context"
+    },
+    {
+      "id": "M23",
+      "triple": ["Parallel lines", "follow", "both banks"],
+      "qualifiers": {},
+      "anchor": "Series of fine curved lines just offshore on both sides of the channel",
+      "importance": "context"
+    },
+    {
+      "id": "M24",
+      "triple": ["Stone Bridge", "lies about", "one quarter of the sheet width from the left"],
+      "qualifiers": {},
+      "anchor": "Narrow span under the road junction near the left quarter mark",
+      "importance": "context"
+    },
+    {
+      "id": "M25",
+      "triple": ["Stone Bridge", "runs", "north to south"],
+      "qualifiers": {},
+      "anchor": "Nearly vertical crossing below the north bank road and compass N",
+      "importance": "context"
+    },
+    {
+      "id": "M26",
+      "triple": ["Ferry passage", "uses", "vertical red dashes"],
+      "qualifiers": {},
+      "anchor": "Red dashes between the landing stages match the second key entry",
+      "importance": "context"
+    },
+    {
+      "id": "M27",
+      "triple": ["Ferry route", "bears", "Ferry label"],
+      "qualifiers": {},
+      "anchor": "Italic lettering beside the dashed passage",
+      "importance": "context"
+    },
+    {
+      "id": "M28",
+      "triple": ["Bellwick quay", "has", "three projecting piers"],
+      "qualifiers": {},
+      "anchor": "Three barred projections from the waterfront beside the Quay label",
+      "importance": "context"
+    },
+    {
+      "id": "M29",
+      "triple": ["Bellwick quay", "has", "straight waterfront"],
+      "qualifiers": {},
+      "anchor": "Long horizontal edge below the town",
+      "importance": "context"
+    },
+    {
+      "id": "M30",
+      "triple": ["Ferry passage", "links", "middle pier and opposite landing"],
+      "qualifiers": {},
+      "anchor": "Dashes run between the central pier and single short stage at Salt End",
+      "importance": "context"
+    },
+    {
+      "id": "M31",
+      "triple": ["Ferry crossing", "measures", "about 350 yards"],
+      "qualifiers": {"measurement": "between the tips of the landing stages", "precision": "approximate"},
+      "anchor": "Pier ends are about seven tenths of the 500-yard scale bar apart",
+      "importance": "context"
+    },
+    {
+      "id": "M32",
+      "triple": ["Ferry", "lies near", "horizontal centre of sheet"],
+      "qualifiers": {},
+      "anchor": "Ferry line almost directly below the middle of the frame",
+      "importance": "context"
+    },
+    {
+      "id": "M33",
+      "triple": ["Bank-to-bank width at ferry", "exceeds twice", "bank-to-bank width at Stone Bridge"],
+      "qualifiers": {},
+      "anchor": "The gap between banks is about a third of the scale bar at the bridge and over four fifths at the ferry",
+      "importance": "context"
+    },
+    {
+      "id": "M34",
+      "triple": ["Bellwick buildings", "form", "rows of brick-red rectangles"],
+      "qualifiers": {},
+      "anchor": "Reddish narrow blocks outlined in brown below BELLWICK",
+      "importance": "context"
+    },
+    {
+      "id": "M35",
+      "triple": ["Bellwick streets", "form", "grid behind quay"],
+      "qualifiers": {},
+      "anchor": "Horizontal roads and cross streets between rectangular blocks",
+      "importance": "context"
+    },
+    {
+      "id": "M36",
+      "triple": ["Dark spire", "appears near", "north edge of street grid"],
+      "qualifiers": {},
+      "anchor": "Spire just below the Bellwick name",
+      "importance": "context"
+    },
+    {
+      "id": "M37",
+      "triple": ["Second dark spire", "appears near", "east edge of street grid"],
+      "qualifiers": {},
+      "anchor": "Spire where the coastal road leaves town",
+      "importance": "context"
+    },
+    {
+      "id": "M38",
+      "triple": ["West road from Bellwick", "passes north of", "Mill Field"],
+      "qualifiers": {},
+      "anchor": "Road above Mill Field between Bellwick and the bridge",
+      "importance": "context"
+    },
+    {
+      "id": "M39",
+      "triple": ["West road from Bellwick", "meets", "north approach to Stone Bridge"],
+      "qualifiers": {},
+      "anchor": "Road leading north from Stone Bridge ends at west road",
+      "importance": "context"
+    },
+    {
+      "id": "M40",
+      "triple": ["West road", "continues towards", "To Alden"],
+      "qualifiers": {},
+      "anchor": "To Alden in italics beneath the upper left cartouche",
+      "importance": "context"
+    },
+    {
+      "id": "M41",
+      "triple": ["Northern road", "leads towards", "Dale"],
+      "qualifiers": {},
+      "anchor": "Road forks north of Bellwick beside Dale and the dark spire",
+      "importance": "context"
+    },
+    {
+      "id": "M42",
+      "triple": ["High Down", "lies west of", "Dale road"],
+      "qualifiers": {},
+      "anchor": "High Down in the hachured oval left of the northern road",
+      "importance": "context"
+    },
+    {
+      "id": "M43",
+      "triple": ["King’s Wood", "lies east of", "Dale road"],
+      "qualifiers": {},
+      "anchor": "Green stand carrying the King’s Wood label to the right of Dale",
+      "importance": "context"
+    },
+    {
+      "id": "M44",
+      "triple": ["Road east of Bellwick", "forks south of", "Ewe Hill"],
+      "qualifiers": {},
+      "anchor": "Y junction immediately below Ewe Hill",
+      "importance": "context"
+    },
+    {
+      "id": "M45",
+      "triple": ["Southeastern branch", "ends at", "tower on Beacon Point"],
+      "qualifiers": {},
+      "anchor": "Road slopes down to a tower symbol at the tip of the headland below Beacon Point",
+      "importance": "context"
+    },
+    {
+      "id": "M46",
+      "triple": ["Hills", "are shown by", "radiating hachures"],
+      "qualifiers": {},
+      "anchor": "Short strokes surrounding High Down and Ewe Hill",
+      "importance": "context"
+    },
+    {
+      "id": "M47",
+      "triple": ["Trees", "appear as", "small green clusters"],
+      "qualifiers": {},
+      "anchor": "Tree symbols in King’s Wood and southwest of the bridge",
+      "importance": "context"
+    },
+    {
+      "id": "M48",
+      "triple": ["Fields", "form", "buff and olive patchwork"],
+      "qualifiers": {},
+      "anchor": "Irregular ochre and yellow-green parcels around Mill Field and West Lane",
+      "importance": "context"
+    },
+    {
+      "id": "M49",
+      "triple": ["West Lane", "runs southeast from", "junction south of Stone Bridge"],
+      "qualifiers": {},
+      "anchor": "Diagonal lane labelled West Lane east of the explanation box",
+      "importance": "context"
+    },
+    {
+      "id": "M50",
+      "triple": ["South bank road", "passes", "The Grange"],
+      "qualifiers": {},
+      "anchor": "Road along the bank above The Grange west of Salt End",
+      "importance": "context"
+    },
+    {
+      "id": "M51",
+      "triple": ["South bank road", "reaches", "Salt End"],
+      "qualifiers": {},
+      "anchor": "Road below the shore meets the spur from the southern landing",
+      "importance": "context"
+    },
+    {
+      "id": "M52",
+      "triple": ["Salt End", "has fewer mapped buildings than", "Bellwick"],
+      "qualifiers": {},
+      "anchor": "Short rows around Salt End compared with the larger town grid across the water",
+      "importance": "context"
+    },
+    {
+      "id": "M53",
+      "triple": ["Salt End spire", "stands east of", "southern ferry landing"],
+      "qualifiers": {},
+      "anchor": "Pointed dark symbol with a cross to the right of the south landing",
+      "importance": "context"
+    },
+    {
+      "id": "M54",
+      "triple": ["Road from Salt End", "skirts", "north flank of South Down"],
+      "qualifiers": {},
+      "anchor": "Road just above the hachures of South Down",
+      "importance": "context"
+    },
+    {
+      "id": "M55",
+      "triple": ["Road from Salt End", "curves east past", "Ness Farm"],
+      "qualifiers": {},
+      "anchor": "Eastward road above Ness Farm extends onto the tapering southern headland",
+      "importance": "context"
+    },
+    {
+      "id": "M56",
+      "triple": ["Bellwick Harbour label", "appears in", "large italic type"],
+      "qualifiers": {},
+      "anchor": "Large dark slanted water label above Fox Isle",
+      "importance": "context"
+    },
+    {
+      "id": "M57",
+      "triple": ["Bellwick Harbour label", "lies above", "Fox Isle"],
+      "qualifiers": {},
+      "anchor": "Water label immediately north of the island",
+      "importance": "context"
+    },
+    {
+      "id": "M58",
+      "triple": ["Fox Isle", "is", "elongated"],
+      "qualifiers": {},
+      "anchor": "Long low outline aligned approximately east–west",
+      "importance": "context"
+    },
+    {
+      "id": "M59",
+      "triple": ["Fox Isle", "bears", "hachures"],
+      "qualifiers": {},
+      "anchor": "Short strokes surrounding the Fox Isle name",
+      "importance": "context"
+    },
+    {
+      "id": "M60",
+      "triple": ["Fox Isle", "lies east of", "ferry"],
+      "qualifiers": {},
+      "anchor": "Island to the right of the vertical red crossing",
+      "importance": "context"
+    },
+    {
+      "id": "M61",
+      "triple": ["Fox Isle", "lies roughly midway between", "north and south shores"],
+      "qualifiers": {},
+      "anchor": "At the centre of Fox Isle the water gaps above and below it have similar widths",
+      "importance": "context"
+    },
+    {
+      "id": "M62",
+      "triple": ["Fox Isle", "has", "water on both sides"],
+      "qualifiers": {},
+      "anchor": "Separate channels north and south of the island",
+      "importance": "context"
+    },
+    {
+      "id": "M63",
+      "triple": ["Pair of small islets", "lies", "off Fox Isle"],
+      "qualifiers": {},
+      "anchor": "Two small closed outlines just beyond Fox Isle on the right",
+      "importance": "context"
+    },
+    {
+      "id": "M64",
+      "triple": ["Pair of small islets", "lies", "off Beacon Point"],
+      "qualifiers": {},
+      "anchor": "Two small outlines southeast of the tower",
+      "importance": "context"
+    },
+    {
+      "id": "M65",
+      "triple": ["Pair of small islets", "lies", "off southern headland"],
+      "qualifiers": {},
+      "anchor": "Two small outlines in the water above the Ness Farm headland",
+      "importance": "context"
+    },
+    {
+      "id": "M66",
+      "triple": ["Framed Explanation", "sits in", "lower left"],
+      "qualifiers": {},
+      "anchor": "Ornamented key below Stone Bridge",
+      "importance": "context"
+    },
+    {
+      "id": "M67",
+      "triple": ["Carriage road", "uses", "two fine parallel lines"],
+      "qualifiers": {},
+      "anchor": "First row in Explanation",
+      "importance": "context"
+    },
+    {
+      "id": "M68",
+      "triple": ["Ferry key entry", "reads", "Ferry passage"],
+      "qualifiers": {},
+      "anchor": "Second row in Explanation",
+      "importance": "context"
+    },
+    {
+      "id": "M69",
+      "triple": ["Depth key", "uses as examples", "3 and 5"],
+      "qualifiers": {},
+      "anchor": "Two italic numerals at the left of the last row",
+      "importance": "context"
+    },
+    {
+      "id": "M70",
+      "triple": ["Scale bar", "has", "four alternating dark and light divisions"],
+      "qualifiers": {},
+      "anchor": "Four equal blocks at the bottom of Explanation",
+      "importance": "context"
+    },
+    {
+      "id": "M71",
+      "triple": ["Scale bar", "uses", "yards"],
+      "qualifiers": {},
+      "anchor": "Yards below the central 250",
+      "importance": "context"
+    },
+    {
+      "id": "M72",
+      "triple": ["Scale bar left end", "is marked", "0"],
+      "qualifiers": {},
+      "anchor": "Number under the left end of the scale bar",
+      "importance": "context"
+    },
+    {
+      "id": "M73",
+      "triple": ["Scale bar middle", "is marked", "250"],
+      "qualifiers": {},
+      "anchor": "Number under the middle of the scale bar",
+      "importance": "context"
+    },
+    {
+      "id": "M74",
+      "triple": ["Scale bar right end", "is marked", "500"],
+      "qualifiers": {},
+      "anchor": "Number under the right end of the scale bar",
+      "importance": "context"
+    },
+    {
+      "id": "M75",
+      "triple": ["Soundings west of Stone Bridge", "read", "2"],
+      "qualifiers": {"unit": "fathoms"},
+      "anchor": "Two 2s on either side of the River Lume label",
+      "importance": "context"
+    },
+    {
+      "id": "M76",
+      "triple": ["Soundings on first bend east of bridge", "read", "3"],
+      "qualifiers": {"unit": "fathoms"},
+      "anchor": "Cluster of 3s curving southeast from Stone Bridge",
+      "importance": "context"
+    },
+    {
+      "id": "M77",
+      "triple": ["Soundings near quay", "include", "2"],
+      "qualifiers": {"unit": "fathoms"},
+      "anchor": "Twos just offshore beneath and to either side of the quay",
+      "importance": "context"
+    },
+    {
+      "id": "M78",
+      "triple": ["Soundings farther offshore from quay", "include", "3"],
+      "qualifiers": {"unit": "fathoms"},
+      "anchor": "Threes below the quay, west of the ferry",
+      "importance": "context"
+    },
+    {
+      "id": "M79",
+      "triple": ["Soundings between ferry and Fox Isle", "include", "4"],
+      "qualifiers": {"unit": "fathoms"},
+      "anchor": "Two 4s east of the red passage and west of the island",
+      "importance": "context"
+    },
+    {
+      "id": "M80",
+      "triple": ["Soundings south of Fox Isle", "include", "3"],
+      "qualifiers": {"unit": "fathoms"},
+      "anchor": "Three above the 4 southwest of the island",
+      "importance": "context"
+    },
+    {
+      "id": "M81",
+      "triple": ["Soundings south of Fox Isle", "include", "4"],
+      "qualifiers": {"unit": "fathoms"},
+      "anchor": "Four just north of the curved southern shoreline",
+      "importance": "context"
+    },
+    {
+      "id": "M82",
+      "triple": ["Soundings south of Fox Isle", "include", "5"],
+      "qualifiers": {"unit": "fathoms"},
+      "anchor": "Five southeast of Fox Isle’s centre",
+      "importance": "context"
+    },
+    {
+      "id": "M83",
+      "triple": ["Soundings south of Fox Isle", "include", "6"],
+      "qualifiers": {"unit": "fathoms"},
+      "anchor": "Six below the eastern tip of Fox Isle",
+      "importance": "context"
+    },
+    {
+      "id": "M84",
+      "triple": ["Soundings near eastern approach", "include", "7"],
+      "qualifiers": {"unit": "fathoms"},
+      "anchor": "Sevens northeast of Fox Isle",
+      "importance": "context"
+    },
+    {
+      "id": "M85",
+      "triple": ["Soundings near eastern approach", "include", "8"],
+      "qualifiers": {"unit": "fathoms"},
+      "anchor": "Eights east of Beacon Point and Fox Isle",
+      "importance": "context"
+    },
+    {
+      "id": "M86",
+      "triple": ["Soundings near right border", "include", "9"],
+      "qualifiers": {"unit": "fathoms"},
+      "anchor": "Nines above and below the compass near the right border",
+      "importance": "context"
+    }
+  ],
+  "text": [
+    {
+      "id": "T1",
+      "triple": ["Title cartouche", "occupies", "upper left"],
+      "qualifiers": {},
+      "span": "upper left cartouche",
+      "status": "supported",
+      "map_ids": ["M8"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T2",
+      "triple": ["Title", "reads", "A Plan of Bellwick Harbour and the lower River Lume"],
+      "qualifiers": {},
+      "span": "“A Plan of Bellwick Harbour and the lower River Lume”",
+      "status": "supported",
+      "map_ids": ["M9"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T3",
+      "triple": ["Date", "appears in", "red below the title"],
+      "qualifiers": {},
+      "span": "1796 in red below",
+      "status": "supported",
+      "map_ids": ["M10"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T4",
+      "triple": ["Reconstruction", "depicts", "Bellwick Harbour"],
+      "qualifiers": {"year": 1796, "setting": "fictional"},
+      "span": "A note beneath the frame identifies this view of Bellwick Harbour in 1796 as a fictional reconstruction.",
+      "status": "supported",
+      "map_ids": ["M1"],
+      "addresses": ["M1"],
+      "weight": 2
+    },
+    {
+      "id": "T5",
+      "triple": ["Reconstruction notice", "sits beneath", "map frame"],
+      "qualifiers": {},
+      "span": "A note beneath the frame",
+      "status": "supported",
+      "map_ids": ["M11"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T6",
+      "triple": ["Map frame", "uses", "alternating dark and light blocks"],
+      "qualifiers": {},
+      "span": "Alternating dark and light blocks",
+      "status": "supported",
+      "map_ids": ["M12"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T7",
+      "triple": ["Sheet", "has", "landscape format"],
+      "qualifiers": {},
+      "span": "wide",
+      "status": "supported",
+      "map_ids": ["M13"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T8",
+      "triple": ["Sheet", "has", "parchment colour"],
+      "qualifiers": {},
+      "span": "parchment-coloured sheet",
+      "status": "supported",
+      "map_ids": ["M14"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T9",
+      "triple": ["Compass rose", "lies in", "lower right"],
+      "qualifiers": {},
+      "span": "In the lower right",
+      "status": "supported",
+      "map_ids": ["M15"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T10",
+      "triple": ["Compass rose", "has", "sixteen points"],
+      "qualifiers": {},
+      "span": "sixteen-point compass rose",
+      "status": "supported",
+      "map_ids": ["M16"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T11",
+      "triple": ["North", "points", "up"],
+      "qualifiers": {},
+      "span": "north at the top",
+      "status": "supported",
+      "map_ids": ["M17"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T12",
+      "triple": ["East", "points", "right"],
+      "qualifiers": {},
+      "span": "east to the right",
+      "status": "supported",
+      "map_ids": ["M18"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T13",
+      "triple": ["Water", "is shaded", "pale blue-green"],
+      "qualifiers": {},
+      "span": "pale blue-green",
+      "status": "supported",
+      "map_ids": ["M19"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T14",
+      "triple": ["River Lume", "meets", "left edge just above halfway"],
+      "qualifiers": {},
+      "span": "River Lume enters at the left, a little above mid-height",
+      "status": "supported",
+      "map_ids": ["M20"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T15",
+      "triple": ["River Lume", "bends", "southeast"],
+      "qualifiers": {},
+      "span": "bends southeast",
+      "status": "supported",
+      "map_ids": ["M21"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T16",
+      "triple": ["River Lume", "widens into", "Bellwick Harbour"],
+      "qualifiers": {},
+      "span": "widens into the harbour",
+      "status": "supported",
+      "map_ids": ["M22"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T17",
+      "triple": ["Parallel lines", "follow", "both banks"],
+      "qualifiers": {},
+      "span": "Fine rippling lines echo both banks.",
+      "status": "supported",
+      "map_ids": ["M23"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T18",
+      "triple": ["Stone Bridge", "lies about", "one quarter of the sheet width from the left"],
+      "qualifiers": {},
+      "span": "About a quarter of the way across the sheet",
+      "status": "supported",
+      "map_ids": ["M24"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T19",
+      "triple": ["Stone Bridge", "crosses", "River Lume"],
+      "qualifiers": {},
+      "span": "Stone Bridge crosses the river",
+      "status": "supported",
+      "map_ids": ["M5"],
+      "addresses": ["M5"],
+      "weight": 2
+    },
+    {
+      "id": "T20",
+      "triple": ["Stone Bridge", "runs", "north to south"],
+      "qualifiers": {},
+      "span": "from north to south",
+      "status": "supported",
+      "map_ids": ["M25"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T21",
+      "triple": ["Stone Bridge", "lies west of", "ferry"],
+      "qualifiers": {},
+      "span": "well west of the ferry",
+      "status": "supported",
+      "map_ids": ["M6"],
+      "addresses": ["M6"],
+      "weight": 2
+    },
+    {
+      "id": "T22",
+      "triple": ["Ferry", "connects", "Bellwick and Salt End"],
+      "qualifiers": {},
+      "span": "The ferry links Bellwick on the north bank to Salt End on the south.",
+      "status": "supported",
+      "map_ids": ["M2"],
+      "addresses": ["M2"],
+      "weight": 3
+    },
+    {
+      "id": "T23",
+      "triple": ["Bellwick", "lies on", "north bank"],
+      "qualifiers": {},
+      "span": "Bellwick on the north bank",
+      "status": "supported",
+      "map_ids": ["M3"],
+      "addresses": ["M3"],
+      "weight": 2
+    },
+    {
+      "id": "T24",
+      "triple": ["Salt End", "lies on", "south bank"],
+      "qualifiers": {},
+      "span": "Salt End on the south",
+      "status": "supported",
+      "map_ids": ["M4"],
+      "addresses": ["M4"],
+      "weight": 2
+    },
+    {
+      "id": "T25",
+      "triple": ["Ferry passage", "uses", "vertical red dashes"],
+      "qualifiers": {},
+      "span": "vertical red dashed line",
+      "status": "supported",
+      "map_ids": ["M26"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T26",
+      "triple": ["Ferry route", "bears", "Ferry label"],
+      "qualifiers": {},
+      "span": "marked “Ferry”",
+      "status": "supported",
+      "map_ids": ["M27"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T27",
+      "triple": ["Bellwick quay", "has", "three projecting piers"],
+      "qualifiers": {},
+      "span": "three projecting piers",
+      "status": "supported",
+      "map_ids": ["M28"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T28",
+      "triple": ["Bellwick quay", "has", "straight waterfront"],
+      "qualifiers": {},
+      "span": "Bellwick’s straight quay",
+      "status": "supported",
+      "map_ids": ["M29"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T29",
+      "triple": ["Ferry passage", "links", "middle pier and opposite landing"],
+      "qualifiers": {},
+      "span": "joins the middle of three projecting piers on Bellwick’s straight quay to a short landing opposite",
+      "status": "supported",
+      "map_ids": ["M30"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T30",
+      "triple": ["Ferry crossing", "measures", "about 350 yards"],
+      "qualifiers": {"measurement": "between the tips of the landing stages", "precision": "approximate"},
+      "span": "Measured against the scale bar, the gap between the pier ends is roughly 350 yards.",
+      "status": "supported",
+      "map_ids": ["M31"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T31",
+      "triple": ["Ferry", "lies near", "horizontal centre of sheet"],
+      "qualifiers": {},
+      "span": "ferry sits almost exactly halfway across the sheet",
+      "status": "supported",
+      "map_ids": ["M32"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T32",
+      "triple": ["Bank-to-bank width at ferry", "exceeds twice", "bank-to-bank width at Stone Bridge"],
+      "qualifiers": {},
+      "span": "river is more than twice as wide as at Stone Bridge",
+      "status": "supported",
+      "map_ids": ["M33"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T33",
+      "triple": ["Bellwick buildings", "form", "rows of brick-red rectangles"],
+      "qualifiers": {},
+      "span": "Rows of brick-red rectangles",
+      "status": "supported",
+      "map_ids": ["M34"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T34",
+      "triple": ["Bellwick streets", "form", "grid behind quay"],
+      "qualifiers": {},
+      "span": "street grid behind the quay",
+      "status": "supported",
+      "map_ids": ["M35"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T35",
+      "triple": ["Dark spire", "appears near", "north edge of street grid"],
+      "qualifiers": {},
+      "span": "dark spires near its north and east edges",
+      "status": "supported",
+      "map_ids": ["M36"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T36",
+      "triple": ["Second dark spire", "appears near", "east edge of street grid"],
+      "qualifiers": {},
+      "span": "dark spires near its north and east edges",
+      "status": "supported",
+      "map_ids": ["M37"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T37",
+      "triple": ["West road from Bellwick", "passes north of", "Mill Field"],
+      "qualifiers": {},
+      "span": "road west from Bellwick passes north of Mill Field",
+      "status": "supported",
+      "map_ids": ["M38"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T38",
+      "triple": ["West road from Bellwick", "meets", "north approach to Stone Bridge"],
+      "qualifiers": {},
+      "span": "meets the road from the bridge",
+      "status": "supported",
+      "map_ids": ["M39"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T39",
+      "triple": ["West road", "continues towards", "To Alden"],
+      "qualifiers": {},
+      "span": "continues towards the “To Alden” label",
+      "status": "supported",
+      "map_ids": ["M40"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T40",
+      "triple": ["Northern road", "leads towards", "Dale"],
+      "qualifiers": {},
+      "span": "A branch runs north towards Dale",
+      "status": "supported",
+      "map_ids": ["M41"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T41",
+      "triple": ["High Down", "lies west of", "Dale road"],
+      "qualifiers": {},
+      "span": "High Down on the west",
+      "status": "supported",
+      "map_ids": ["M42"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T42",
+      "triple": ["King’s Wood", "lies east of", "Dale road"],
+      "qualifiers": {},
+      "span": "King’s Wood on the east",
+      "status": "supported",
+      "map_ids": ["M43"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T43",
+      "triple": ["Road east of Bellwick", "forks south of", "Ewe Hill"],
+      "qualifiers": {},
+      "span": "East of town the road forks below Ewe Hill",
+      "status": "supported",
+      "map_ids": ["M44"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T44",
+      "triple": ["Southeastern branch", "ends at", "tower on Beacon Point"],
+      "qualifiers": {},
+      "span": "one branch ending at a tower on the tip of Beacon Point",
+      "status": "supported",
+      "map_ids": ["M45"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T45",
+      "triple": ["Hills", "are shown by", "radiating hachures"],
+      "qualifiers": {},
+      "span": "Short radiating strokes pick out the hills",
+      "status": "supported",
+      "map_ids": ["M46"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T46",
+      "triple": ["Trees", "appear as", "small green clusters"],
+      "qualifiers": {},
+      "span": "clusters of tiny green trees",
+      "status": "supported",
+      "map_ids": ["M47"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T47",
+      "triple": ["Fields", "form", "buff and olive patchwork"],
+      "qualifiers": {},
+      "span": "patchwork of buff and olive fields",
+      "status": "supported",
+      "map_ids": ["M48"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T48",
+      "triple": ["West Lane", "runs southeast from", "junction south of Stone Bridge"],
+      "qualifiers": {},
+      "span": "South of Stone Bridge, West Lane angles southeast towards the lower border.",
+      "status": "supported",
+      "map_ids": ["M49"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T49",
+      "triple": ["South bank road", "passes", "The Grange"],
+      "qualifiers": {},
+      "span": "Another road follows the bank past The Grange",
+      "status": "supported",
+      "map_ids": ["M50"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T50",
+      "triple": ["South bank road", "reaches", "Salt End"],
+      "qualifiers": {},
+      "span": "to the smaller cluster of buildings at Salt End",
+      "status": "supported",
+      "map_ids": ["M51"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T51",
+      "triple": ["Salt End", "has fewer mapped buildings than", "Bellwick"],
+      "qualifiers": {},
+      "span": "smaller cluster of buildings at Salt End",
+      "status": "supported",
+      "map_ids": ["M52"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T52",
+      "triple": ["Salt End spire", "stands east of", "southern ferry landing"],
+      "qualifiers": {},
+      "span": "A dark spire stands just east of the southern ferry landing.",
+      "status": "supported",
+      "map_ids": ["M53"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T53",
+      "triple": ["Road from Salt End", "skirts", "north flank of South Down"],
+      "qualifiers": {},
+      "span": "skirts the north side of South Down",
+      "status": "supported",
+      "map_ids": ["M54"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T54",
+      "triple": ["Road from Salt End", "curves east past", "Ness Farm"],
+      "qualifiers": {},
+      "span": "curves east past Ness Farm along a tongue of land",
+      "status": "supported",
+      "map_ids": ["M55"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T55",
+      "triple": ["Bellwick Harbour label", "appears in", "large italic type"],
+      "qualifiers": {},
+      "span": "large italic “Bellwick Harbour”",
+      "status": "supported",
+      "map_ids": ["M56"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T56",
+      "triple": ["Bellwick Harbour label", "lies above", "Fox Isle"],
+      "qualifiers": {},
+      "span": "“Bellwick Harbour” sits above Fox Isle",
+      "status": "supported",
+      "map_ids": ["M57"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T57",
+      "triple": ["Fox Isle", "is", "elongated"],
+      "qualifiers": {},
+      "span": "an elongated, hachured island",
+      "status": "supported",
+      "map_ids": ["M58"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T58",
+      "triple": ["Fox Isle", "bears", "hachures"],
+      "qualifiers": {},
+      "span": "hachured island",
+      "status": "supported",
+      "map_ids": ["M59"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T59",
+      "triple": ["Fox Isle", "lies east of", "ferry"],
+      "qualifiers": {},
+      "span": "island east of the ferry",
+      "status": "supported",
+      "map_ids": ["M60"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T60",
+      "triple": ["Fox Isle", "lies roughly midway between", "north and south shores"],
+      "qualifiers": {},
+      "span": "island lies roughly midway between the northern and southern shores",
+      "status": "supported",
+      "map_ids": ["M61"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T61",
+      "triple": ["Fox Isle", "has", "water on both sides"],
+      "qualifiers": {},
+      "span": "open water on either side",
+      "status": "supported",
+      "map_ids": ["M62"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T62",
+      "triple": ["Pair of small islets", "lies", "off Fox Isle"],
+      "qualifiers": {},
+      "span": "off its eastern tip",
+      "status": "supported",
+      "map_ids": ["M63"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T63",
+      "triple": ["Pair of small islets", "lies", "off Beacon Point"],
+      "qualifiers": {},
+      "span": "off Beacon Point",
+      "status": "supported",
+      "map_ids": ["M64"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T64",
+      "triple": ["Pair of small islets", "lies", "off southern headland"],
+      "qualifiers": {},
+      "span": "just north of the southern headland",
+      "status": "supported",
+      "map_ids": ["M65"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T65",
+      "triple": ["Framed Explanation", "sits in", "lower left"],
+      "qualifiers": {},
+      "span": "framed “Explanation” at lower left",
+      "status": "supported",
+      "map_ids": ["M66"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T66",
+      "triple": ["Carriage road", "uses", "two fine parallel lines"],
+      "qualifiers": {},
+      "span": "two fine parallel lines with “Carriage road”",
+      "status": "supported",
+      "map_ids": ["M67"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T67",
+      "triple": ["Ferry key entry", "reads", "Ferry passage"],
+      "qualifiers": {},
+      "span": "red dashes with “Ferry passage”",
+      "status": "supported",
+      "map_ids": ["M68"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T68",
+      "triple": ["Depth key", "uses as examples", "3 and 5"],
+      "qualifiers": {},
+      "span": "numerals 3 and 5",
+      "status": "supported",
+      "map_ids": ["M69"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T69",
+      "triple": ["Depths", "are given in", "fathoms"],
+      "qualifiers": {},
+      "span": "“Depth in fathoms”",
+      "status": "supported",
+      "map_ids": ["M7"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T70",
+      "triple": ["Scale bar", "has", "four alternating dark and light divisions"],
+      "qualifiers": {},
+      "span": "four alternating dark and light scale divisions",
+      "status": "supported",
+      "map_ids": ["M70"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T71",
+      "triple": ["Scale bar", "uses", "yards"],
+      "qualifiers": {},
+      "span": "500 yards",
+      "status": "supported",
+      "map_ids": ["M71"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T72",
+      "triple": ["Scale bar left end", "is marked", "0"],
+      "qualifiers": {},
+      "span": "0, 250 and 500 yards",
+      "status": "supported",
+      "map_ids": ["M72"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T73",
+      "triple": ["Scale bar middle", "is marked", "250"],
+      "qualifiers": {},
+      "span": "0, 250 and 500 yards",
+      "status": "supported",
+      "map_ids": ["M73"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T74",
+      "triple": ["Scale bar right end", "is marked", "500"],
+      "qualifiers": {},
+      "span": "0, 250 and 500 yards",
+      "status": "supported",
+      "map_ids": ["M74"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T75",
+      "triple": ["Soundings west of Stone Bridge", "read", "2"],
+      "qualifiers": {"unit": "fathoms"},
+      "span": "Soundings west of the bridge read 2",
+      "status": "supported",
+      "map_ids": ["M75"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T76",
+      "triple": ["Soundings on first bend east of bridge", "read", "3"],
+      "qualifiers": {"unit": "fathoms"},
+      "span": "rising to 3 around the first bend east of it",
+      "status": "supported",
+      "map_ids": ["M76"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T77",
+      "triple": ["Soundings near quay", "include", "2"],
+      "qualifiers": {"unit": "fathoms"},
+      "span": "Twos flank the quay",
+      "status": "supported",
+      "map_ids": ["M77"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T78",
+      "triple": ["Soundings farther offshore from quay", "include", "3"],
+      "qualifiers": {"unit": "fathoms"},
+      "span": "threes farther out",
+      "status": "supported",
+      "map_ids": ["M78"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T79",
+      "triple": ["Soundings between ferry and Fox Isle", "include", "4"],
+      "qualifiers": {"unit": "fathoms"},
+      "span": "fours between the ferry and Fox Isle",
+      "status": "supported",
+      "map_ids": ["M79"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T80",
+      "triple": ["Soundings south of Fox Isle", "include", "3"],
+      "qualifiers": {"unit": "fathoms"},
+      "span": "progress eastward from 3 and 4 through 5 to 6",
+      "status": "supported",
+      "map_ids": ["M80"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T81",
+      "triple": ["Soundings south of Fox Isle", "include", "4"],
+      "qualifiers": {"unit": "fathoms"},
+      "span": "progress eastward from 3 and 4 through 5 to 6",
+      "status": "supported",
+      "map_ids": ["M81"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T82",
+      "triple": ["Soundings south of Fox Isle", "include", "5"],
+      "qualifiers": {"unit": "fathoms"},
+      "span": "progress eastward from 3 and 4 through 5 to 6",
+      "status": "supported",
+      "map_ids": ["M82"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T83",
+      "triple": ["Soundings south of Fox Isle", "include", "6"],
+      "qualifiers": {"unit": "fathoms"},
+      "span": "progress eastward from 3 and 4 through 5 to 6",
+      "status": "supported",
+      "map_ids": ["M83"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T84",
+      "triple": ["Soundings near eastern approach", "include", "7"],
+      "qualifiers": {"unit": "fathoms"},
+      "span": "Sevens",
+      "status": "supported",
+      "map_ids": ["M84"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T85",
+      "triple": ["Soundings near eastern approach", "include", "8"],
+      "qualifiers": {"unit": "fathoms"},
+      "span": "eights",
+      "status": "supported",
+      "map_ids": ["M85"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T86",
+      "triple": ["Soundings near right border", "include", "9"],
+      "qualifiers": {"unit": "fathoms"},
+      "span": "several nines close to the right border",
+      "status": "supported",
+      "map_ids": ["M86"],
+      "addresses": [],
+      "weight": 2
+    }
+  ],
+  "fluency": [
+    {"span": "The upper left cartouche reads “A Plan of Bellwick Harbour and the lower River Lume”, with 1796 in red below.", "points": 0},
+    {"span": "A note beneath the frame identifies this view of Bellwick Harbour in 1796 as a fictional reconstruction.", "points": 0},
+    {"span": "Alternating dark and light blocks border a wide, parchment-coloured sheet.", "points": 0},
+    {"span": "In the lower right, a sixteen-point compass rose has north at the top and east to the right.", "points": 0},
+    {"span": "The pale blue-green River Lume enters at the left, a little above mid-height, and bends southeast as it widens into the harbour.", "points": 0},
+    {"span": "Fine rippling lines echo both banks.", "points": 0},
+    {"span": "About a quarter of the way across the sheet, Stone Bridge crosses the river from north to south, well west of the ferry.", "points": 0},
+    {"span": "The ferry links Bellwick on the north bank to Salt End on the south.", "points": 0},
+    {"span": "A vertical red dashed line marked “Ferry” joins the middle of three projecting piers on Bellwick’s straight quay to a short landing opposite.", "points": 0},
+    {"span": "Measured against the scale bar, the gap between the pier ends is roughly 350 yards.", "points": 0},
+    {"span": "The ferry sits almost exactly halfway across the sheet, where the river is more than twice as wide as at Stone Bridge.", "points": 0},
+    {"span": "Rows of brick-red rectangles fill a street grid behind the quay, with dark spires near its north and east edges.", "points": 0},
+    {"span": "The road west from Bellwick passes north of Mill Field, meets the road from the bridge and continues towards the “To Alden” label.", "points": 0},
+    {"span": "A branch runs north towards Dale between High Down on the west and King’s Wood on the east.", "points": 0},
+    {"span": "East of town the road forks below Ewe Hill, with one branch ending at a tower on the tip of Beacon Point.", "points": 0},
+    {"span": "Short radiating strokes pick out the hills, and clusters of tiny green trees break up a patchwork of buff and olive fields.", "points": 0},
+    {"span": "South of Stone Bridge, West Lane angles southeast towards the lower border.", "points": 0},
+    {"span": "Another road follows the bank past The Grange to the smaller cluster of buildings at Salt End.", "points": 0},
+    {"span": "A dark spire stands just east of the southern ferry landing.", "points": 0},
+    {"span": "From Salt End the road skirts the north side of South Down and curves east past Ness Farm along a tongue of land.", "points": 0},
+    {"span": "Across the water, the large italic “Bellwick Harbour” sits above Fox Isle, an elongated, hachured island east of the ferry.", "points": 0},
+    {"span": "The island lies roughly midway between the northern and southern shores, with open water on either side.", "points": 0},
+    {"span": "Pairs of small islets lie off its eastern tip, off Beacon Point and just north of the southern headland.", "points": 0},
+    {"span": "The framed “Explanation” at lower left pairs two fine parallel lines with “Carriage road”, red dashes with “Ferry passage” and the numerals 3 and 5 with “Depth in fathoms”.", "points": 0},
+    {"span": "Its four alternating dark and light scale divisions carry labels at 0, 250 and 500 yards.", "points": 0},
+    {"span": "Soundings west of the bridge read 2, rising to 3 around the first bend east of it.", "points": 0},
+    {"span": "Twos flank the quay, with threes farther out and fours between the ferry and Fox Isle.", "points": 0},
+    {"span": "South of the island the figures progress eastward from 3 and 4 through 5 to 6.", "points": 0},
+    {"span": "Sevens and eights mark the eastern approach, with several nines close to the right border.", "points": 0}
+  ],
+  "direct_one": false,
+  "review": false
+}

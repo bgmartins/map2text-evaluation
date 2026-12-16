@@ -1,0 +1,1012 @@
+{
+  "purpose": "Describe the directions and relative sizes of the morning ferry passenger flows in Haven Sound on 14 May 2025.",
+  "map": [
+    {
+      "id": "M1",
+      "triple": ["Haven Sound", "shows", "morning ferry passengers"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning"},
+      "anchor": "Title, date and Passengers legend",
+      "importance": "essential"
+    },
+    {
+      "id": "M2",
+      "triple": ["Largest ferry passenger flow", "ran from Northbay to", "Haven"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning"},
+      "anchor": "Widest arrow starts at Northbay and points southeast toward Haven",
+      "importance": "essential"
+    },
+    {
+      "id": "M3",
+      "triple": ["Ferry passengers", "travelled from Cliff to", "Haven"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning"},
+      "anchor": "Middle-width arrow points east from Cliff toward Haven",
+      "importance": "secondary"
+    },
+    {
+      "id": "M4",
+      "triple": ["Smallest ferry passenger flow", "ran from Haven to", "Pine"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning"},
+      "anchor": "Narrowest arrow points southwest toward Pine",
+      "importance": "secondary"
+    },
+    {
+      "id": "M5",
+      "triple": ["Northbay to Haven", "carried", "600 passengers"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning"},
+      "anchor": "Arrow from Northbay to Haven matches the 600 reference width",
+      "importance": "context"
+    },
+    {
+      "id": "M6",
+      "triple": ["Cliff to Haven", "carried", "400 passengers"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning"},
+      "anchor": "Arrow from Cliff to Haven matches the 400 reference width",
+      "importance": "context"
+    },
+    {
+      "id": "M7",
+      "triple": ["Haven to Pine", "carried", "200 passengers"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning"},
+      "anchor": "Arrow from Haven to Pine matches the 200 reference width",
+      "importance": "context"
+    },
+    {
+      "id": "M8",
+      "triple": ["Ferry links", "appear as", "three dark teal arrows"],
+      "qualifiers": {},
+      "anchor": "Three straight teal bands with arrowheads across the sound",
+      "importance": "context"
+    },
+    {
+      "id": "M9",
+      "triple": ["Broadest arrow", "slopes down to the right from", "Northbay"],
+      "qualifiers": {"reference": "page"},
+      "anchor": "Top diagonal shaft starts beside the Northbay dot and ends offshore northwest of Haven",
+      "importance": "context"
+    },
+    {
+      "id": "M10",
+      "triple": ["Cliff arrow", "runs horizontally below", "the Northbay arrow"],
+      "qualifiers": {},
+      "anchor": "Straight horizontal band from Cliff at the middle of the map",
+      "importance": "context"
+    },
+    {
+      "id": "M11",
+      "triple": ["Cliff to Haven", "has", "the second largest passenger flow"],
+      "qualifiers": {},
+      "anchor": "Middle arrow is narrower than the upper arrow and wider than the lower one",
+      "importance": "context"
+    },
+    {
+      "id": "M12",
+      "triple": ["Thin arrow", "points southwest toward", "Pine"],
+      "qualifiers": {},
+      "anchor": "Diagonal lower shaft with arrowhead beside Pine and north pointing up",
+      "importance": "context"
+    },
+    {
+      "id": "M13",
+      "triple": ["Arrow ends near Haven", "form", "an almost vertical line just offshore"],
+      "qualifiers": {"shape": "two arrowheads and one flat tail"},
+      "anchor": "Eastern ends lie at almost the same horizontal position west of Haven",
+      "importance": "context"
+    },
+    {
+      "id": "M14",
+      "triple": ["Arrowheads", "indicate", "direction of travel"],
+      "qualifiers": {},
+      "anchor": "One pointed end per link at the destination side of each crossing",
+      "importance": "context"
+    },
+    {
+      "id": "M15",
+      "triple": ["Arrow shaft width", "is proportional to", "passenger count"],
+      "qualifiers": {},
+      "anchor": "The 600, 400 and 200 examples have shafts in a three to two to one width ratio",
+      "importance": "context"
+    },
+    {
+      "id": "M16",
+      "triple": ["Map", "does not give", "sailing times"],
+      "qualifiers": {},
+      "anchor": "Morning date heading and count legend, with no schedule or journey duration",
+      "importance": "context"
+    },
+    {
+      "id": "M17",
+      "triple": ["Map", "does not establish", "transfers between ferries"],
+      "qualifiers": {},
+      "anchor": "Three separate links and no annotations about connecting passengers or transfers",
+      "importance": "context"
+    },
+    {
+      "id": "M18",
+      "triple": ["Map frame", "covers roughly", "the left two thirds of the page"],
+      "qualifiers": {"shape": "rectangular"},
+      "anchor": "Rectangular frame from about 4% to 70% of the page width",
+      "importance": "context"
+    },
+    {
+      "id": "M19",
+      "triple": ["Page", "has", "a wide white format"],
+      "qualifiers": {},
+      "anchor": "Long horizontal page with white margins and key column",
+      "importance": "context"
+    },
+    {
+      "id": "M20",
+      "triple": ["Header", "sits above", "a fine blue rule"],
+      "qualifiers": {},
+      "anchor": "Pale line extending below the two headings",
+      "importance": "context"
+    },
+    {
+      "id": "M21",
+      "triple": ["Haven Sound", "appears at", "upper left"],
+      "qualifiers": {"style": "large bold type"},
+      "anchor": "Large dark bold heading on the left side of the header",
+      "importance": "context"
+    },
+    {
+      "id": "M22",
+      "triple": ["Morning ferry passengers, 14 May 2025", "appears at", "upper right"],
+      "qualifiers": {"style": "smaller type"},
+      "anchor": "Smaller subtitle on the right side of the header",
+      "importance": "context"
+    },
+    {
+      "id": "M23",
+      "triple": ["North arrow", "sits at", "the top of the right column"],
+      "qualifiers": {},
+      "anchor": "N and arrow above the scale outside the map frame",
+      "importance": "context"
+    },
+    {
+      "id": "M24",
+      "triple": ["North", "points to", "the top of the page"],
+      "qualifiers": {},
+      "anchor": "Arrow tip just below the N",
+      "importance": "context"
+    },
+    {
+      "id": "M25",
+      "triple": ["Scale bar", "is below", "the north arrow"],
+      "qualifiers": {},
+      "anchor": "Strip beneath the arrow and above the legend",
+      "importance": "context"
+    },
+    {
+      "id": "M26",
+      "triple": ["Scale bar", "consists of", "four alternating dark and white blocks"],
+      "qualifiers": {},
+      "anchor": "Two dark and two white sections in the right column",
+      "importance": "context"
+    },
+    {
+      "id": "M27",
+      "triple": ["Scale bar", "marks", "0, 2.5 and 5 km"],
+      "qualifiers": {},
+      "anchor": "Numbers above the left end, midpoint and right end of the bar",
+      "importance": "context"
+    },
+    {
+      "id": "M28",
+      "triple": ["Passengers legend", "lies below", "the scale bar"],
+      "qualifiers": {},
+      "anchor": "Bold heading centered vertically between the scale and the first reference arrow",
+      "importance": "context"
+    },
+    {
+      "id": "M29",
+      "triple": ["Legend", "shows", "three rightward arrows of equal length"],
+      "qualifiers": {},
+      "anchor": "Three reference arrows with vertically aligned tails and tips in the right column",
+      "importance": "context"
+    },
+    {
+      "id": "M30",
+      "triple": ["Legend arrow counts", "run from top to bottom", "600, 400 and 200"],
+      "qualifiers": {"label_position": "right"},
+      "anchor": "Values in a vertical column to the right of the legend tips",
+      "importance": "context"
+    },
+    {
+      "id": "M31",
+      "triple": ["Legend shaft widths", "are in the ratio", "three to two to one"],
+      "qualifiers": {},
+      "anchor": "Shaft widths about 36, 24 and 12 pixels in descending legend order",
+      "importance": "context"
+    },
+    {
+      "id": "M32",
+      "triple": ["Arrowheads", "have", "a broad triangular shape"],
+      "qualifiers": {},
+      "anchor": "Wider triangular heads on all three example arrows",
+      "importance": "context"
+    },
+    {
+      "id": "M33",
+      "triple": ["Haven Sound", "has", "four main islands"],
+      "qualifiers": {},
+      "anchor": "Three substantial landmasses in the west and one in the east",
+      "importance": "context"
+    },
+    {
+      "id": "M34",
+      "triple": ["Water", "is shaded", "pale blue"],
+      "qualifiers": {},
+      "anchor": "Light blue expanse between the inhabited islands",
+      "importance": "context"
+    },
+    {
+      "id": "M35",
+      "triple": ["Three smaller main islands", "line", "the western side of the sound"],
+      "qualifiers": {},
+      "anchor": "Northbay, Cliff and Pine islands occupy the left half of the frame",
+      "importance": "context"
+    },
+    {
+      "id": "M36",
+      "triple": ["Long eastern island", "extends north to south along", "the eastern edge"],
+      "qualifiers": {},
+      "anchor": "Large island under Gull Rocks runs nearly the full height of the right side of the frame",
+      "importance": "context"
+    },
+    {
+      "id": "M37",
+      "triple": ["Port markers", "are", "small dark dots with white rims"],
+      "qualifiers": {},
+      "anchor": "Four matching dark circular points beside the arrow ends",
+      "importance": "context"
+    },
+    {
+      "id": "M38",
+      "triple": ["Northbay", "lies near", "the east side of the northwestern island"],
+      "qualifiers": {},
+      "anchor": "Northbay dot beside the eastern inlet of the upper left island",
+      "importance": "context"
+    },
+    {
+      "id": "M39",
+      "triple": ["Cliff", "lies near", "the east side of the island below Northbay"],
+      "qualifiers": {},
+      "anchor": "Cliff dot on the right side of the middle western island",
+      "importance": "context"
+    },
+    {
+      "id": "M40",
+      "triple": ["Pine", "lies near", "the northeastern shore of the southwestern island"],
+      "qualifiers": {},
+      "anchor": "Pine dot beside the northeast inlet of the lowermost western island",
+      "importance": "context"
+    },
+    {
+      "id": "M41",
+      "triple": ["Haven", "sits about halfway down", "the west coast of the eastern island"],
+      "qualifiers": {},
+      "anchor": "Dark dot near the midpoint of the western shore of the long island",
+      "importance": "context"
+    },
+    {
+      "id": "M42",
+      "triple": ["Haven", "lies directly opposite", "Cliff"],
+      "qualifiers": {},
+      "anchor": "Cliff and Haven dots lie on the same horizontal line across the sound",
+      "importance": "context"
+    },
+    {
+      "id": "M43",
+      "triple": ["Port labels", "use", "bold dark letters with white halos"],
+      "qualifiers": {},
+      "anchor": "Heavy dark lettering surrounded by white over each settlement",
+      "importance": "context"
+    },
+    {
+      "id": "M44",
+      "triple": ["Western port names", "sit to the left of", "their port dots"],
+      "qualifiers": {},
+      "anchor": "Northbay, Cliff and Pine names immediately left of the relevant markers",
+      "importance": "context"
+    },
+    {
+      "id": "M45",
+      "triple": ["Haven label", "sits to the right of", "the Haven dot"],
+      "qualifiers": {},
+      "anchor": "Haven name to the right of the eastern marker",
+      "importance": "context"
+    },
+    {
+      "id": "M46",
+      "triple": ["Tan street grids", "cluster around", "the four ports"],
+      "qualifiers": {},
+      "anchor": "Small regular blocks around each dark port dot",
+      "importance": "context"
+    },
+    {
+      "id": "M47",
+      "triple": ["Island road network", "appears as", "pale lines"],
+      "qualifiers": {},
+      "anchor": "Light roads joining the settlement grids to outlying areas, especially on the eastern island",
+      "importance": "context"
+    },
+    {
+      "id": "M48",
+      "triple": ["Streams", "appear as", "blue lines"],
+      "qualifiers": {},
+      "anchor": "Thin winding blue channels including those above and below Haven",
+      "importance": "context"
+    },
+    {
+      "id": "M49",
+      "triple": ["Island terrain", "has", "green and cream shading"],
+      "qualifiers": {},
+      "anchor": "Mottled green and cream relief across island interiors",
+      "importance": "context"
+    },
+    {
+      "id": "M50",
+      "triple": ["Oak Hill", "lies north of", "Haven"],
+      "qualifiers": {},
+      "anchor": "Spaced green Oak Hill label above Haven",
+      "importance": "context"
+    },
+    {
+      "id": "M51",
+      "triple": ["Deer Wood", "lies southeast of", "Haven"],
+      "qualifiers": {},
+      "anchor": "Spaced green Deer Wood label below and to the right of the Haven dot",
+      "importance": "context"
+    },
+    {
+      "id": "M52",
+      "triple": ["Curved blue lines", "follow", "the irregular coastlines"],
+      "qualifiers": {},
+      "anchor": "Nested blue curves in the water around the four islands",
+      "importance": "context"
+    },
+    {
+      "id": "M53",
+      "triple": ["Small islets", "lie offshore from", "the main islands"],
+      "qualifiers": {},
+      "anchor": "Small outlined land shapes near Pine, south of Northbay and around the eastern island",
+      "importance": "context"
+    },
+    {
+      "id": "M54",
+      "triple": ["Marine labels", "use", "blue italics"],
+      "qualifiers": {},
+      "anchor": "Italic blue lettering over the water at Gull Rocks, Outer Sound, West Channel and Pine Reach",
+      "importance": "context"
+    },
+    {
+      "id": "M55",
+      "triple": ["Gull Rocks", "is labeled", "just north of the eastern island"],
+      "qualifiers": {},
+      "anchor": "Label next to a small islet above the long eastern island",
+      "importance": "context"
+    },
+    {
+      "id": "M56",
+      "triple": ["Outer Sound", "is labeled", "above the Northbay crossing"],
+      "qualifiers": {},
+      "anchor": "Name over the water between the northern islands above the widest arrow",
+      "importance": "context"
+    },
+    {
+      "id": "M57",
+      "triple": ["West Channel", "is labeled", "between Cliff and Pine"],
+      "qualifiers": {},
+      "anchor": "Diagonal name in the gap between the middle and southern islands in the west",
+      "importance": "context"
+    },
+    {
+      "id": "M58",
+      "triple": ["Pine Reach", "is labeled", "east of Pine"],
+      "qualifiers": {},
+      "anchor": "Label in the open water between Pine and the southern half of the eastern island",
+      "importance": "context"
+    }
+  ],
+  "text": [
+    {
+      "id": "T1",
+      "triple": ["Largest ferry passenger flow", "ran from Northbay to", "Haven"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning", "area": "Haven Sound"},
+      "span": "On the morning of 14 May 2025, the largest ferry passenger flow in Haven Sound ran from Northbay to Haven.",
+      "status": "supported",
+      "map_ids": ["M2", "M1"],
+      "addresses": ["M2", "M1"],
+      "weight": 3
+    },
+    {
+      "id": "T2",
+      "triple": ["Ferry links", "appear as", "three dark teal arrows"],
+      "qualifiers": {},
+      "span": "three dark teal arrows",
+      "status": "supported",
+      "map_ids": ["M8"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T3",
+      "triple": ["Broadest arrow", "slopes down to the right from", "Northbay"],
+      "qualifiers": {"reference": "page"},
+      "span": "The broadest of three dark teal arrows slopes down to the right from Northbay",
+      "status": "supported",
+      "map_ids": ["M9"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T4",
+      "triple": ["Northbay to Haven", "carried", "600 passengers"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning"},
+      "span": "represents 600 passengers",
+      "status": "supported",
+      "map_ids": ["M5"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T5",
+      "triple": ["Ferry passengers", "travelled from Cliff to", "Haven"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning"},
+      "span": "a horizontal arrow points east from Cliff to Haven",
+      "status": "supported",
+      "map_ids": ["M3"],
+      "addresses": ["M3"],
+      "weight": 2
+    },
+    {
+      "id": "T6",
+      "triple": ["Cliff arrow", "runs horizontally below", "the Northbay arrow"],
+      "qualifiers": {},
+      "span": "Directly below it, a horizontal arrow",
+      "status": "supported",
+      "map_ids": ["M10"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T7",
+      "triple": ["Cliff to Haven", "has", "the second largest passenger flow"],
+      "qualifiers": {},
+      "span": "the second busiest crossing",
+      "status": "supported",
+      "map_ids": ["M11"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T8",
+      "triple": ["Cliff to Haven", "carried", "400 passengers"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning"},
+      "span": "400 passengers",
+      "status": "supported",
+      "map_ids": ["M6"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T9",
+      "triple": ["Smallest ferry passenger flow", "ran from Haven to", "Pine"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning"},
+      "span": "The smallest flow goes the other way across the sound, from Haven to Pine.",
+      "status": "supported",
+      "map_ids": ["M4"],
+      "addresses": ["M4"],
+      "weight": 2
+    },
+    {
+      "id": "T10",
+      "triple": ["Thin arrow", "points southwest toward", "Pine"],
+      "qualifiers": {},
+      "span": "A thin arrow angles southwest toward Pine",
+      "status": "supported",
+      "map_ids": ["M12"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T11",
+      "triple": ["Haven to Pine", "carried", "200 passengers"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning"},
+      "span": "represents 200 passengers",
+      "status": "supported",
+      "map_ids": ["M7"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T12",
+      "triple": ["Arrow ends near Haven", "form", "an almost vertical line just offshore"],
+      "qualifiers": {"shape": "two arrowheads and one flat tail"},
+      "span": "Just offshore from Haven, the two incoming arrowheads and the flat end of the outgoing arrow line up almost vertically.",
+      "status": "supported",
+      "map_ids": ["M13"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T13",
+      "triple": ["Arrowheads", "indicate", "direction of travel"],
+      "qualifiers": {},
+      "span": "The arrowheads show the direction of travel",
+      "status": "supported",
+      "map_ids": ["M14"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T14",
+      "triple": ["Arrow shaft width", "is proportional to", "passenger count"],
+      "qualifiers": {},
+      "span": "the width of each shaft is proportional to the passenger count",
+      "status": "supported",
+      "map_ids": ["M15"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T15",
+      "triple": ["Map", "does not give", "sailing times"],
+      "qualifiers": {},
+      "span": "The map gives no sailing times",
+      "status": "supported",
+      "map_ids": ["M16"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T16",
+      "triple": ["Map", "does not establish", "transfers between ferries"],
+      "qualifiers": {},
+      "span": "The map gives no sailing times or information about transfers between ferries.",
+      "status": "supported",
+      "map_ids": ["M17"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T17",
+      "triple": ["Map frame", "covers roughly", "the left two thirds of the page"],
+      "qualifiers": {"shape": "rectangular"},
+      "span": "The rectangular map occupies roughly the left two thirds of a wide white page.",
+      "status": "supported",
+      "map_ids": ["M18"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T18",
+      "triple": ["Page", "has", "a wide white format"],
+      "qualifiers": {},
+      "span": "a wide white page",
+      "status": "supported",
+      "map_ids": ["M19"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T19",
+      "triple": ["Header", "sits above", "a fine blue rule"],
+      "qualifiers": {},
+      "span": "Above a fine blue rule",
+      "status": "supported",
+      "map_ids": ["M20"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T20",
+      "triple": ["Haven Sound", "appears at", "upper left"],
+      "qualifiers": {"style": "large bold type"},
+      "span": "“Haven Sound” appears in large bold type at left",
+      "status": "supported",
+      "map_ids": ["M21"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T21",
+      "triple": ["Morning ferry passengers, 14 May 2025", "appears at", "upper right"],
+      "qualifiers": {"style": "smaller type"},
+      "span": "“Morning ferry passengers, 14 May 2025” in smaller type at right",
+      "status": "supported",
+      "map_ids": ["M22"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T22",
+      "triple": ["North arrow", "sits at", "the top of the right column"],
+      "qualifiers": {},
+      "span": "A separate column on the right begins with an upward arrow marked N.",
+      "status": "supported",
+      "map_ids": ["M23"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T23",
+      "triple": ["North", "points to", "the top of the page"],
+      "qualifiers": {},
+      "span": "an upward arrow marked N",
+      "status": "supported",
+      "map_ids": ["M24"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T24",
+      "triple": ["Scale bar", "is below", "the north arrow"],
+      "qualifiers": {},
+      "span": "Beneath it, four alternating dark and white blocks form a scale bar",
+      "status": "supported",
+      "map_ids": ["M25"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T25",
+      "triple": ["Scale bar", "consists of", "four alternating dark and white blocks"],
+      "qualifiers": {},
+      "span": "four alternating dark and white blocks form a scale bar",
+      "status": "supported",
+      "map_ids": ["M26"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T26",
+      "triple": ["Scale bar", "marks", "0, 2.5 and 5 km"],
+      "qualifiers": {},
+      "span": "scale bar marked 0, 2.5 and 5 km",
+      "status": "supported",
+      "map_ids": ["M27"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T27",
+      "triple": ["Passengers legend", "lies below", "the scale bar"],
+      "qualifiers": {},
+      "span": "The legend below is headed “Passengers”",
+      "status": "supported",
+      "map_ids": ["M28"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T28",
+      "triple": ["Legend", "shows", "three rightward arrows of equal length"],
+      "qualifiers": {},
+      "span": "three rightward arrows of equal length",
+      "status": "supported",
+      "map_ids": ["M29"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T29",
+      "triple": ["Legend arrow counts", "run from top to bottom", "600, 400 and 200"],
+      "qualifiers": {"label_position": "right"},
+      "span": "Their labels on the right read 600, 400 and 200 from top to bottom.",
+      "status": "supported",
+      "map_ids": ["M30"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T30",
+      "triple": ["Legend shaft widths", "are in the ratio", "three to two to one"],
+      "qualifiers": {},
+      "span": "The shafts narrow in a ratio of three to two to one",
+      "status": "supported",
+      "map_ids": ["M31"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T31",
+      "triple": ["Arrowheads", "have", "a broad triangular shape"],
+      "qualifiers": {},
+      "span": "each arrow has a broad triangular head",
+      "status": "supported",
+      "map_ids": ["M32"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T32",
+      "triple": ["Haven Sound", "has", "four main islands"],
+      "qualifiers": {},
+      "span": "Four main islands",
+      "status": "supported",
+      "map_ids": ["M33"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T33",
+      "triple": ["Water", "is shaded", "pale blue"],
+      "qualifiers": {},
+      "span": "pale blue water",
+      "status": "supported",
+      "map_ids": ["M34"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T34",
+      "triple": ["Three smaller main islands", "line", "the western side of the sound"],
+      "qualifiers": {},
+      "span": "Three smaller islands line the west side",
+      "status": "supported",
+      "map_ids": ["M35"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T35",
+      "triple": ["Long eastern island", "extends north to south along", "the eastern edge"],
+      "qualifiers": {},
+      "span": "a long island that stretches north to south along the eastern edge",
+      "status": "supported",
+      "map_ids": ["M36"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T36",
+      "triple": ["Port markers", "are", "small dark dots with white rims"],
+      "qualifiers": {},
+      "span": "Each port has a small dark dot ringed in white.",
+      "status": "supported",
+      "map_ids": ["M37"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T37",
+      "triple": ["Northbay", "lies near", "the east side of the northwestern island"],
+      "qualifiers": {},
+      "span": "Northbay lies on the east side of the northwestern island, Cliff on the east side of the island below it and Pine near the northeastern shore of the southwestern island.",
+      "status": "supported",
+      "map_ids": ["M38"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T38",
+      "triple": ["Cliff", "lies near", "the east side of the island below Northbay"],
+      "qualifiers": {},
+      "span": "Northbay lies on the east side of the northwestern island, Cliff on the east side of the island below it and Pine near the northeastern shore of the southwestern island.",
+      "status": "supported",
+      "map_ids": ["M39"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T39",
+      "triple": ["Pine", "lies near", "the northeastern shore of the southwestern island"],
+      "qualifiers": {},
+      "span": "Northbay lies on the east side of the northwestern island, Cliff on the east side of the island below it and Pine near the northeastern shore of the southwestern island.",
+      "status": "supported",
+      "map_ids": ["M40"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T40",
+      "triple": ["Haven", "sits about halfway down", "the west coast of the eastern island"],
+      "qualifiers": {},
+      "span": "Haven sits about halfway down the west coast of the eastern island",
+      "status": "supported",
+      "map_ids": ["M41"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T41",
+      "triple": ["Haven", "lies directly opposite", "Cliff"],
+      "qualifiers": {},
+      "span": "directly opposite Cliff",
+      "status": "supported",
+      "map_ids": ["M42"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T42",
+      "triple": ["Port labels", "use", "bold dark letters with white halos"],
+      "qualifiers": {},
+      "span": "Bold dark names with white halos",
+      "status": "supported",
+      "map_ids": ["M43"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T43",
+      "triple": ["Western port names", "sit to the left of", "their port dots"],
+      "qualifiers": {},
+      "span": "sit to the left of the three western dots",
+      "status": "supported",
+      "map_ids": ["M44"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T44",
+      "triple": ["Haven label", "sits to the right of", "the Haven dot"],
+      "qualifiers": {},
+      "span": "to the right of Haven’s dot",
+      "status": "supported",
+      "map_ids": ["M45"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T45",
+      "triple": ["Tan street grids", "cluster around", "the four ports"],
+      "qualifiers": {},
+      "span": "Tan street grids cluster around the ports",
+      "status": "supported",
+      "map_ids": ["M46"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T46",
+      "triple": ["Island road network", "appears as", "pale lines"],
+      "qualifiers": {},
+      "span": "pale roads",
+      "status": "supported",
+      "map_ids": ["M47"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T47",
+      "triple": ["Streams", "appear as", "blue lines"],
+      "qualifiers": {},
+      "span": "blue streams",
+      "status": "supported",
+      "map_ids": ["M48"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T48",
+      "triple": ["Island terrain", "has", "green and cream shading"],
+      "qualifiers": {},
+      "span": "green and cream shaded terrain",
+      "status": "supported",
+      "map_ids": ["M49"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T49",
+      "triple": ["Oak Hill", "lies north of", "Haven"],
+      "qualifiers": {},
+      "span": "Oak Hill lies north of Haven",
+      "status": "supported",
+      "map_ids": ["M50"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T50",
+      "triple": ["Deer Wood", "lies southeast of", "Haven"],
+      "qualifiers": {},
+      "span": "Deer Wood to its southeast",
+      "status": "supported",
+      "map_ids": ["M51"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T51",
+      "triple": ["Curved blue lines", "follow", "the irregular coastlines"],
+      "qualifiers": {},
+      "span": "Curved blue lines follow the irregular coasts",
+      "status": "supported",
+      "map_ids": ["M52"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T52",
+      "triple": ["Small islets", "lie offshore from", "the main islands"],
+      "qualifiers": {},
+      "span": "scattered islets offshore",
+      "status": "supported",
+      "map_ids": ["M53"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T53",
+      "triple": ["Marine labels", "use", "blue italics"],
+      "qualifiers": {},
+      "span": "Blue italic labels",
+      "status": "supported",
+      "map_ids": ["M54"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T54",
+      "triple": ["Gull Rocks", "is labeled", "just north of the eastern island"],
+      "qualifiers": {},
+      "span": "Gull Rocks just north of the eastern island",
+      "status": "supported",
+      "map_ids": ["M55"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T55",
+      "triple": ["Outer Sound", "is labeled", "above the Northbay crossing"],
+      "qualifiers": {},
+      "span": "Outer Sound above the Northbay crossing",
+      "status": "supported",
+      "map_ids": ["M56"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T56",
+      "triple": ["West Channel", "is labeled", "between Cliff and Pine"],
+      "qualifiers": {},
+      "span": "West Channel between Cliff and Pine",
+      "status": "supported",
+      "map_ids": ["M57"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T57",
+      "triple": ["Pine Reach", "is labeled", "east of Pine"],
+      "qualifiers": {},
+      "span": "Pine Reach east of Pine",
+      "status": "supported",
+      "map_ids": ["M58"],
+      "addresses": [],
+      "weight": 2
+    }
+  ],
+  "fluency": [
+    {"span": "On the morning of 14 May 2025, the largest ferry passenger flow in Haven Sound ran from Northbay to Haven.", "points": 0},
+    {"span": "The broadest of three dark teal arrows slopes down to the right from Northbay and represents 600 passengers.", "points": 0},
+    {"span": "Directly below it, a horizontal arrow points east from Cliff to Haven, the second busiest crossing at 400 passengers.", "points": 0},
+    {"span": "The smallest flow goes the other way across the sound, from Haven to Pine.", "points": 0},
+    {"span": "A thin arrow angles southwest toward Pine and represents 200 passengers.", "points": 0},
+    {"span": "Just offshore from Haven, the two incoming arrowheads and the flat end of the outgoing arrow line up almost vertically.", "points": 0},
+    {"span": "The arrowheads show the direction of travel, and the width of each shaft is proportional to the passenger count.", "points": 0},
+    {"span": "The map gives no sailing times or information about transfers between ferries.", "points": 0},
+    {"span": "The rectangular map occupies roughly the left two thirds of a wide white page.", "points": 0},
+    {"span": "Above a fine blue rule, “Haven Sound” appears in large bold type at left and “Morning ferry passengers, 14 May 2025” in smaller type at right.", "points": 0},
+    {"span": "A separate column on the right begins with an upward arrow marked N.", "points": 0},
+    {"span": "Beneath it, four alternating dark and white blocks form a scale bar marked 0, 2.5 and 5 km.", "points": 0},
+    {"span": "The legend below is headed “Passengers” and shows three rightward arrows of equal length.", "points": 0},
+    {"span": "Their labels on the right read 600, 400 and 200 from top to bottom.", "points": 0},
+    {"span": "The shafts narrow in a ratio of three to two to one, and each arrow has a broad triangular head.", "points": 0},
+    {"span": "Four main islands frame the pale blue water.", "points": 0},
+    {"span": "Three smaller islands line the west side, facing a long island that stretches north to south along the eastern edge.", "points": 0},
+    {"span": "Each port has a small dark dot ringed in white.", "points": 0},
+    {"span": "Northbay lies on the east side of the northwestern island, Cliff on the east side of the island below it and Pine near the northeastern shore of the southwestern island.", "points": 0},
+    {"span": "Haven sits about halfway down the west coast of the eastern island, directly opposite Cliff.", "points": 0},
+    {"span": "Bold dark names with white halos sit to the left of the three western dots and to the right of Haven’s dot.", "points": 0},
+    {"span": "Tan street grids cluster around the ports, with pale roads and blue streams crossing the green and cream shaded terrain.", "points": 0},
+    {"span": "Oak Hill lies north of Haven and Deer Wood to its southeast.", "points": 0},
+    {"span": "Curved blue lines follow the irregular coasts, with scattered islets offshore.", "points": 0},
+    {"span": "Blue italic labels place Gull Rocks just north of the eastern island, Outer Sound above the Northbay crossing, West Channel between Cliff and Pine, and Pine Reach east of Pine.", "points": 0}
+  ],
+  "direct_one": false,
+  "review": false
+}

@@ -1,0 +1,869 @@
+{
+  "purpose": "Describe the main land cover pattern on Mere Island in 2024 and locate the built-up areas and lake.",
+  "map": [
+    {
+      "id": "M1",
+      "triple": ["Mere Island", "shows", "land cover"],
+      "qualifiers": {"year": 2024},
+      "anchor": "Title, 2024 subtitle and four land cover swatches",
+      "importance": "essential"
+    },
+    {
+      "id": "M2",
+      "triple": ["Mere Island", "has a west-to-east contrast of", "forest to cropland"],
+      "qualifiers": {"year": 2024, "distribution": "dominant cover on each side"},
+      "anchor": "North arrow, green western area and yellow eastern fields matched to the legend",
+      "importance": "essential"
+    },
+    {
+      "id": "M3",
+      "triple": ["Lake Orla", "lies near", "the center of Mere Island"],
+      "qualifiers": {},
+      "anchor": "Lake Orla label on the central blue lake",
+      "importance": "secondary"
+    },
+    {
+      "id": "M4",
+      "triple": ["Two built-up areas", "lie on", "the coast"],
+      "qualifiers": {"year": 2024},
+      "anchor": "Red built-up patches around Aster and Benton meet the shoreline",
+      "importance": "secondary"
+    },
+    {
+      "id": "M5",
+      "triple": ["Aster", "lies on", "the northeast coast"],
+      "qualifiers": {},
+      "anchor": "Aster label in the northeastern red patch",
+      "importance": "context"
+    },
+    {
+      "id": "M6",
+      "triple": ["Benton", "lies on", "the south coast"],
+      "qualifiers": {},
+      "anchor": "Benton label in the southern red patch",
+      "importance": "context"
+    },
+    {
+      "id": "M7",
+      "triple": ["Mere Island title", "appears in", "bold at upper left"],
+      "qualifiers": {},
+      "anchor": "Dark lettering on white at the left of the header.",
+      "importance": "context"
+    },
+    {
+      "id": "M8",
+      "triple": ["Land cover, 2024 subtitle", "appears at", "upper right"],
+      "qualifiers": {},
+      "anchor": "Text at the right of the header.",
+      "importance": "context"
+    },
+    {
+      "id": "M9",
+      "triple": ["Header", "is separated by", "a horizontal rule"],
+      "qualifiers": {},
+      "anchor": "Thin blue-grey line beneath the heading.",
+      "importance": "context"
+    },
+    {
+      "id": "M10",
+      "triple": ["Map frame", "lies left of", "the narrow key"],
+      "qualifiers": {},
+      "anchor": "Large rectangle at left and symbols in the right margin.",
+      "importance": "context"
+    },
+    {
+      "id": "M11",
+      "triple": ["Map frame", "covers approximately", "two thirds of page width and three quarters of page height"],
+      "qualifiers": {"frame": "page", "precision": "approximate"},
+      "anchor": "Compare the pale blue rectangle with the outer page edges.",
+      "importance": "context"
+    },
+    {
+      "id": "M12",
+      "triple": ["North arrow", "points", "up"],
+      "qualifiers": {},
+      "anchor": "N over the two-tone arrow above the scale.",
+      "importance": "context"
+    },
+    {
+      "id": "M13",
+      "triple": ["Scale bar", "is divided into", "four alternating segments"],
+      "qualifiers": {},
+      "anchor": "Dark and white blocks under the arrow.",
+      "importance": "context"
+    },
+    {
+      "id": "M14",
+      "triple": ["Scale bar", "is labelled", "0, 2 and 4 km"],
+      "qualifiers": {},
+      "anchor": "Left, middle and right labels on the horizontal bar.",
+      "importance": "context"
+    },
+    {
+      "id": "M15",
+      "triple": ["Land cover legend", "uses", "four swatches in a column"],
+      "qualifiers": {},
+      "anchor": "Four rectangles below the bold legend heading.",
+      "importance": "context"
+    },
+    {
+      "id": "M16",
+      "triple": ["Dark green", "encodes", "Forest"],
+      "qualifiers": {},
+      "anchor": "Legend row 1 from the top, beside Forest.",
+      "importance": "context"
+    },
+    {
+      "id": "M17",
+      "triple": ["Gold", "encodes", "Cropland"],
+      "qualifiers": {},
+      "anchor": "Legend row 2 from the top, beside Cropland.",
+      "importance": "context"
+    },
+    {
+      "id": "M18",
+      "triple": ["Brick red", "encodes", "Built-up area"],
+      "qualifiers": {},
+      "anchor": "Legend row 3 from the top, beside Built-up area.",
+      "importance": "context"
+    },
+    {
+      "id": "M19",
+      "triple": ["Light blue", "encodes", "Inland water"],
+      "qualifiers": {},
+      "anchor": "Legend row 4 from the top, beside Inland water.",
+      "importance": "context"
+    },
+    {
+      "id": "M20",
+      "triple": ["Mere Island", "has a greater extent", "east–west than north–south"],
+      "qualifiers": {},
+      "anchor": "Width and height of the mapped island, north up.",
+      "importance": "context"
+    },
+    {
+      "id": "M21",
+      "triple": ["Coastline", "has", "an irregular dark outline"],
+      "qualifiers": {},
+      "anchor": "Fine line separating the land from the pale sea.",
+      "importance": "context"
+    },
+    {
+      "id": "M22",
+      "triple": ["Southern shore", "ends in", "a narrow point"],
+      "qualifiers": {},
+      "anchor": "Tapered tip immediately south of Benton.",
+      "importance": "context"
+    },
+    {
+      "id": "M23",
+      "triple": ["Mere Island", "spans west to east", "19 km"],
+      "qualifiers": {"precision": "approximate"},
+      "anchor": "The widest extent covers about 4.75 scale bars of 4 km.",
+      "importance": "context"
+    },
+    {
+      "id": "M24",
+      "triple": ["Mere Island", "spans north to south", "13 km"],
+      "qualifiers": {"precision": "approximate"},
+      "anchor": "The tallest extent is about 3.2 scale bars of 4 km.",
+      "importance": "context"
+    },
+    {
+      "id": "M25",
+      "triple": ["Offshore curves", "parallel", "the coastline"],
+      "qualifiers": {},
+      "anchor": "Faint blue lines around the island in the sea.",
+      "importance": "context"
+    },
+    {
+      "id": "M26",
+      "triple": ["West Reach", "is labelled off", "the northwest coast"],
+      "qualifiers": {},
+      "anchor": "West Reach in the sea beside the northwest shore.",
+      "importance": "context"
+    },
+    {
+      "id": "M27",
+      "triple": ["Aster Roads", "is labelled off", "the north coast"],
+      "qualifiers": {},
+      "anchor": "Aster Roads in the sea beside the north shore.",
+      "importance": "context"
+    },
+    {
+      "id": "M28",
+      "triple": ["Reed Inlet", "is labelled off", "the southeast coast"],
+      "qualifiers": {},
+      "anchor": "Reed Inlet in the sea beside the southeast shore.",
+      "importance": "context"
+    },
+    {
+      "id": "M29",
+      "triple": ["Benton Bay", "is labelled off", "the south coast"],
+      "qualifiers": {},
+      "anchor": "Benton Bay in the sea beside the south shore.",
+      "importance": "context"
+    },
+    {
+      "id": "M30",
+      "triple": ["Forest", "has", "shaded relief texture"],
+      "qualifiers": {},
+      "anchor": "Uneven shading across the western green area.",
+      "importance": "context"
+    },
+    {
+      "id": "M31",
+      "triple": ["Forest", "surrounds", "the western end of Lake Orla"],
+      "qualifiers": {},
+      "anchor": "The green shore above, west and below the western end.",
+      "importance": "context"
+    },
+    {
+      "id": "M32",
+      "triple": ["Spruce Ridge", "lies northwest of", "Lake Orla"],
+      "qualifiers": {},
+      "anchor": "Spaced white label in the upper forest.",
+      "importance": "context"
+    },
+    {
+      "id": "M33",
+      "triple": ["Long Wood", "lies southwest of", "Lake Orla"],
+      "qualifiers": {},
+      "anchor": "Spaced white label in the lower forest.",
+      "importance": "context"
+    },
+    {
+      "id": "M34",
+      "triple": ["Lake Orla", "is elongated", "west to east"],
+      "qualifiers": {},
+      "anchor": "Blue lake with a longer horizontal axis.",
+      "importance": "context"
+    },
+    {
+      "id": "M35",
+      "triple": ["Lake Orla", "has", "an indented shoreline"],
+      "qualifiers": {},
+      "anchor": "Several lobes and inlets in the lake outline.",
+      "importance": "context"
+    },
+    {
+      "id": "M36",
+      "triple": ["Lake Orla label", "uses", "dark blue italics"],
+      "qualifiers": {},
+      "anchor": "Lettering inside the blue lake.",
+      "importance": "context"
+    },
+    {
+      "id": "M37",
+      "triple": ["Lake Orla", "spans west to east", "5 km"],
+      "qualifiers": {"precision": "approximate", "share": "just over one quarter of island width"},
+      "anchor": "Lake width compared with the scale bar and the island width.",
+      "importance": "context"
+    },
+    {
+      "id": "M38",
+      "triple": ["Streams", "meet", "western Lake Orla"],
+      "qualifiers": {},
+      "anchor": "Blue lines from the northwestern and western woods meet the lake.",
+      "importance": "context"
+    },
+    {
+      "id": "M39",
+      "triple": ["Channel", "connects", "Lake Orla and the east coast"],
+      "qualifiers": {},
+      "anchor": "Blue line from the southeastern tip of the lake across the fields to the sea.",
+      "importance": "context"
+    },
+    {
+      "id": "M40",
+      "triple": ["Cropland", "is divided into", "angular parcels"],
+      "qualifiers": {},
+      "anchor": "Fine lines across the gold area.",
+      "importance": "context"
+    },
+    {
+      "id": "M41",
+      "triple": ["Fen Plain", "lies southeast of", "Lake Orla"],
+      "qualifiers": {},
+      "anchor": "Brown lettering in the fields below the channel.",
+      "importance": "context"
+    },
+    {
+      "id": "M42",
+      "triple": ["Aster and Benton labels", "use", "bold dark letters with white outlines"],
+      "qualifiers": {},
+      "anchor": "Names over the two red areas.",
+      "importance": "context"
+    },
+    {
+      "id": "M43",
+      "triple": ["Built-up areas", "contain", "dense street grids"],
+      "qualifiers": {},
+      "anchor": "Paler lines forming small blocks inside the red patches.",
+      "importance": "context"
+    },
+    {
+      "id": "M44",
+      "triple": ["Road from Aster", "runs southwest towards", "Lake Orla"],
+      "qualifiers": {},
+      "anchor": "Pale line from Aster towards the northeastern side of the lake.",
+      "importance": "context"
+    },
+    {
+      "id": "M45",
+      "triple": ["Aster–Benton road", "passes east of", "Lake Orla"],
+      "qualifiers": {},
+      "anchor": "Pale road between the lake and Fen Plain.",
+      "importance": "context"
+    },
+    {
+      "id": "M46",
+      "triple": ["Road east of Lake Orla", "continues south to", "Benton"],
+      "qualifiers": {},
+      "anchor": "Line across the fields into the southern settlement.",
+      "importance": "context"
+    },
+    {
+      "id": "M47",
+      "triple": ["Western road", "branches off", "north of Lake Orla"],
+      "qualifiers": {},
+      "anchor": "Fork near the northeastern end of the lake.",
+      "importance": "context"
+    },
+    {
+      "id": "M48",
+      "triple": ["Western road", "curves around", "the western end of Lake Orla"],
+      "qualifiers": {},
+      "anchor": "Pale arc through Spruce Ridge and Long Wood.",
+      "importance": "context"
+    },
+    {
+      "id": "M49",
+      "triple": ["Western road", "enters from the west", "Benton"],
+      "qualifiers": {},
+      "anchor": "Pale arc leaves the forest and meets the western edge of Benton.",
+      "importance": "context"
+    }
+  ],
+  "text": [
+    {
+      "id": "T1",
+      "triple": ["Mere Island", "shows", "land cover"],
+      "qualifiers": {"year": 2024},
+      "span": "The map of Mere Island shows land cover in 2024.",
+      "status": "supported",
+      "map_ids": ["M1"],
+      "addresses": ["M1"],
+      "weight": 2
+    },
+    {
+      "id": "T2",
+      "triple": ["Mere Island", "has a west-to-east contrast of", "forest to cropland"],
+      "qualifiers": {"year": 2024, "distribution": "dominant cover on each side"},
+      "span": "Across the island, forest predominates in the west and cropland in the east.",
+      "status": "supported",
+      "map_ids": ["M2"],
+      "addresses": ["M2"],
+      "weight": 3
+    },
+    {
+      "id": "T3",
+      "triple": ["Lake Orla", "lies near", "the center of Mere Island"],
+      "qualifiers": {},
+      "span": "Lake Orla occupies the centre, and both built-up areas meet the coast.",
+      "status": "supported",
+      "map_ids": ["M3"],
+      "addresses": ["M3"],
+      "weight": 2
+    },
+    {
+      "id": "T4",
+      "triple": ["Two built-up areas", "lie on", "the coast"],
+      "qualifiers": {"year": 2024},
+      "span": "Lake Orla occupies the centre, and both built-up areas meet the coast.",
+      "status": "supported",
+      "map_ids": ["M4"],
+      "addresses": ["M4"],
+      "weight": 2
+    },
+    {
+      "id": "T5",
+      "triple": ["Mere Island title", "appears in", "bold at upper left"],
+      "qualifiers": {},
+      "span": "On the white page, the bold title “Mere Island” sits at upper left and “Land cover, 2024” at upper right.",
+      "status": "supported",
+      "map_ids": ["M7"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T6",
+      "triple": ["Land cover, 2024 subtitle", "appears at", "upper right"],
+      "qualifiers": {},
+      "span": "On the white page, the bold title “Mere Island” sits at upper left and “Land cover, 2024” at upper right.",
+      "status": "supported",
+      "map_ids": ["M8"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T7",
+      "triple": ["Header", "is separated by", "a horizontal rule"],
+      "qualifiers": {},
+      "span": "A fine horizontal rule separates this heading from a rectangular map on the left and a narrow key on the right.",
+      "status": "supported",
+      "map_ids": ["M9"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T8",
+      "triple": ["Map frame", "lies left of", "the narrow key"],
+      "qualifiers": {},
+      "span": "A fine horizontal rule separates this heading from a rectangular map on the left and a narrow key on the right.",
+      "status": "supported",
+      "map_ids": ["M10"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T9",
+      "triple": ["Map frame", "covers approximately", "two thirds of page width and three quarters of page height"],
+      "qualifiers": {"frame": "page", "precision": "approximate"},
+      "span": "The frame occupies about two thirds of the page width and three quarters of its height.",
+      "status": "supported",
+      "map_ids": ["M11"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T10",
+      "triple": ["North arrow", "points", "up"],
+      "qualifiers": {},
+      "span": "At the top of the key, a black and white arrow labelled N points straight up.",
+      "status": "supported",
+      "map_ids": ["M12"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T11",
+      "triple": ["Scale bar", "is divided into", "four alternating segments"],
+      "qualifiers": {},
+      "span": "Beneath it, a bar of four alternating dark and white segments is labelled 0, 2 and 4 km.",
+      "status": "supported",
+      "map_ids": ["M13"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T12",
+      "triple": ["Scale bar", "is labelled", "0, 2 and 4 km"],
+      "qualifiers": {},
+      "span": "Beneath it, a bar of four alternating dark and white segments is labelled 0, 2 and 4 km.",
+      "status": "supported",
+      "map_ids": ["M14"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T13",
+      "triple": ["Land cover legend", "uses", "four swatches in a column"],
+      "qualifiers": {},
+      "span": "The legend headed “Land cover” lists four rectangular swatches from top to bottom.",
+      "status": "supported",
+      "map_ids": ["M15"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T14",
+      "triple": ["Dark green", "encodes", "Forest"],
+      "qualifiers": {},
+      "span": "Dark green denotes Forest, gold Cropland, brick red Built-up area and light blue Inland water.",
+      "status": "supported",
+      "map_ids": ["M16"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T15",
+      "triple": ["Gold", "encodes", "Cropland"],
+      "qualifiers": {},
+      "span": "Dark green denotes Forest, gold Cropland, brick red Built-up area and light blue Inland water.",
+      "status": "supported",
+      "map_ids": ["M17"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T16",
+      "triple": ["Brick red", "encodes", "Built-up area"],
+      "qualifiers": {},
+      "span": "Dark green denotes Forest, gold Cropland, brick red Built-up area and light blue Inland water.",
+      "status": "supported",
+      "map_ids": ["M18"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T17",
+      "triple": ["Light blue", "encodes", "Inland water"],
+      "qualifiers": {},
+      "span": "Dark green denotes Forest, gold Cropland, brick red Built-up area and light blue Inland water.",
+      "status": "supported",
+      "map_ids": ["M19"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T18",
+      "triple": ["Mere Island", "has a greater extent", "east–west than north–south"],
+      "qualifiers": {},
+      "span": "Mere Island is wider than it is tall, with an irregular dark outline and a narrow point on the south coast.",
+      "status": "supported",
+      "map_ids": ["M20"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T19",
+      "triple": ["Coastline", "has", "an irregular dark outline"],
+      "qualifiers": {},
+      "span": "Mere Island is wider than it is tall, with an irregular dark outline and a narrow point on the south coast.",
+      "status": "supported",
+      "map_ids": ["M21"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T20",
+      "triple": ["Southern shore", "ends in", "a narrow point"],
+      "qualifiers": {},
+      "span": "Mere Island is wider than it is tall, with an irregular dark outline and a narrow point on the south coast.",
+      "status": "supported",
+      "map_ids": ["M22"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T21",
+      "triple": ["Mere Island", "spans west to east", "19 km"],
+      "qualifiers": {"precision": "approximate"},
+      "span": "Measured against the scale bar, the island spans roughly 19 km from west to east and 13 km from north to south.",
+      "status": "supported",
+      "map_ids": ["M23"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T22",
+      "triple": ["Mere Island", "spans north to south", "13 km"],
+      "qualifiers": {"precision": "approximate"},
+      "span": "Measured against the scale bar, the island spans roughly 19 km from west to east and 13 km from north to south.",
+      "status": "supported",
+      "map_ids": ["M24"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T23",
+      "triple": ["Offshore curves", "parallel", "the coastline"],
+      "qualifiers": {},
+      "span": "Fine blue curves follow the shore in the pale blue sea.",
+      "status": "supported",
+      "map_ids": ["M25"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T24",
+      "triple": ["West Reach", "is labelled off", "the northwest coast"],
+      "qualifiers": {},
+      "span": "The surrounding waters are labelled West Reach off the northwest coast, Aster Roads to the north, Reed Inlet to the southeast and Benton Bay to the south.",
+      "status": "supported",
+      "map_ids": ["M26"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T25",
+      "triple": ["Aster Roads", "is labelled off", "the north coast"],
+      "qualifiers": {},
+      "span": "The surrounding waters are labelled West Reach off the northwest coast, Aster Roads to the north, Reed Inlet to the southeast and Benton Bay to the south.",
+      "status": "supported",
+      "map_ids": ["M27"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T26",
+      "triple": ["Reed Inlet", "is labelled off", "the southeast coast"],
+      "qualifiers": {},
+      "span": "The surrounding waters are labelled West Reach off the northwest coast, Aster Roads to the north, Reed Inlet to the southeast and Benton Bay to the south.",
+      "status": "supported",
+      "map_ids": ["M28"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T27",
+      "triple": ["Benton Bay", "is labelled off", "the south coast"],
+      "qualifiers": {},
+      "span": "The surrounding waters are labelled West Reach off the northwest coast, Aster Roads to the north, Reed Inlet to the southeast and Benton Bay to the south.",
+      "status": "supported",
+      "map_ids": ["M29"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T28",
+      "triple": ["Forest", "has", "shaded relief texture"],
+      "qualifiers": {},
+      "span": "The green area has a shaded, uneven texture and wraps around the western end of the lake.",
+      "status": "supported",
+      "map_ids": ["M30"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T29",
+      "triple": ["Forest", "surrounds", "the western end of Lake Orla"],
+      "qualifiers": {},
+      "span": "The green area has a shaded, uneven texture and wraps around the western end of the lake.",
+      "status": "supported",
+      "map_ids": ["M31"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T30",
+      "triple": ["Spruce Ridge", "lies northwest of", "Lake Orla"],
+      "qualifiers": {},
+      "span": "White lettering marks Spruce Ridge northwest of Lake Orla and Long Wood southwest of it.",
+      "status": "supported",
+      "map_ids": ["M32"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T31",
+      "triple": ["Long Wood", "lies southwest of", "Lake Orla"],
+      "qualifiers": {},
+      "span": "White lettering marks Spruce Ridge northwest of Lake Orla and Long Wood southwest of it.",
+      "status": "supported",
+      "map_ids": ["M33"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T32",
+      "triple": ["Lake Orla", "is elongated", "west to east"],
+      "qualifiers": {},
+      "span": "The lake is elongated from west to east, with an indented shoreline and its name in dark blue italics.",
+      "status": "supported",
+      "map_ids": ["M34"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T33",
+      "triple": ["Lake Orla", "has", "an indented shoreline"],
+      "qualifiers": {},
+      "span": "The lake is elongated from west to east, with an indented shoreline and its name in dark blue italics.",
+      "status": "supported",
+      "map_ids": ["M35"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T34",
+      "triple": ["Lake Orla label", "uses", "dark blue italics"],
+      "qualifiers": {},
+      "span": "The lake is elongated from west to east, with an indented shoreline and its name in dark blue italics.",
+      "status": "supported",
+      "map_ids": ["M36"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T35",
+      "triple": ["Lake Orla", "spans west to east", "5 km"],
+      "qualifiers": {"precision": "approximate", "share": "just over one quarter of island width"},
+      "span": "It measures approximately 5 km across at its widest point, just over a quarter of the island’s width.",
+      "status": "supported",
+      "map_ids": ["M37"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T36",
+      "triple": ["Streams", "meet", "western Lake Orla"],
+      "qualifiers": {},
+      "span": "Several thin blue streams meet its western shore.",
+      "status": "supported",
+      "map_ids": ["M38"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T37",
+      "triple": ["Channel", "connects", "Lake Orla and the east coast"],
+      "qualifiers": {},
+      "span": "On the other side, a winding blue channel crosses the gold fields to the east coast.",
+      "status": "supported",
+      "map_ids": ["M39"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T38",
+      "triple": ["Cropland", "is divided into", "angular parcels"],
+      "qualifiers": {},
+      "span": "Fine boundaries divide the cropland into angular parcels, with Fen Plain labelled southeast of the lake.",
+      "status": "supported",
+      "map_ids": ["M40"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T39",
+      "triple": ["Fen Plain", "lies southeast of", "Lake Orla"],
+      "qualifiers": {},
+      "span": "Fine boundaries divide the cropland into angular parcels, with Fen Plain labelled southeast of the lake.",
+      "status": "supported",
+      "map_ids": ["M41"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T40",
+      "triple": ["Aster", "lies on", "the northeast coast"],
+      "qualifiers": {},
+      "span": "Aster occupies the northeast coast, while Benton extends onto the southern point.",
+      "status": "supported",
+      "map_ids": ["M5"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T41",
+      "triple": ["Benton", "lies on", "the south coast"],
+      "qualifiers": {},
+      "span": "Aster occupies the northeast coast, while Benton extends onto the southern point.",
+      "status": "supported",
+      "map_ids": ["M6"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T42",
+      "triple": ["Aster and Benton labels", "use", "bold dark letters with white outlines"],
+      "qualifiers": {},
+      "span": "Both settlements have bold dark names outlined in white over dense reddish street grids.",
+      "status": "supported",
+      "map_ids": ["M42"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T43",
+      "triple": ["Built-up areas", "contain", "dense street grids"],
+      "qualifiers": {},
+      "span": "Both settlements have bold dark names outlined in white over dense reddish street grids.",
+      "status": "supported",
+      "map_ids": ["M43"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T44",
+      "triple": ["Road from Aster", "runs southwest towards", "Lake Orla"],
+      "qualifiers": {},
+      "span": "A pale road leaves Aster towards the southwest, skirts the eastern shore of Lake Orla and continues south to Benton.",
+      "status": "supported",
+      "map_ids": ["M44"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T45",
+      "triple": ["Aster–Benton road", "passes east of", "Lake Orla"],
+      "qualifiers": {},
+      "span": "A pale road leaves Aster towards the southwest, skirts the eastern shore of Lake Orla and continues south to Benton.",
+      "status": "supported",
+      "map_ids": ["M45"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T46",
+      "triple": ["Road east of Lake Orla", "continues south to", "Benton"],
+      "qualifiers": {},
+      "span": "A pale road leaves Aster towards the southwest, skirts the eastern shore of Lake Orla and continues south to Benton.",
+      "status": "supported",
+      "map_ids": ["M46"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T47",
+      "triple": ["Western road", "branches off", "north of Lake Orla"],
+      "qualifiers": {},
+      "span": "A second prominent road branches west just north of the lake, curves through the forest around its western end and approaches Benton from the west.",
+      "status": "supported",
+      "map_ids": ["M47"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T48",
+      "triple": ["Western road", "curves around", "the western end of Lake Orla"],
+      "qualifiers": {},
+      "span": "A second prominent road branches west just north of the lake, curves through the forest around its western end and approaches Benton from the west.",
+      "status": "supported",
+      "map_ids": ["M48"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T49",
+      "triple": ["Western road", "enters from the west", "Benton"],
+      "qualifiers": {},
+      "span": "A second prominent road branches west just north of the lake, curves through the forest around its western end and approaches Benton from the west.",
+      "status": "supported",
+      "map_ids": ["M49"],
+      "addresses": [],
+      "weight": 2
+    }
+  ],
+  "fluency": [
+    {"span": "The map of Mere Island shows land cover in 2024.", "points": 0},
+    {"span": "Across the island, forest predominates in the west and cropland in the east.", "points": 0},
+    {"span": "Lake Orla occupies the centre, and both built-up areas meet the coast.", "points": 0},
+    {"span": "On the white page, the bold title “Mere Island” sits at upper left and “Land cover, 2024” at upper right.", "points": 0},
+    {"span": "A fine horizontal rule separates this heading from a rectangular map on the left and a narrow key on the right.", "points": 0},
+    {"span": "The frame occupies about two thirds of the page width and three quarters of its height.", "points": 0},
+    {"span": "At the top of the key, a black and white arrow labelled N points straight up.", "points": 0},
+    {"span": "Beneath it, a bar of four alternating dark and white segments is labelled 0, 2 and 4 km.", "points": 0},
+    {"span": "The legend headed “Land cover” lists four rectangular swatches from top to bottom.", "points": 0},
+    {"span": "Dark green denotes Forest, gold Cropland, brick red Built-up area and light blue Inland water.", "points": 0},
+    {"span": "Mere Island is wider than it is tall, with an irregular dark outline and a narrow point on the south coast.", "points": 0},
+    {"span": "Measured against the scale bar, the island spans roughly 19 km from west to east and 13 km from north to south.", "points": 0},
+    {"span": "Fine blue curves follow the shore in the pale blue sea.", "points": 0},
+    {"span": "The surrounding waters are labelled West Reach off the northwest coast, Aster Roads to the north, Reed Inlet to the southeast and Benton Bay to the south.", "points": 0},
+    {"span": "The green area has a shaded, uneven texture and wraps around the western end of the lake.", "points": 0},
+    {"span": "White lettering marks Spruce Ridge northwest of Lake Orla and Long Wood southwest of it.", "points": 0},
+    {"span": "The lake is elongated from west to east, with an indented shoreline and its name in dark blue italics.", "points": 0},
+    {"span": "It measures approximately 5 km across at its widest point, just over a quarter of the island’s width.", "points": 0},
+    {"span": "Several thin blue streams meet its western shore.", "points": 0},
+    {"span": "On the other side, a winding blue channel crosses the gold fields to the east coast.", "points": 0},
+    {"span": "Fine boundaries divide the cropland into angular parcels, with Fen Plain labelled southeast of the lake.", "points": 0},
+    {"span": "Aster occupies the northeast coast, while Benton extends onto the southern point.", "points": 0},
+    {"span": "Both settlements have bold dark names outlined in white over dense reddish street grids.", "points": 0},
+    {"span": "A pale road leaves Aster towards the southwest, skirts the eastern shore of Lake Orla and continues south to Benton.", "points": 0},
+    {"span": "A second prominent road branches west just north of the lake, curves through the forest around its western end and approaches Benton from the west.", "points": 0}
+  ],
+  "direct_one": false,
+  "review": false
+}

@@ -8,7 +8,7 @@ from types import SimpleNamespace
 import unittest
 
 from check_audit import assess, rating, score_map_description
-from judge import judge, NAME, PROMPT, ROOT, TOOL
+from judge import checklist, judge, NAME, PROMPT, ROOT, TOOL
 
 
 EXAMPLES = ROOT / "examples"
@@ -51,6 +51,19 @@ class ExampleTests(unittest.TestCase):
                 if not row["direct_one"]:
                     for field in ("E", "C", "F", "critical"):
                         self.assertEqual(details[field], row[field])
+        self.assertEqual(images, {r["image"] for r in ROWS})
+
+    def test_standalone_descriptions_match_records_and_map_priorities(self):
+        images = set()
+        for path in (EXAMPLES / "descriptions").glob("*.txt"):
+            code = path.stem
+            with self.subTest(case=code):
+                row = CASES[code]
+                self.assertEqual(path.read_text(encoding="utf-8"), row["description"] + "\n")
+                self.assertEqual(row["expected"], 5)
+                images.add(row["image"])
+                baseline = {"W16": "W11", "D12": "D02"}.get(code, code[0] + "03")
+                self.assertEqual(checklist(audit(code)), checklist(audit(baseline)))
         self.assertEqual(images, {r["image"] for r in ROWS})
 
     def test_paper_table_and_long_example(self):

@@ -1,0 +1,5 @@
+The Linden Metro diagram shows two lines with six stations each. Teal Line A serves Harbor, Mill, Union, Gardens, Quay and Market in that order. Orange Line B serves Summit, School, Union, Gallery, Lake and Arena in that order.
+
+Union is the only interchange, marked by a large white circle with a dark rim. The lines also cross between Gardens and Quay on A and between Gallery and Lake on B, but there is no connection there. At that crossing a white gap interrupts the teal stroke on either side of the orange line.
+
+Each terminus carries its line letter in a solid disc of the line colour. The other single-line stations have small white centres with rims matching their lines. The diagram gives no distance scale.

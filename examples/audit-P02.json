@@ -1,0 +1,1226 @@
+{
+  "purpose": "Compare the share of land covered by trees across Glenford’s districts in 2010 and 2020.",
+  "map": [
+    {
+      "id": "M1",
+      "triple": ["Tree cover", "fell in", "western Glenford"],
+      "qualifiers": {"districts": ["Heath", "Vale"], "measure": "share of land area", "2010": "30% to under 40%", "2020": "20% to under 30%"},
+      "anchor": "North arrows, dark green Heath and Vale in 2010, pale green Heath and Vale in 2020 and the two panel legends",
+      "importance": "essential"
+    },
+    {
+      "id": "M2",
+      "triple": ["Tree cover", "rose in", "eastern Glenford"],
+      "qualifiers": {"districts": ["Bay", "Port"], "measure": "share of land area", "2010": "10% to under 20%", "2020": "40% to under 50%"},
+      "anchor": "North arrows, pale green Bay and Port in 2010, dark green Bay and Port in 2020 and the two panel legends",
+      "importance": "essential"
+    },
+    {
+      "id": "M3",
+      "triple": ["Oak", "has the same shade in", "both panels"],
+      "qualifiers": {"shade": "medium green", "years": [2010, 2020]},
+      "anchor": "Oak in the upper middle of both maps matches the middle swatch in each key",
+      "importance": "context"
+    },
+    {
+      "id": "M4",
+      "triple": ["Tree cover", "rose in", "Oak"],
+      "qualifiers": {"measure": "share of land area", "2010": "20% to under 30%", "2020": "30% to under 40%"},
+      "anchor": "The middle swatch for Oak has a lower bound of 20% in 2010 and 30% in 2020 with no overlap between the ranges",
+      "importance": "context"
+    },
+    {
+      "id": "M5",
+      "triple": ["2010 and 2020 legends", "share", "three green swatches"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Matching pale, medium and dark green squares below the two maps",
+      "importance": "context"
+    },
+    {
+      "id": "M6",
+      "triple": ["2020 legend ranges", "exceed corresponding 2010 ranges by", "10 percentage points"],
+      "qualifiers": {"applies_to": "all three classes"},
+      "anchor": "Both bounds of each green class in the right legend are ten points higher than in the left",
+      "importance": "context"
+    },
+    {
+      "id": "M7",
+      "triple": ["Glenford title", "appears at", "upper left"],
+      "qualifiers": {"style": "bold"},
+      "anchor": "Large dark bold word above the left map",
+      "importance": "context"
+    },
+    {
+      "id": "M8",
+      "triple": ["Tree cover by district heading", "appears opposite", "Glenford title"],
+      "qualifiers": {},
+      "anchor": "Right-aligned heading above the second map",
+      "importance": "context"
+    },
+    {
+      "id": "M9",
+      "triple": ["Panel headings", "appear below", "thin blue rule"],
+      "qualifiers": {},
+      "anchor": "Pale horizontal stroke between the headings and years",
+      "importance": "context"
+    },
+    {
+      "id": "M10",
+      "triple": ["Year labels", "are centred above", "two rectangular panels"],
+      "qualifiers": {},
+      "anchor": "Both bold dates at the horizontal midpoints of the frames",
+      "importance": "context"
+    },
+    {
+      "id": "M11",
+      "triple": ["Left panel", "depicts", "2010"],
+      "qualifiers": {"year": 2010},
+      "anchor": "Date over left frame",
+      "importance": "context"
+    },
+    {
+      "id": "M12",
+      "triple": ["Right panel", "depicts", "2020"],
+      "qualifiers": {"year": 2020},
+      "anchor": "Date over right frame",
+      "importance": "context"
+    },
+    {
+      "id": "M13",
+      "triple": ["Thin vertical line", "separates", "panels"],
+      "qualifiers": {},
+      "anchor": "Vertical divider between years, maps and legends",
+      "importance": "context"
+    },
+    {
+      "id": "M14",
+      "triple": ["North", "points", "up the page"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "N and arrow above the water in both frames",
+      "importance": "context"
+    },
+    {
+      "id": "M15",
+      "triple": ["North arrow", "appears at", "upper right"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "N in the northeast corner of each frame",
+      "importance": "context"
+    },
+    {
+      "id": "M16",
+      "triple": ["Distance scale", "spans", "10 km"],
+      "qualifiers": {"years": [2010, 2020], "marks_km": [0, 5, 10]},
+      "anchor": "Matching black and white scale bars in both panels",
+      "importance": "context"
+    },
+    {
+      "id": "M17",
+      "triple": ["Distance scale", "appears at", "lower right"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Bar below the coast of Port in each frame",
+      "importance": "context"
+    },
+    {
+      "id": "M18",
+      "triple": ["2010 and 2020 panels", "have", "the same scale"],
+      "qualifiers": {},
+      "anchor": "The 10 km bars are equal in length",
+      "importance": "context"
+    },
+    {
+      "id": "M19",
+      "triple": ["2010 and 2020 panels", "have", "the same extent"],
+      "qualifiers": {},
+      "anchor": "Identical positions of coastline, district limits and peripheral towns relative to the frames",
+      "importance": "context"
+    },
+    {
+      "id": "M20",
+      "triple": ["Dark outline", "encloses", "six districts"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Dark grey-blue line around all six coloured polygons in each panel",
+      "importance": "context"
+    },
+    {
+      "id": "M21",
+      "triple": ["Six districts", "form", "two uneven rows"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Three labelled districts on each side of the winding blue line",
+      "importance": "context"
+    },
+    {
+      "id": "M22",
+      "triple": ["Heath", "occupies", "west of northern row"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Heath printed above Vale in the west of both maps",
+      "importance": "context"
+    },
+    {
+      "id": "M23",
+      "triple": ["Vale", "lies south of", "Heath"],
+      "qualifiers": {"years": [2010, 2020], "position": "west of southern row"},
+      "anchor": "Vale printed directly below Heath across the watercourse",
+      "importance": "context"
+    },
+    {
+      "id": "M24",
+      "triple": ["Oak", "occupies", "centre of northern row"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Oak printed above Park in the centre of both maps",
+      "importance": "context"
+    },
+    {
+      "id": "M25",
+      "triple": ["Park", "lies south of", "Oak"],
+      "qualifiers": {"years": [2010, 2020], "position": "centre of southern row"},
+      "anchor": "Park printed directly below Oak across the watercourse",
+      "importance": "context"
+    },
+    {
+      "id": "M26",
+      "triple": ["Bay", "occupies", "east of northern row"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Bay printed above Port in the east of both maps",
+      "importance": "context"
+    },
+    {
+      "id": "M27",
+      "triple": ["Port", "lies south of", "Bay"],
+      "qualifiers": {"years": [2010, 2020], "position": "east of southern row"},
+      "anchor": "Port printed directly below Bay across the watercourse",
+      "importance": "context"
+    },
+    {
+      "id": "M28",
+      "triple": ["White boundaries", "divide", "adjacent districts in each row"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "White seams on both sides of Oak and Park",
+      "importance": "context"
+    },
+    {
+      "id": "M29",
+      "triple": ["Blue river", "separates", "northern and southern districts"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Thin winding blue line along the central east-west boundary",
+      "importance": "context"
+    },
+    {
+      "id": "M30",
+      "triple": ["River", "bends south along", "Oak’s lower boundary"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Meander below Oak descends toward its southeastern corner",
+      "importance": "context"
+    },
+    {
+      "id": "M31",
+      "triple": ["River", "widens at", "coast between Bay and Port"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Wider blue mouth entering the sea between the two eastern districts",
+      "importance": "context"
+    },
+    {
+      "id": "M32",
+      "triple": ["Oak’s western edge", "steps southwest toward", "river"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "White line from northeastern Heath trending down and left to the river in both maps",
+      "importance": "context"
+    },
+    {
+      "id": "M33",
+      "triple": ["Vale–Park boundary", "bulges east", "south of river"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "White line bows into Park below the Heath–Oak boundary in both panels",
+      "importance": "context"
+    },
+    {
+      "id": "M34",
+      "triple": ["Bay and Port", "have eastward-projecting", "jagged headlands"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Irregular peninsulas above and below the river mouth in both maps",
+      "importance": "context"
+    },
+    {
+      "id": "M35",
+      "triple": ["Saltwater Bay", "is shown in", "pale blue"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Slanted name on blue water at the right of each panel",
+      "importance": "context"
+    },
+    {
+      "id": "M36",
+      "triple": ["Fine roads", "cross", "coloured districts"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Pale branching roads across all six districts",
+      "importance": "context"
+    },
+    {
+      "id": "M37",
+      "triple": ["Small dots", "appear within", "district fills"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Dark points at road junctions including northeast Oak and southern Bay",
+      "importance": "context"
+    },
+    {
+      "id": "M38",
+      "triple": ["Land outside Glenford", "has", "cream background"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Pale surrounding land beyond the dark western and southern outline",
+      "importance": "context"
+    },
+    {
+      "id": "M39",
+      "triple": ["Moor", "lies north of", "Heath"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Moor label above the northern tip of Heath",
+      "importance": "context"
+    },
+    {
+      "id": "M40",
+      "triple": ["Brant", "lies west of", "Glenford by the river"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Brant label at the left margin close to the blue line",
+      "importance": "context"
+    },
+    {
+      "id": "M41",
+      "triple": ["Rye", "lies southwest of", "Vale"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Rye label below and left of Vale",
+      "importance": "context"
+    },
+    {
+      "id": "M42",
+      "triple": ["Fenn", "lies south of", "Park"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Fenn label beyond Park’s southern boundary",
+      "importance": "context"
+    },
+    {
+      "id": "M43",
+      "triple": ["Legends", "appear below", "their maps"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Separate legend blocks under the two frames",
+      "importance": "context"
+    },
+    {
+      "id": "M44",
+      "triple": ["Legend headings", "read", "Share of land area"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Centred bold words above each column of swatches",
+      "importance": "context"
+    },
+    {
+      "id": "M45",
+      "triple": ["Three swatches", "run from lightest to darkest", "top to bottom"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Pale top, medium middle and dark bottom legend swatches in each column",
+      "importance": "context"
+    },
+    {
+      "id": "M46",
+      "triple": ["Pale green", "denotes", "10% to under 20%"],
+      "qualifiers": {"year": 2010, "measure": "share of land area"},
+      "anchor": "2010 left legend, top swatch and label",
+      "importance": "context"
+    },
+    {
+      "id": "M47",
+      "triple": ["Medium green", "denotes", "20% to under 30%"],
+      "qualifiers": {"year": 2010, "measure": "share of land area"},
+      "anchor": "2010 left legend, middle swatch and label",
+      "importance": "context"
+    },
+    {
+      "id": "M48",
+      "triple": ["Dark green", "denotes", "30% to under 40%"],
+      "qualifiers": {"year": 2010, "measure": "share of land area"},
+      "anchor": "2010 left legend, bottom swatch and label",
+      "importance": "context"
+    },
+    {
+      "id": "M49",
+      "triple": ["Pale green", "denotes", "20% to under 30%"],
+      "qualifiers": {"year": 2020, "measure": "share of land area"},
+      "anchor": "2020 right legend, top swatch and label",
+      "importance": "context"
+    },
+    {
+      "id": "M50",
+      "triple": ["Medium green", "denotes", "30% to under 40%"],
+      "qualifiers": {"year": 2020, "measure": "share of land area"},
+      "anchor": "2020 right legend, middle swatch and label",
+      "importance": "context"
+    },
+    {
+      "id": "M51",
+      "triple": ["Dark green", "denotes", "40% to under 50%"],
+      "qualifiers": {"year": 2020, "measure": "share of land area"},
+      "anchor": "2020 right legend, bottom swatch and label",
+      "importance": "context"
+    },
+    {
+      "id": "M52",
+      "triple": ["District names", "use", "bold lettering"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Heavy names centred in the twelve district polygons",
+      "importance": "context"
+    },
+    {
+      "id": "M53",
+      "triple": ["Dark green districts", "have", "white labels"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "White Heath and Vale at left and Bay and Port at right",
+      "importance": "context"
+    },
+    {
+      "id": "M54",
+      "triple": ["Pale and medium green districts", "have", "dark labels"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Dark type in Oak, Park and the pale districts",
+      "importance": "context"
+    },
+    {
+      "id": "M55",
+      "triple": ["Heath", "is shaded", "dark green"],
+      "qualifiers": {"year": 2010},
+      "anchor": "Left panel, Heath fill and dark swatch",
+      "importance": "context"
+    },
+    {
+      "id": "M56",
+      "triple": ["Vale", "is shaded", "dark green"],
+      "qualifiers": {"year": 2010},
+      "anchor": "Left panel, Vale fill and dark swatch",
+      "importance": "context"
+    },
+    {
+      "id": "M57",
+      "triple": ["Oak", "is shaded", "medium green"],
+      "qualifiers": {"year": 2010},
+      "anchor": "Left panel, Oak fill and medium swatch",
+      "importance": "context"
+    },
+    {
+      "id": "M58",
+      "triple": ["Park", "is shaded", "medium green"],
+      "qualifiers": {"year": 2010},
+      "anchor": "Left panel, Park fill and medium swatch",
+      "importance": "context"
+    },
+    {
+      "id": "M59",
+      "triple": ["Bay", "is shaded", "pale green"],
+      "qualifiers": {"year": 2010},
+      "anchor": "Left panel, Bay fill and pale swatch",
+      "importance": "context"
+    },
+    {
+      "id": "M60",
+      "triple": ["Port", "is shaded", "pale green"],
+      "qualifiers": {"year": 2010},
+      "anchor": "Left panel, Port fill and pale swatch",
+      "importance": "context"
+    },
+    {
+      "id": "M61",
+      "triple": ["Heath", "is shaded", "pale green"],
+      "qualifiers": {"year": 2020},
+      "anchor": "Right panel, Heath fill and pale swatch",
+      "importance": "context"
+    },
+    {
+      "id": "M62",
+      "triple": ["Vale", "is shaded", "pale green"],
+      "qualifiers": {"year": 2020},
+      "anchor": "Right panel, Vale fill and pale swatch",
+      "importance": "context"
+    },
+    {
+      "id": "M63",
+      "triple": ["Park", "is shaded", "pale green"],
+      "qualifiers": {"year": 2020},
+      "anchor": "Right panel, Park fill and pale swatch",
+      "importance": "context"
+    },
+    {
+      "id": "M64",
+      "triple": ["Oak", "is shaded", "medium green"],
+      "qualifiers": {"year": 2020},
+      "anchor": "Right panel, Oak fill and medium swatch",
+      "importance": "context"
+    },
+    {
+      "id": "M65",
+      "triple": ["Bay", "is shaded", "dark green"],
+      "qualifiers": {"year": 2020},
+      "anchor": "Right panel, Bay fill and dark swatch",
+      "importance": "context"
+    },
+    {
+      "id": "M66",
+      "triple": ["Port", "is shaded", "dark green"],
+      "qualifiers": {"year": 2020},
+      "anchor": "Right panel, Port fill and dark swatch",
+      "importance": "context"
+    },
+    {
+      "id": "M67",
+      "triple": ["Park", "became", "lighter green"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Park is medium green on the left and pale green on the right",
+      "importance": "context"
+    },
+    {
+      "id": "M68",
+      "triple": ["Park", "has tree cover in", "20% to under 30%"],
+      "qualifiers": {"year": 2010, "measure": "share of land area"},
+      "anchor": "Middle legend swatch matching Park in 2010",
+      "importance": "context"
+    },
+    {
+      "id": "M69",
+      "triple": ["Park", "has tree cover in", "20% to under 30%"],
+      "qualifiers": {"year": 2020, "measure": "share of land area"},
+      "anchor": "Top legend swatch matching Park in 2020",
+      "importance": "context"
+    },
+    {
+      "id": "M70",
+      "triple": ["Change in Park’s tree cover", "is", "undetermined"],
+      "qualifiers": {"years": [2010, 2020]},
+      "anchor": "Both Park legend matches show the same interval and neither panel gives an exact district value",
+      "importance": "context"
+    }
+  ],
+  "text": [
+    {
+      "id": "T1",
+      "triple": ["Tree cover", "fell in", "western Glenford"],
+      "qualifiers": {"years": [2010, 2020], "measure": "share of land area"},
+      "span": "Between 2010 and 2020, the share of land covered by trees fell in Glenford’s western districts",
+      "status": "supported",
+      "map_ids": ["M1"],
+      "addresses": ["M1"],
+      "weight": 3
+    },
+    {
+      "id": "T2",
+      "triple": ["Tree cover", "rose in", "eastern Glenford"],
+      "qualifiers": {"years": [2010, 2020], "measure": "share of land area"},
+      "span": "rose in its eastern districts",
+      "status": "supported",
+      "map_ids": ["M2"],
+      "addresses": ["M2"],
+      "weight": 3
+    },
+    {
+      "id": "T3",
+      "triple": ["2010 and 2020 legends", "share", "three green swatches"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "The two maps use the same three greens",
+      "status": "supported",
+      "map_ids": ["M5"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T4",
+      "triple": ["2020 legend ranges", "exceed corresponding 2010 ranges by", "10 percentage points"],
+      "qualifiers": {"applies_to": "all three classes"},
+      "span": "the percentage ranges attached to them shift upward by ten percentage points in the second map",
+      "status": "supported",
+      "map_ids": ["M6"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T5",
+      "triple": ["Glenford title", "appears at", "upper left"],
+      "qualifiers": {"style": "bold"},
+      "span": "The bold title “Glenford” sits at upper left",
+      "status": "supported",
+      "map_ids": ["M7"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T6",
+      "triple": ["Tree cover by district heading", "appears opposite", "Glenford title"],
+      "qualifiers": {},
+      "span": "opposite the heading “Tree cover by district”",
+      "status": "supported",
+      "map_ids": ["M8"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T7",
+      "triple": ["Panel headings", "appear below", "thin blue rule"],
+      "qualifiers": {},
+      "span": "Below a thin blue rule",
+      "status": "supported",
+      "map_ids": ["M9"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T8",
+      "triple": ["Year labels", "are centred above", "two rectangular panels"],
+      "qualifiers": {},
+      "span": "the years are centred over two rectangular panels",
+      "status": "supported",
+      "map_ids": ["M10"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T9",
+      "triple": ["Left panel", "depicts", "2010"],
+      "qualifiers": {"year": 2010},
+      "span": "2010 on the left",
+      "status": "supported",
+      "map_ids": ["M11"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T10",
+      "triple": ["Right panel", "depicts", "2020"],
+      "qualifiers": {"year": 2020},
+      "span": "2020 on the right",
+      "status": "supported",
+      "map_ids": ["M12"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T11",
+      "triple": ["Thin vertical line", "separates", "panels"],
+      "qualifiers": {},
+      "span": "A fine vertical line separates them",
+      "status": "supported",
+      "map_ids": ["M13"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T12",
+      "triple": ["North", "points", "up the page"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "Each panel has an upward north arrow",
+      "status": "supported",
+      "map_ids": ["M14"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T13",
+      "triple": ["North arrow", "appears at", "upper right"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "an upward north arrow in the upper right",
+      "status": "supported",
+      "map_ids": ["M15"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T14",
+      "triple": ["Distance scale", "spans", "10 km"],
+      "qualifiers": {"years": [2010, 2020], "marks_km": [0, 5, 10]},
+      "span": "a two-part scale bar marked 0, 5 and 10 km",
+      "status": "supported",
+      "map_ids": ["M16"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T15",
+      "triple": ["Distance scale", "appears at", "lower right"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "a two-part scale bar marked 0, 5 and 10 km in the lower right",
+      "status": "supported",
+      "map_ids": ["M17"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T16",
+      "triple": ["2010 and 2020 panels", "have", "the same scale"],
+      "qualifiers": {},
+      "span": "match in scale",
+      "status": "supported",
+      "map_ids": ["M18"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T17",
+      "triple": ["2010 and 2020 panels", "have", "the same extent"],
+      "qualifiers": {},
+      "span": "The two views match in scale and extent",
+      "status": "supported",
+      "map_ids": ["M19"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T18",
+      "triple": ["Dark outline", "encloses", "six districts"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "A dark outline encloses six districts",
+      "status": "supported",
+      "map_ids": ["M20"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T19",
+      "triple": ["Six districts", "form", "two uneven rows"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "arranged in two uneven rows",
+      "status": "supported",
+      "map_ids": ["M21"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T20",
+      "triple": ["Heath", "occupies", "west of northern row"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "From west to east, the northern row reads Heath, Oak and Bay",
+      "status": "supported",
+      "map_ids": ["M22"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T21",
+      "triple": ["Vale", "lies south of", "Heath"],
+      "qualifiers": {"years": [2010, 2020], "position": "west of southern row"},
+      "span": "with Vale, Park and Port respectively below them",
+      "status": "supported",
+      "map_ids": ["M23"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T22",
+      "triple": ["Oak", "occupies", "centre of northern row"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "From west to east, the northern row reads Heath, Oak and Bay",
+      "status": "supported",
+      "map_ids": ["M24"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T23",
+      "triple": ["Park", "lies south of", "Oak"],
+      "qualifiers": {"years": [2010, 2020], "position": "centre of southern row"},
+      "span": "with Vale, Park and Port respectively below them",
+      "status": "supported",
+      "map_ids": ["M25"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T24",
+      "triple": ["Bay", "occupies", "east of northern row"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "From west to east, the northern row reads Heath, Oak and Bay",
+      "status": "supported",
+      "map_ids": ["M26"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T25",
+      "triple": ["Port", "lies south of", "Bay"],
+      "qualifiers": {"years": [2010, 2020], "position": "east of southern row"},
+      "span": "with Vale, Park and Port respectively below them",
+      "status": "supported",
+      "map_ids": ["M27"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T26",
+      "triple": ["White boundaries", "divide", "adjacent districts in each row"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "White lines divide neighbours within each row",
+      "status": "supported",
+      "map_ids": ["M28"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T27",
+      "triple": ["Blue river", "separates", "northern and southern districts"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "A narrow blue river winds between the rows",
+      "status": "supported",
+      "map_ids": ["M29"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T28",
+      "triple": ["River", "bends south along", "Oak’s lower boundary"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "bending south below Oak",
+      "status": "supported",
+      "map_ids": ["M30"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T29",
+      "triple": ["River", "widens at", "coast between Bay and Port"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "widening where Bay and Port meet the coast",
+      "status": "supported",
+      "map_ids": ["M31"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T30",
+      "triple": ["Oak’s western edge", "steps southwest toward", "river"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "Oak’s western boundary steps southwest from the northern edge toward the river",
+      "status": "supported",
+      "map_ids": ["M32"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T31",
+      "triple": ["Vale–Park boundary", "bulges east", "south of river"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "the boundary between Vale and Park bulges east just below it",
+      "status": "supported",
+      "map_ids": ["M33"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T32",
+      "triple": ["Bay and Port", "have eastward-projecting", "jagged headlands"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "Both coastal districts have jagged headlands projecting east",
+      "status": "supported",
+      "map_ids": ["M34"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T33",
+      "triple": ["Saltwater Bay", "is shown in", "pale blue"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "pale blue water labelled “Saltwater Bay”",
+      "status": "supported",
+      "map_ids": ["M35"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T34",
+      "triple": ["Fine roads", "cross", "coloured districts"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "Fine roads and small dots remain visible through the district colours",
+      "status": "supported",
+      "map_ids": ["M36"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T35",
+      "triple": ["Small dots", "appear within", "district fills"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "small dots remain visible through the district colours",
+      "status": "supported",
+      "map_ids": ["M37"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T36",
+      "triple": ["Land outside Glenford", "has", "cream background"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "On the cream land outside Glenford",
+      "status": "supported",
+      "map_ids": ["M38"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T37",
+      "triple": ["Moor", "lies north of", "Heath"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "Moor is just north of Heath",
+      "status": "supported",
+      "map_ids": ["M39"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T38",
+      "triple": ["Brant", "lies west of", "Glenford by the river"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "Brant is to the west near the river",
+      "status": "supported",
+      "map_ids": ["M40"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T39",
+      "triple": ["Rye", "lies southwest of", "Vale"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "Rye is southwest of Vale",
+      "status": "supported",
+      "map_ids": ["M41"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T40",
+      "triple": ["Fenn", "lies south of", "Park"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "Fenn is south of Park",
+      "status": "supported",
+      "map_ids": ["M42"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T41",
+      "triple": ["Legends", "appear below", "their maps"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "Each legend below the maps",
+      "status": "supported",
+      "map_ids": ["M43"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T42",
+      "triple": ["Legend headings", "read", "Share of land area"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "headed “Share of land area”",
+      "status": "supported",
+      "map_ids": ["M44"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T43",
+      "triple": ["Three swatches", "run from lightest to darkest", "top to bottom"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "lists three swatches from lightest to darkest",
+      "status": "supported",
+      "map_ids": ["M45"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T44",
+      "triple": ["Pale green", "denotes", "10% to under 20%"],
+      "qualifiers": {"year": 2010, "measure": "share of land area"},
+      "span": "In 2010 pale green means 10% to under 20%, medium green 20% to under 30% and dark green 30% to under 40%.",
+      "status": "supported",
+      "map_ids": ["M46"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T45",
+      "triple": ["Medium green", "denotes", "20% to under 30%"],
+      "qualifiers": {"year": 2010, "measure": "share of land area"},
+      "span": "In 2010 pale green means 10% to under 20%, medium green 20% to under 30% and dark green 30% to under 40%.",
+      "status": "supported",
+      "map_ids": ["M47"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T46",
+      "triple": ["Dark green", "denotes", "30% to under 40%"],
+      "qualifiers": {"year": 2010, "measure": "share of land area"},
+      "span": "In 2010 pale green means 10% to under 20%, medium green 20% to under 30% and dark green 30% to under 40%.",
+      "status": "supported",
+      "map_ids": ["M48"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T47",
+      "triple": ["Pale green", "denotes", "20% to under 30%"],
+      "qualifiers": {"year": 2020, "measure": "share of land area"},
+      "span": "In 2020 the same shades stand for 20% to under 30%, 30% to under 40% and 40% to under 50%, in that order.",
+      "status": "supported",
+      "map_ids": ["M49"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T48",
+      "triple": ["Medium green", "denotes", "30% to under 40%"],
+      "qualifiers": {"year": 2020, "measure": "share of land area"},
+      "span": "In 2020 the same shades stand for 20% to under 30%, 30% to under 40% and 40% to under 50%, in that order.",
+      "status": "supported",
+      "map_ids": ["M50"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T49",
+      "triple": ["Dark green", "denotes", "40% to under 50%"],
+      "qualifiers": {"year": 2020, "measure": "share of land area"},
+      "span": "In 2020 the same shades stand for 20% to under 30%, 30% to under 40% and 40% to under 50%, in that order.",
+      "status": "supported",
+      "map_ids": ["M51"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T50",
+      "triple": ["District names", "use", "bold lettering"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "Bold district names",
+      "status": "supported",
+      "map_ids": ["M52"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T51",
+      "triple": ["Dark green districts", "have", "white labels"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "in white on dark green",
+      "status": "supported",
+      "map_ids": ["M53"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T52",
+      "triple": ["Pale and medium green districts", "have", "dark labels"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "in dark lettering on the other two shades",
+      "status": "supported",
+      "map_ids": ["M54"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T53",
+      "triple": ["Heath", "is shaded", "dark green"],
+      "qualifiers": {"year": 2010},
+      "span": "In the left panel, Heath and Vale are dark, Oak and Park are medium green, and Bay and Port are pale.",
+      "status": "supported",
+      "map_ids": ["M55"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T54",
+      "triple": ["Vale", "is shaded", "dark green"],
+      "qualifiers": {"year": 2010},
+      "span": "In the left panel, Heath and Vale are dark, Oak and Park are medium green, and Bay and Port are pale.",
+      "status": "supported",
+      "map_ids": ["M56"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T55",
+      "triple": ["Oak", "is shaded", "medium green"],
+      "qualifiers": {"year": 2010},
+      "span": "In the left panel, Heath and Vale are dark, Oak and Park are medium green, and Bay and Port are pale.",
+      "status": "supported",
+      "map_ids": ["M57"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T56",
+      "triple": ["Park", "is shaded", "medium green"],
+      "qualifiers": {"year": 2010},
+      "span": "In the left panel, Heath and Vale are dark, Oak and Park are medium green, and Bay and Port are pale.",
+      "status": "supported",
+      "map_ids": ["M58"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T57",
+      "triple": ["Bay", "is shaded", "pale green"],
+      "qualifiers": {"year": 2010},
+      "span": "In the left panel, Heath and Vale are dark, Oak and Park are medium green, and Bay and Port are pale.",
+      "status": "supported",
+      "map_ids": ["M59"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T58",
+      "triple": ["Port", "is shaded", "pale green"],
+      "qualifiers": {"year": 2010},
+      "span": "In the left panel, Heath and Vale are dark, Oak and Park are medium green, and Bay and Port are pale.",
+      "status": "supported",
+      "map_ids": ["M60"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T59",
+      "triple": ["Heath", "is shaded", "pale green"],
+      "qualifiers": {"year": 2020},
+      "span": "On the right, Heath, Vale and Park are pale, Oak is medium green, and Bay and Port are dark.",
+      "status": "supported",
+      "map_ids": ["M61"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T60",
+      "triple": ["Vale", "is shaded", "pale green"],
+      "qualifiers": {"year": 2020},
+      "span": "On the right, Heath, Vale and Park are pale, Oak is medium green, and Bay and Port are dark.",
+      "status": "supported",
+      "map_ids": ["M62"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T61",
+      "triple": ["Park", "is shaded", "pale green"],
+      "qualifiers": {"year": 2020},
+      "span": "On the right, Heath, Vale and Park are pale, Oak is medium green, and Bay and Port are dark.",
+      "status": "supported",
+      "map_ids": ["M63"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T62",
+      "triple": ["Oak", "is shaded", "medium green"],
+      "qualifiers": {"year": 2020},
+      "span": "On the right, Heath, Vale and Park are pale, Oak is medium green, and Bay and Port are dark.",
+      "status": "supported",
+      "map_ids": ["M64"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T63",
+      "triple": ["Bay", "is shaded", "dark green"],
+      "qualifiers": {"year": 2020},
+      "span": "On the right, Heath, Vale and Park are pale, Oak is medium green, and Bay and Port are dark.",
+      "status": "supported",
+      "map_ids": ["M65"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T64",
+      "triple": ["Port", "is shaded", "dark green"],
+      "qualifiers": {"year": 2020},
+      "span": "On the right, Heath, Vale and Park are pale, Oak is medium green, and Bay and Port are dark.",
+      "status": "supported",
+      "map_ids": ["M66"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T65",
+      "triple": ["Tree cover", "rose in", "Oak"],
+      "qualifiers": {"years": [2010, 2020], "measure": "share of land area"},
+      "span": "Oak’s share rose",
+      "status": "supported",
+      "map_ids": ["M4"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T66",
+      "triple": ["Oak", "has the same shade in", "both panels"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "its colour stayed the same",
+      "status": "supported",
+      "map_ids": ["M3"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T67",
+      "triple": ["Park", "became", "lighter green"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "Park became lighter",
+      "status": "supported",
+      "map_ids": ["M67"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T68",
+      "triple": ["Park", "has tree cover in", "20% to under 30%"],
+      "qualifiers": {"year": 2010, "measure": "share of land area"},
+      "span": "in both years trees covered at least 20% and less than 30% of its land",
+      "status": "supported",
+      "map_ids": ["M68"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T69",
+      "triple": ["Park", "has tree cover in", "20% to under 30%"],
+      "qualifiers": {"year": 2020, "measure": "share of land area"},
+      "span": "in both years trees covered at least 20% and less than 30% of its land",
+      "status": "supported",
+      "map_ids": ["M69"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T70",
+      "triple": ["Change in Park’s tree cover", "is", "undetermined"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "Those ranges leave open whether tree cover in Park rose, fell or stayed the same",
+      "status": "supported",
+      "map_ids": ["M70"],
+      "addresses": [],
+      "weight": 2
+    }
+  ],
+  "fluency": [
+    {"span": "Between 2010 and 2020, the share of land covered by trees fell in Glenford’s western districts and rose in its eastern districts.", "points": 0},
+    {"span": "The two maps use the same three greens, but the percentage ranges attached to them shift upward by ten percentage points in the second map.", "points": 0},
+    {"span": "The bold title “Glenford” sits at upper left, opposite the heading “Tree cover by district”.", "points": 0},
+    {"span": "Below a thin blue rule, the years are centred over two rectangular panels, 2010 on the left and 2020 on the right.", "points": 0},
+    {"span": "A fine vertical line separates them.", "points": 0},
+    {"span": "Each panel has an upward north arrow in the upper right and a two-part scale bar marked 0, 5 and 10 km in the lower right.", "points": 0},
+    {"span": "The two views match in scale and extent.", "points": 0},
+    {"span": "A dark outline encloses six districts arranged in two uneven rows.", "points": 0},
+    {"span": "From west to east, the northern row reads Heath, Oak and Bay, with Vale, Park and Port respectively below them.", "points": 0},
+    {"span": "White lines divide neighbours within each row.", "points": 0},
+    {"span": "A narrow blue river winds between the rows, bending south below Oak and widening where Bay and Port meet the coast.", "points": 0},
+    {"span": "Oak’s western boundary steps southwest from the northern edge toward the river, while the boundary between Vale and Park bulges east just below it.", "points": 0},
+    {"span": "Both coastal districts have jagged headlands projecting east into the pale blue water labelled “Saltwater Bay”.", "points": 0},
+    {"span": "Fine roads and small dots remain visible through the district colours.", "points": 0},
+    {"span": "On the cream land outside Glenford, Moor is just north of Heath and Brant is to the west near the river.", "points": 0},
+    {"span": "Rye is southwest of Vale and Fenn is south of Park.", "points": 0},
+    {"span": "Each legend below the maps is headed “Share of land area” and lists three swatches from lightest to darkest.", "points": 0},
+    {"span": "In 2010 pale green means 10% to under 20%, medium green 20% to under 30% and dark green 30% to under 40%.", "points": 0},
+    {"span": "In 2020 the same shades stand for 20% to under 30%, 30% to under 40% and 40% to under 50%, in that order.", "points": 0},
+    {"span": "Bold district names appear in white on dark green and in dark lettering on the other two shades.", "points": 0},
+    {"span": "In the left panel, Heath and Vale are dark, Oak and Park are medium green, and Bay and Port are pale.", "points": 0},
+    {"span": "On the right, Heath, Vale and Park are pale, Oak is medium green, and Bay and Port are dark.", "points": 0},
+    {"span": "Oak’s share rose even though its colour stayed the same.", "points": 0},
+    {"span": "Park became lighter, yet in both years trees covered at least 20% and less than 30% of its land.", "points": 0},
+    {"span": "Those ranges leave open whether tree cover in Park rose, fell or stayed the same.", "points": 0}
+  ],
+  "direct_one": false,
+  "review": false
+}

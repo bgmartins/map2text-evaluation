@@ -1,0 +1,1052 @@
+{
+  "purpose": "Compare the summits of the Fell Range and identify the steep descent to Fox Pass.",
+  "map": [
+    {
+      "id": "M1",
+      "triple": ["Thorn Peak", "is higher than", "Kite Hill"],
+      "qualifiers": {"range": "Fell Range", "Thorn Peak": "684 m", "Kite Hill": "524 m"},
+      "anchor": "Fell Range title and elevations beside the two summit triangles",
+      "importance": "essential"
+    },
+    {
+      "id": "M2",
+      "triple": ["Thorn Peak", "descends steeply toward", "Fox Pass"],
+      "qualifiers": {"direction": "east", "summit": "684 m", "pass": "370 m"},
+      "anchor": "North arrow, Fox Pass spot height and closely spaced contours east of Thorn Peak compared with its west slope",
+      "importance": "essential"
+    },
+    {
+      "id": "M3",
+      "triple": ["Contour interval", "is", "50 m"],
+      "qualifiers": {},
+      "anchor": "Elevation legend above the scale bar reads Contour interval 50 m",
+      "importance": "context"
+    },
+    {
+      "id": "M4",
+      "triple": ["Thorn Peak, Fox Pass and Kite Hill", "form", "a shallow diagonal across the middle"],
+      "qualifiers": {},
+      "anchor": "The three prominent elevation symbols run from left of centre to the lower right of centre",
+      "importance": "context"
+    },
+    {
+      "id": "M5",
+      "triple": ["Thorn Peak, Fox Pass and Kite Hill", "occur in order from", "west to east"],
+      "qualifiers": {"order": ["Thorn Peak", "Fox Pass", "Kite Hill"]},
+      "anchor": "Summit, spot height and summit in sequence opposite the north arrow",
+      "importance": "context"
+    },
+    {
+      "id": "M6",
+      "triple": ["Fine blue rule", "separates", "heading and map"],
+      "qualifiers": {},
+      "anchor": "Pale blue horizontal line above the map frame",
+      "importance": "context"
+    },
+    {
+      "id": "M7",
+      "triple": ["Fell Range title", "appears at", "upper left"],
+      "qualifiers": {"style": "bold"},
+      "anchor": "Large dark lettering at left above the rule",
+      "importance": "context"
+    },
+    {
+      "id": "M8",
+      "triple": ["Topographic map subtitle", "appears at", "upper right"],
+      "qualifiers": {},
+      "anchor": "Smaller right-aligned lettering above the rule",
+      "importance": "context"
+    },
+    {
+      "id": "M9",
+      "triple": ["Framed map", "occupies", "left two thirds of page"],
+      "qualifiers": {"approximate": true},
+      "anchor": "Thin rectangular border from the left margin to just beyond two thirds of the page width",
+      "importance": "context"
+    },
+    {
+      "id": "M10",
+      "triple": ["North", "points", "up the page"],
+      "qualifiers": {"symbol": "arrow marked N"},
+      "anchor": "Two-tone arrow below N at the top of the right column",
+      "importance": "context"
+    },
+    {
+      "id": "M11",
+      "triple": ["North arrow", "sits above", "right-hand key"],
+      "qualifiers": {},
+      "anchor": "Arrow above Elevation heading",
+      "importance": "context"
+    },
+    {
+      "id": "M12",
+      "triple": ["Scale bar", "sits at", "foot of right column"],
+      "qualifiers": {},
+      "anchor": "Bar below Hut and above Local grid in kilometres",
+      "importance": "context"
+    },
+    {
+      "id": "M13",
+      "triple": ["Scale bar", "spans", "1 km"],
+      "qualifiers": {"start": "0", "segments": 2},
+      "anchor": "Alternating dark and white bar with endpoints 0 and 1 km",
+      "importance": "context"
+    },
+    {
+      "id": "M14",
+      "triple": ["Scale bar", "has division at", "0.5 km"],
+      "qualifiers": {},
+      "anchor": "Tick labelled 0.5 at the colour change",
+      "importance": "context"
+    },
+    {
+      "id": "M15",
+      "triple": ["Local grid", "has eastings", "32 through 36"],
+      "qualifiers": {"units": "km", "direction": "left to right"},
+      "anchor": "Five vertical lines numbered on the bottom margin and kilometre note under scale",
+      "importance": "context"
+    },
+    {
+      "id": "M16",
+      "triple": ["Local grid", "has northings", "73 through 75"],
+      "qualifiers": {"units": "km", "direction": "bottom to top"},
+      "anchor": "Horizontal lines labelled 73, 74 and 75 at left and kilometre note under scale",
+      "importance": "context"
+    },
+    {
+      "id": "M17",
+      "triple": ["Upper legend", "has heading", "Elevation"],
+      "qualifiers": {},
+      "anchor": "Bold heading below the north arrow",
+      "importance": "context"
+    },
+    {
+      "id": "M18",
+      "triple": ["Solid triangle", "denotes", "summit"],
+      "qualifiers": {},
+      "anchor": "Triangle next to Summit and on both peaks",
+      "importance": "context"
+    },
+    {
+      "id": "M19",
+      "triple": ["Dot", "denotes", "spot height"],
+      "qualifiers": {},
+      "anchor": "Dark dot next to Spot height and at Fox Pass",
+      "importance": "context"
+    },
+    {
+      "id": "M20",
+      "triple": ["Brown line", "denotes", "contour"],
+      "qualifiers": {},
+      "anchor": "Brown stroke beside Contour",
+      "importance": "context"
+    },
+    {
+      "id": "M21",
+      "triple": ["Thorn Peak", "lies just north of", "grid line 74"],
+      "qualifiers": {},
+      "anchor": "Triangle just above horizontal line 74",
+      "importance": "context"
+    },
+    {
+      "id": "M22",
+      "triple": ["Thorn Peak", "lies between", "eastings 33 and 34"],
+      "qualifiers": {},
+      "anchor": "Triangle to the right of 33 and left of 34",
+      "importance": "context"
+    },
+    {
+      "id": "M23",
+      "triple": ["Fox Pass", "lies just southeast of", "grid intersection 34, 74"],
+      "qualifiers": {},
+      "anchor": "Fox Pass dot right of 34 and below 74",
+      "importance": "context"
+    },
+    {
+      "id": "M24",
+      "triple": ["Kite Hill", "lies just east of", "grid line 35"],
+      "qualifiers": {},
+      "anchor": "Kite Hill triangle immediately right of vertical line 35",
+      "importance": "context"
+    },
+    {
+      "id": "M25",
+      "triple": ["Kite Hill", "lies between", "northings 73 and 74"],
+      "qualifiers": {},
+      "anchor": "Kite Hill triangle below 74 and above 73",
+      "importance": "context"
+    },
+    {
+      "id": "M26",
+      "triple": ["Contours", "surround", "both summits in separate loops"],
+      "qualifiers": {},
+      "anchor": "Nested closed lines around the two dark triangles",
+      "importance": "context"
+    },
+    {
+      "id": "M27",
+      "triple": ["Open slopes", "have", "shaded cream background"],
+      "qualifiers": {},
+      "anchor": "Light cream relief inside and around summit loops",
+      "importance": "context"
+    },
+    {
+      "id": "M28",
+      "triple": ["Heavy contour", "is labelled", "300 m"],
+      "qualifiers": {},
+      "anchor": "Northeast and southwest corners on heavier brown lines",
+      "importance": "context"
+    },
+    {
+      "id": "M29",
+      "triple": ["Heavy contour", "is labelled", "400 m"],
+      "qualifiers": {},
+      "anchor": "Northwest flank and northeast side of Kite Hill on heavier brown lines",
+      "importance": "context"
+    },
+    {
+      "id": "M30",
+      "triple": ["Heavy contour", "is labelled", "500 m"],
+      "qualifiers": {},
+      "anchor": "Northwest of Thorn Peak and above Kite Hill on heavier brown lines",
+      "importance": "context"
+    },
+    {
+      "id": "M31",
+      "triple": ["Heavy contour", "is labelled", "600 m"],
+      "qualifiers": {},
+      "anchor": "Above and west of Thorn Peak on heavier brown lines",
+      "importance": "context"
+    },
+    {
+      "id": "M32",
+      "triple": ["600 m contour", "surrounds", "Thorn Peak"],
+      "qualifiers": {},
+      "anchor": "Closed brown loop labelled 600 above and west of the 684 m summit",
+      "importance": "context"
+    },
+    {
+      "id": "M33",
+      "triple": ["Highest labelled contour around Kite Hill", "has elevation", "500 m"],
+      "qualifiers": {},
+      "anchor": "Innermost brown loop north of the 524 m summit carries a 500 label",
+      "importance": "context"
+    },
+    {
+      "id": "M34",
+      "triple": ["Thorn Peak contours", "are spaced more widely west than", "toward Fox Pass"],
+      "qualifiers": {},
+      "anchor": "Gaps between 500 and 600 m loops are much wider west of Thorn Peak than east of it",
+      "importance": "context"
+    },
+    {
+      "id": "M35",
+      "triple": ["Land cover and feature symbols", "appear below", "second horizontal rule"],
+      "qualifiers": {},
+      "anchor": "Short blue line below Contour interval 50 m",
+      "importance": "context"
+    },
+    {
+      "id": "M36",
+      "triple": ["Pale green", "denotes", "woodland"],
+      "qualifiers": {},
+      "anchor": "Green rectangle beside Woodland",
+      "importance": "context"
+    },
+    {
+      "id": "M37",
+      "triple": ["Blue line", "denotes", "stream"],
+      "qualifiers": {},
+      "anchor": "Blue wavy line beside Stream",
+      "importance": "context"
+    },
+    {
+      "id": "M38",
+      "triple": ["Red dashes", "denote", "footpath"],
+      "qualifiers": {},
+      "anchor": "Dashed red line beside Footpath",
+      "importance": "context"
+    },
+    {
+      "id": "M39",
+      "triple": ["Small dark square", "denotes", "hut"],
+      "qualifiers": {},
+      "anchor": "Small dark square beside Hut",
+      "importance": "context"
+    },
+    {
+      "id": "M40",
+      "triple": ["Ash Wood", "lies in", "northwest corner"],
+      "qualifiers": {},
+      "anchor": "Slanted green label on the northwest woodland patch above line 75",
+      "importance": "context"
+    },
+    {
+      "id": "M41",
+      "triple": ["Dale Wood", "lies southeast of", "Kite Hill"],
+      "qualifiers": {},
+      "anchor": "Green label below line 73 and to the right of the Kite Hill summit",
+      "importance": "context"
+    },
+    {
+      "id": "M42",
+      "triple": ["Carr Beck", "extends from north of Fox Pass to", "north edge"],
+      "qualifiers": {},
+      "anchor": "Blue line beside the sloping Carr Beck label between grid lines 34 and 35",
+      "importance": "context"
+    },
+    {
+      "id": "M43",
+      "triple": ["Fox Beck", "extends from south of Fox Pass to", "south edge"],
+      "qualifiers": {},
+      "anchor": "Blue course by Fox Beck below the pass and just east of line 34",
+      "importance": "context"
+    },
+    {
+      "id": "M44",
+      "triple": ["Unlabelled stream", "crosses", "southwest corner"],
+      "qualifiers": {},
+      "anchor": "Short blue watercourse southwest of Dale Hut running to the bottom frame",
+      "importance": "context"
+    },
+    {
+      "id": "M45",
+      "triple": ["Ash Hut", "lies between", "eastings 32 and 33"],
+      "qualifiers": {},
+      "anchor": "Western square east of 32 and west of 33",
+      "importance": "context"
+    },
+    {
+      "id": "M46",
+      "triple": ["Ash Hut", "lies south of", "northing 74"],
+      "qualifiers": {},
+      "anchor": "Ash Hut square below grid line 74",
+      "importance": "context"
+    },
+    {
+      "id": "M47",
+      "triple": ["Dale Hut", "lies just northeast of", "grid intersection 33, 73"],
+      "qualifiers": {},
+      "anchor": "Southern hut just right of 33 and above 73",
+      "importance": "context"
+    },
+    {
+      "id": "M48",
+      "triple": ["Cairn Hut", "lies southwest of", "grid intersection 36, 75"],
+      "qualifiers": {},
+      "anchor": "Upper right hut left of 36 and below 75",
+      "importance": "context"
+    },
+    {
+      "id": "M49",
+      "triple": ["Thorn Peak footpath", "enters at", "west edge"],
+      "qualifiers": {},
+      "anchor": "Dashes at left margin below grid line 74",
+      "importance": "context"
+    },
+    {
+      "id": "M50",
+      "triple": ["Thorn Peak footpath", "passes", "Ash Hut"],
+      "qualifiers": {},
+      "anchor": "Square on the path close to grid line 32",
+      "importance": "context"
+    },
+    {
+      "id": "M51",
+      "triple": ["Footpath from Ash Hut", "climbs northeast to", "Thorn Peak"],
+      "qualifiers": {},
+      "anchor": "Dashes run up and right across rising contours to the summit triangle",
+      "importance": "context"
+    },
+    {
+      "id": "M52",
+      "triple": ["Dale Hut path", "enters near", "southwest corner"],
+      "qualifiers": {},
+      "anchor": "Dashes reaching bottom edge just east of line 32",
+      "importance": "context"
+    },
+    {
+      "id": "M53",
+      "triple": ["Dale Hut path", "passes south of Thorn Peak via", "Dale Hut"],
+      "qualifiers": {},
+      "anchor": "Red dashes past Dale Hut square south of the 500 m loop around Thorn Peak",
+      "importance": "context"
+    },
+    {
+      "id": "M54",
+      "triple": ["Dale Hut path", "turns northeast toward", "Fox Pass"],
+      "qualifiers": {},
+      "anchor": "Trail bends across line 34 toward the spot height",
+      "importance": "context"
+    },
+    {
+      "id": "M55",
+      "triple": ["Footpath", "forks north of", "Fox Pass"],
+      "qualifiers": {},
+      "anchor": "Y junction immediately above the Fox Pass dot",
+      "importance": "context"
+    },
+    {
+      "id": "M56",
+      "triple": ["Southeastern branch", "climbs to", "Kite Hill"],
+      "qualifiers": {},
+      "anchor": "Southeast dashes cross the contours to the triangle marked 524 m",
+      "importance": "context"
+    },
+    {
+      "id": "M57",
+      "triple": ["Northern branch", "turns east past", "Cairn Hut"],
+      "qualifiers": {},
+      "anchor": "Upper dashes bend right above the 400 m contour to the Cairn Hut square",
+      "importance": "context"
+    },
+    {
+      "id": "M58",
+      "triple": ["Cairn Hut path", "continues to", "east edge"],
+      "qualifiers": {},
+      "anchor": "Dashes beyond Cairn Hut reach the northeast part of the frame",
+      "importance": "context"
+    }
+  ],
+  "text": [
+    {
+      "id": "T1",
+      "triple": ["Thorn Peak", "is higher than", "Kite Hill"],
+      "qualifiers": {"range": "Fell Range"},
+      "span": "In the Fell Range, Thorn Peak stands higher than Kite Hill",
+      "status": "supported",
+      "map_ids": ["M1"],
+      "addresses": ["M1"],
+      "weight": 3
+    },
+    {
+      "id": "T2",
+      "triple": ["Thorn Peak", "descends steeply toward", "Fox Pass"],
+      "qualifiers": {"direction": "east"},
+      "span": "drops steeply east to Fox Pass",
+      "status": "supported",
+      "map_ids": ["M2"],
+      "addresses": ["M2"],
+      "weight": 3
+    },
+    {
+      "id": "T3",
+      "triple": ["Thorn Peak, Fox Pass and Kite Hill", "form", "a shallow diagonal across the middle"],
+      "qualifiers": {},
+      "span": "a shallow diagonal across the middle of the map",
+      "status": "supported",
+      "map_ids": ["M4"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T4",
+      "triple": ["Thorn Peak, Fox Pass and Kite Hill", "occur in order from", "west to east"],
+      "qualifiers": {"order": ["Thorn Peak", "Fox Pass", "Kite Hill"]},
+      "span": "from Thorn Peak in the west through the pass to Kite Hill in the east",
+      "status": "supported",
+      "map_ids": ["M5"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T5",
+      "triple": ["Thorn Peak", "has elevation", "684 m"],
+      "qualifiers": {},
+      "span": "Their elevations in that order are 684 m, 370 m and 524 m.",
+      "status": "supported",
+      "map_ids": ["M1"],
+      "addresses": ["M1"],
+      "weight": 2
+    },
+    {
+      "id": "T6",
+      "triple": ["Fox Pass", "has elevation", "370 m"],
+      "qualifiers": {},
+      "span": "Their elevations in that order are 684 m, 370 m and 524 m.",
+      "status": "supported",
+      "map_ids": ["M2"],
+      "addresses": ["M2"],
+      "weight": 2
+    },
+    {
+      "id": "T7",
+      "triple": ["Kite Hill", "has elevation", "524 m"],
+      "qualifiers": {},
+      "span": "Their elevations in that order are 684 m, 370 m and 524 m.",
+      "status": "supported",
+      "map_ids": ["M1"],
+      "addresses": ["M1"],
+      "weight": 2
+    },
+    {
+      "id": "T8",
+      "triple": ["Fine blue rule", "separates", "heading and map"],
+      "qualifiers": {},
+      "span": "A fine blue rule separates the heading from the map",
+      "status": "supported",
+      "map_ids": ["M6"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T9",
+      "triple": ["Fell Range title", "appears at", "upper left"],
+      "qualifiers": {"style": "bold"},
+      "span": "“Fell Range” in bold at upper left",
+      "status": "supported",
+      "map_ids": ["M7"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T10",
+      "triple": ["Topographic map subtitle", "appears at", "upper right"],
+      "qualifiers": {},
+      "span": "“Topographic map” at upper right",
+      "status": "supported",
+      "map_ids": ["M8"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T11",
+      "triple": ["Framed map", "occupies", "left two thirds of page"],
+      "qualifiers": {"approximate": true},
+      "span": "The framed map occupies roughly the left two thirds of the page",
+      "status": "supported",
+      "map_ids": ["M9"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T12",
+      "triple": ["North", "points", "up the page"],
+      "qualifiers": {"symbol": "arrow marked N"},
+      "span": "An arrow marked N points straight up",
+      "status": "supported",
+      "map_ids": ["M10"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T13",
+      "triple": ["North arrow", "sits above", "right-hand key"],
+      "qualifiers": {},
+      "span": "above the key on the right",
+      "status": "supported",
+      "map_ids": ["M11"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T14",
+      "triple": ["Scale bar", "sits at", "foot of right column"],
+      "qualifiers": {},
+      "span": "At the foot of this column",
+      "status": "supported",
+      "map_ids": ["M12"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T15",
+      "triple": ["Scale bar", "spans", "1 km"],
+      "qualifiers": {"start": "0", "segments": 2},
+      "span": "a two-part scale runs from 0 to 1 km",
+      "status": "supported",
+      "map_ids": ["M13"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T16",
+      "triple": ["Scale bar", "has division at", "0.5 km"],
+      "qualifiers": {},
+      "span": "a division at 0.5 km",
+      "status": "supported",
+      "map_ids": ["M14"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T17",
+      "triple": ["Local grid", "has eastings", "32 through 36"],
+      "qualifiers": {"units": "km", "direction": "left to right"},
+      "span": "local kilometre grid reads 32 to 36 from left to right along the bottom",
+      "status": "supported",
+      "map_ids": ["M15"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T18",
+      "triple": ["Local grid", "has northings", "73 through 75"],
+      "qualifiers": {"units": "km", "direction": "bottom to top"},
+      "span": "73 to 75 from bottom to top along the left edge",
+      "status": "supported",
+      "map_ids": ["M16"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T19",
+      "triple": ["Upper legend", "has heading", "Elevation"],
+      "qualifiers": {},
+      "span": "The key headed “Elevation”",
+      "status": "supported",
+      "map_ids": ["M17"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T20",
+      "triple": ["Solid triangle", "denotes", "summit"],
+      "qualifiers": {},
+      "span": "a solid triangle with “Summit”",
+      "status": "supported",
+      "map_ids": ["M18"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T21",
+      "triple": ["Dot", "denotes", "spot height"],
+      "qualifiers": {},
+      "span": "a dot with “Spot height”",
+      "status": "supported",
+      "map_ids": ["M19"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T22",
+      "triple": ["Brown line", "denotes", "contour"],
+      "qualifiers": {},
+      "span": "a brown line with “Contour”",
+      "status": "supported",
+      "map_ids": ["M20"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T23",
+      "triple": ["Thorn Peak", "lies just north of", "grid line 74"],
+      "qualifiers": {},
+      "span": "just north of grid line 74",
+      "status": "supported",
+      "map_ids": ["M21"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T24",
+      "triple": ["Thorn Peak", "lies between", "eastings 33 and 34"],
+      "qualifiers": {},
+      "span": "between lines 33 and 34",
+      "status": "supported",
+      "map_ids": ["M22"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T25",
+      "triple": ["Fox Pass", "lies just southeast of", "grid intersection 34, 74"],
+      "qualifiers": {},
+      "span": "Fox Pass sits just southeast of the intersection of 34 and 74",
+      "status": "supported",
+      "map_ids": ["M23"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T26",
+      "triple": ["Kite Hill", "lies just east of", "grid line 35"],
+      "qualifiers": {},
+      "span": "Kite Hill is a little east of 35",
+      "status": "supported",
+      "map_ids": ["M24"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T27",
+      "triple": ["Kite Hill", "lies between", "northings 73 and 74"],
+      "qualifiers": {},
+      "span": "between 73 and 74",
+      "status": "supported",
+      "map_ids": ["M25"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T28",
+      "triple": ["Contour interval", "is", "50 m"],
+      "qualifiers": {},
+      "span": "50 m intervals",
+      "status": "supported",
+      "map_ids": ["M3"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T29",
+      "triple": ["Contours", "surround", "both summits in separate loops"],
+      "qualifiers": {},
+      "span": "loop around the summits",
+      "status": "supported",
+      "map_ids": ["M26"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T30",
+      "triple": ["Open slopes", "have", "shaded cream background"],
+      "qualifiers": {},
+      "span": "a shaded cream background",
+      "status": "supported",
+      "map_ids": ["M27"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T31",
+      "triple": ["Heavy contour", "is labelled", "300 m"],
+      "qualifiers": {},
+      "span": "Heavier lines carry labels of 300, 400, 500 and 600 m.",
+      "status": "supported",
+      "map_ids": ["M28"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T32",
+      "triple": ["Heavy contour", "is labelled", "400 m"],
+      "qualifiers": {},
+      "span": "Heavier lines carry labels of 300, 400, 500 and 600 m.",
+      "status": "supported",
+      "map_ids": ["M29"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T33",
+      "triple": ["Heavy contour", "is labelled", "500 m"],
+      "qualifiers": {},
+      "span": "Heavier lines carry labels of 300, 400, 500 and 600 m.",
+      "status": "supported",
+      "map_ids": ["M30"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T34",
+      "triple": ["Heavy contour", "is labelled", "600 m"],
+      "qualifiers": {},
+      "span": "Heavier lines carry labels of 300, 400, 500 and 600 m.",
+      "status": "supported",
+      "map_ids": ["M31"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T35",
+      "triple": ["600 m contour", "surrounds", "Thorn Peak"],
+      "qualifiers": {},
+      "span": "The 600 m contour encloses Thorn Peak",
+      "status": "supported",
+      "map_ids": ["M32"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T36",
+      "triple": ["Highest labelled contour around Kite Hill", "has elevation", "500 m"],
+      "qualifiers": {},
+      "span": "the highest labelled loop around Kite Hill is 500 m",
+      "status": "supported",
+      "map_ids": ["M33"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T37",
+      "triple": ["Thorn Peak contours", "are spaced more widely west than", "toward Fox Pass"],
+      "qualifiers": {},
+      "span": "spread out on Thorn Peak’s western flank and crowd together on the side facing the pass",
+      "status": "supported",
+      "map_ids": ["M34"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T38",
+      "triple": ["Land cover and feature symbols", "appear below", "second horizontal rule"],
+      "qualifiers": {},
+      "span": "Below a second rule",
+      "status": "supported",
+      "map_ids": ["M35"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T39",
+      "triple": ["Pale green", "denotes", "woodland"],
+      "qualifiers": {},
+      "span": "woodland in pale green",
+      "status": "supported",
+      "map_ids": ["M36"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T40",
+      "triple": ["Blue line", "denotes", "stream"],
+      "qualifiers": {},
+      "span": "streams in blue",
+      "status": "supported",
+      "map_ids": ["M37"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T41",
+      "triple": ["Red dashes", "denote", "footpath"],
+      "qualifiers": {},
+      "span": "footpaths in red dashes",
+      "status": "supported",
+      "map_ids": ["M38"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T42",
+      "triple": ["Small dark square", "denotes", "hut"],
+      "qualifiers": {},
+      "span": "huts as small dark squares",
+      "status": "supported",
+      "map_ids": ["M39"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T43",
+      "triple": ["Ash Wood", "lies in", "northwest corner"],
+      "qualifiers": {},
+      "span": "Ash Wood occupies part of the northwest corner",
+      "status": "supported",
+      "map_ids": ["M40"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T44",
+      "triple": ["Dale Wood", "lies southeast of", "Kite Hill"],
+      "qualifiers": {},
+      "span": "Dale Wood lies southeast of Kite Hill",
+      "status": "supported",
+      "map_ids": ["M41"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T45",
+      "triple": ["Carr Beck", "extends from north of Fox Pass to", "north edge"],
+      "qualifiers": {},
+      "span": "Carr Beck winds from north of Fox Pass to the top edge",
+      "status": "supported",
+      "map_ids": ["M42"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T46",
+      "triple": ["Fox Beck", "extends from south of Fox Pass to", "south edge"],
+      "qualifiers": {},
+      "span": "Fox Beck extends south of the pass to the bottom edge",
+      "status": "supported",
+      "map_ids": ["M43"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T47",
+      "triple": ["Unlabelled stream", "crosses", "southwest corner"],
+      "qualifiers": {},
+      "span": "an unnamed stream crosses the southwestern corner",
+      "status": "supported",
+      "map_ids": ["M44"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T48",
+      "triple": ["Ash Hut", "lies between", "eastings 32 and 33"],
+      "qualifiers": {},
+      "span": "Ash Hut lies between grid lines 32 and 33",
+      "status": "supported",
+      "map_ids": ["M45"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T49",
+      "triple": ["Ash Hut", "lies south of", "northing 74"],
+      "qualifiers": {},
+      "span": "south of line 74",
+      "status": "supported",
+      "map_ids": ["M46"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T50",
+      "triple": ["Dale Hut", "lies just northeast of", "grid intersection 33, 73"],
+      "qualifiers": {},
+      "span": "Dale Hut sits just northeast of the crossing of lines 33 and 73",
+      "status": "supported",
+      "map_ids": ["M47"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T51",
+      "triple": ["Cairn Hut", "lies southwest of", "grid intersection 36, 75"],
+      "qualifiers": {},
+      "span": "Cairn Hut is southwest of the crossing of 36 and 75",
+      "status": "supported",
+      "map_ids": ["M48"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T52",
+      "triple": ["Thorn Peak footpath", "enters at", "west edge"],
+      "qualifiers": {},
+      "span": "One footpath enters from the west",
+      "status": "supported",
+      "map_ids": ["M49"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T53",
+      "triple": ["Thorn Peak footpath", "passes", "Ash Hut"],
+      "qualifiers": {},
+      "span": "passes Ash Hut",
+      "status": "supported",
+      "map_ids": ["M50"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T54",
+      "triple": ["Footpath from Ash Hut", "climbs northeast to", "Thorn Peak"],
+      "qualifiers": {},
+      "span": "climbs northeast to Thorn Peak",
+      "status": "supported",
+      "map_ids": ["M51"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T55",
+      "triple": ["Dale Hut path", "enters near", "southwest corner"],
+      "qualifiers": {},
+      "span": "Another enters near the southwest corner",
+      "status": "supported",
+      "map_ids": ["M52"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T56",
+      "triple": ["Dale Hut path", "passes south of Thorn Peak via", "Dale Hut"],
+      "qualifiers": {},
+      "span": "skirts the southern side of Thorn Peak past Dale Hut",
+      "status": "supported",
+      "map_ids": ["M53"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T57",
+      "triple": ["Dale Hut path", "turns northeast toward", "Fox Pass"],
+      "qualifiers": {},
+      "span": "bends northeast to Fox Pass",
+      "status": "supported",
+      "map_ids": ["M54"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T58",
+      "triple": ["Footpath", "forks north of", "Fox Pass"],
+      "qualifiers": {},
+      "span": "Just north of the pass the path forks",
+      "status": "supported",
+      "map_ids": ["M55"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T59",
+      "triple": ["Southeastern branch", "climbs to", "Kite Hill"],
+      "qualifiers": {},
+      "span": "The southeastern branch climbs to Kite Hill",
+      "status": "supported",
+      "map_ids": ["M56"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T60",
+      "triple": ["Northern branch", "turns east past", "Cairn Hut"],
+      "qualifiers": {},
+      "span": "the other turns east past Cairn Hut",
+      "status": "supported",
+      "map_ids": ["M57"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T61",
+      "triple": ["Cairn Hut path", "continues to", "east edge"],
+      "qualifiers": {},
+      "span": "continues to the right edge",
+      "status": "supported",
+      "map_ids": ["M58"],
+      "addresses": [],
+      "weight": 2
+    }
+  ],
+  "fluency": [
+    {"span": "In the Fell Range, Thorn Peak stands higher than Kite Hill and drops steeply east to Fox Pass.", "points": 0},
+    {"span": "The three landmarks form a shallow diagonal across the middle of the map, from Thorn Peak in the west through the pass to Kite Hill in the east.", "points": 0},
+    {"span": "Their elevations in that order are 684 m, 370 m and 524 m.", "points": 0},
+    {"span": "A fine blue rule separates the heading from the map, with “Fell Range” in bold at upper left and “Topographic map” at upper right.", "points": 0},
+    {"span": "The framed map occupies roughly the left two thirds of the page.", "points": 0},
+    {"span": "An arrow marked N points straight up above the key on the right.", "points": 0},
+    {"span": "At the foot of this column, a two-part scale runs from 0 to 1 km, with a division at 0.5 km.", "points": 0},
+    {"span": "The local kilometre grid reads 32 to 36 from left to right along the bottom and 73 to 75 from bottom to top along the left edge.", "points": 0},
+    {"span": "The key headed “Elevation” pairs a solid triangle with “Summit”, a dot with “Spot height” and a brown line with “Contour”.", "points": 0},
+    {"span": "Thorn Peak lies just north of grid line 74 between lines 33 and 34.", "points": 0},
+    {"span": "Fox Pass sits just southeast of the intersection of 34 and 74, while Kite Hill is a little east of 35 between 73 and 74.", "points": 0},
+    {"span": "Brown contours at 50 m intervals loop around the summits on a shaded cream background.", "points": 0},
+    {"span": "Heavier lines carry labels of 300, 400, 500 and 600 m.", "points": 0},
+    {"span": "The 600 m contour encloses Thorn Peak, while the highest labelled loop around Kite Hill is 500 m.", "points": 0},
+    {"span": "The lines spread out on Thorn Peak’s western flank and crowd together on the side facing the pass.", "points": 0},
+    {"span": "Below a second rule, the key shows woodland in pale green, streams in blue, footpaths in red dashes and huts as small dark squares.", "points": 0},
+    {"span": "Ash Wood occupies part of the northwest corner and Dale Wood lies southeast of Kite Hill.", "points": 0},
+    {"span": "Carr Beck winds from north of Fox Pass to the top edge.", "points": 0},
+    {"span": "Fox Beck extends south of the pass to the bottom edge, and an unnamed stream crosses the southwestern corner.", "points": 0},
+    {"span": "Ash Hut lies between grid lines 32 and 33, south of line 74.", "points": 0},
+    {"span": "Dale Hut sits just northeast of the crossing of lines 33 and 73, and Cairn Hut is southwest of the crossing of 36 and 75.", "points": 0},
+    {"span": "One footpath enters from the west, passes Ash Hut and climbs northeast to Thorn Peak.", "points": 0},
+    {"span": "Another enters near the southwest corner, skirts the southern side of Thorn Peak past Dale Hut and bends northeast to Fox Pass.", "points": 0},
+    {"span": "Just north of the pass the path forks.", "points": 0},
+    {"span": "The southeastern branch climbs to Kite Hill, while the other turns east past Cairn Hut and continues to the right edge.", "points": 0}
+  ],
+  "direct_one": false,
+  "review": false
+}

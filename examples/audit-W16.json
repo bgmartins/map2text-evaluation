@@ -1,0 +1,625 @@
+{
+  "purpose": "Follow the highlighted walk from the station to the museum.",
+  "map": [
+    {
+      "id": "M1",
+      "triple": ["Walk", "starts at", "Station"],
+      "qualifiers": {},
+      "anchor": "Open start circle at Station, with arrows away from it.",
+      "importance": "essential"
+    },
+    {
+      "id": "M2",
+      "triple": ["Walk", "ends at", "Museum"],
+      "qualifiers": {},
+      "anchor": "Red destination pin at the right end of the line.",
+      "importance": "essential"
+    },
+    {
+      "id": "M3",
+      "triple": ["Walk", "turns at", "Library"],
+      "qualifiers": {},
+      "anchor": "Book symbol and Library label at the bend.",
+      "importance": "essential"
+    },
+    {
+      "id": "M4",
+      "triple": ["Walk", "turns", "right"],
+      "qualifiers": {"at": "Library", "from": "Hill Street", "onto": "Lake Road"},
+      "anchor": "Upward arrow on Hill Street followed by rightward arrows on Lake Road.",
+      "importance": "essential"
+    },
+    {
+      "id": "M5",
+      "triple": ["Walk", "approaches via", "Hill Street"],
+      "qualifiers": {},
+      "anchor": "Vertical street label beside the first segment.",
+      "importance": "context"
+    },
+    {
+      "id": "M6",
+      "triple": ["Walk", "continues along", "Lake Road"],
+      "qualifiers": {},
+      "anchor": "Street label above the horizontal segment.",
+      "importance": "context"
+    },
+    {
+      "id": "M7",
+      "triple": ["Walk", "follows", "two perpendicular street segments"],
+      "qualifiers": {},
+      "anchor": "Vertical and horizontal legs meeting at one bend.",
+      "importance": "context"
+    },
+    {
+      "id": "M8",
+      "triple": ["Route line", "uses", "a thick teal stroke"],
+      "qualifiers": {},
+      "anchor": "Continuous dark teal stroke inside two white streets.",
+      "importance": "context"
+    },
+    {
+      "id": "M9",
+      "triple": ["Start", "has approximate page position", "30% across and 80% down"],
+      "qualifiers": {"frame": "page", "precision": "approximate"},
+      "anchor": "Ring at the foot of the vertical line.",
+      "importance": "context"
+    },
+    {
+      "id": "M10",
+      "triple": ["Start", "is marked by", "a white disc with a teal rim"],
+      "qualifiers": {},
+      "anchor": "Open circle centred on Hill Street.",
+      "importance": "context"
+    },
+    {
+      "id": "M11",
+      "triple": ["Station label", "is right of", "the start marker"],
+      "qualifiers": {},
+      "anchor": "Bold lettering next to the teal ring.",
+      "importance": "context"
+    },
+    {
+      "id": "M12",
+      "triple": ["Station building", "lies below", "the start marker"],
+      "qualifiers": {},
+      "anchor": "Horizontal beige rectangle under the starting point.",
+      "importance": "context"
+    },
+    {
+      "id": "M13",
+      "triple": ["Station building", "overlaps", "parallel railway tracks"],
+      "qualifiers": {},
+      "anchor": "Lines running along the bottom of the map.",
+      "importance": "context"
+    },
+    {
+      "id": "M14",
+      "triple": ["Walk", "heads up along", "Hill Street"],
+      "qualifiers": {"frame": "page"},
+      "anchor": "Upward arrow in the vertical leg.",
+      "importance": "context"
+    },
+    {
+      "id": "M15",
+      "triple": ["Hill Street label", "runs vertically to the left of", "the first segment"],
+      "qualifiers": {},
+      "anchor": "Rotated lettering parallel to the vertical stroke.",
+      "importance": "context"
+    },
+    {
+      "id": "M16",
+      "triple": ["First route segment", "has", "one arrowhead"],
+      "qualifiers": {},
+      "anchor": "Teal arrow near the midpoint of Hill Street.",
+      "importance": "context"
+    },
+    {
+      "id": "M17",
+      "triple": ["Walk", "first crosses", "Market St"],
+      "qualifiers": {},
+      "anchor": "Horizontal street below the junction with Lake Road.",
+      "importance": "context"
+    },
+    {
+      "id": "M18",
+      "triple": ["Library building", "occupies", "the upper left corner of the junction"],
+      "qualifiers": {"frame": "page"},
+      "anchor": "Beige footprint left of Hill Street and above Lake Road.",
+      "importance": "context"
+    },
+    {
+      "id": "M19",
+      "triple": ["Library symbol", "shows", "a white open book in a dark circle"],
+      "qualifiers": {},
+      "anchor": "Circular icon beside Library.",
+      "importance": "context"
+    },
+    {
+      "id": "M20",
+      "triple": ["Junction", "has striped crossings on", "all four approaches"],
+      "qualifiers": {},
+      "anchor": "Small groups of stripes around the bend, partly covered by the line.",
+      "importance": "context"
+    },
+    {
+      "id": "M21",
+      "triple": ["Turn", "is about", "a little over a third of the way down the page"],
+      "qualifiers": {"frame": "page", "precision": "approximate"},
+      "anchor": "Turn near the centre line of Lake Road.",
+      "importance": "context"
+    },
+    {
+      "id": "M22",
+      "triple": ["Second segment", "extends rightward for about", "twice the drawn length of the first segment"],
+      "qualifiers": {"frame": "page", "precision": "approximate"},
+      "anchor": "Horizontal stroke compared with the height of the vertical stroke.",
+      "importance": "context"
+    },
+    {
+      "id": "M23",
+      "triple": ["Second segment", "has", "two rightward arrowheads"],
+      "qualifiers": {},
+      "anchor": "Arrows along Lake Road.",
+      "importance": "context"
+    },
+    {
+      "id": "M24",
+      "triple": ["Destination", "is marked by", "a red pin with a white centre"],
+      "qualifiers": {},
+      "anchor": "Teardrop symbol at the right end.",
+      "importance": "context"
+    },
+    {
+      "id": "M25",
+      "triple": ["Destination", "is about", "80% across the page"],
+      "qualifiers": {"frame": "page", "precision": "approximate"},
+      "anchor": "Pin near the right edge.",
+      "importance": "context"
+    },
+    {
+      "id": "M26",
+      "triple": ["Lake Road label", "is above", "the first rightward arrow"],
+      "qualifiers": {},
+      "anchor": "Road name between the junction and the museum.",
+      "importance": "context"
+    },
+    {
+      "id": "M27",
+      "triple": ["Museum label", "appears on", "a pale rectangular footprint above the pin"],
+      "qualifiers": {},
+      "anchor": "Large beige building behind the Museum label.",
+      "importance": "context"
+    },
+    {
+      "id": "M28",
+      "triple": ["Hill Street", "meets", "Grove Lane"],
+      "qualifiers": {},
+      "anchor": "White street continuing upward past the library to the top cross street.",
+      "importance": "context"
+    },
+    {
+      "id": "M29",
+      "triple": ["White roads", "separate", "grey blocks with beige building footprints"],
+      "qualifiers": {},
+      "anchor": "Grid of filled rectangles on both sides of Hill Street.",
+      "importance": "context"
+    },
+    {
+      "id": "M30",
+      "triple": ["Riverside Park", "lies opposite", "the Museum"],
+      "qualifiers": {},
+      "anchor": "Park label below Lake Road, opposite the pin.",
+      "importance": "context"
+    },
+    {
+      "id": "M31",
+      "triple": ["Riverside Park", "occupies", "the light green lower right corner"],
+      "qualifiers": {},
+      "anchor": "Park area extending to the right and bottom edges.",
+      "importance": "context"
+    },
+    {
+      "id": "M32",
+      "triple": ["River", "curves between", "bottom and right edges of the park"],
+      "qualifiers": {"frame": "page"},
+      "anchor": "Wide blue band in the lower right.",
+      "importance": "context"
+    },
+    {
+      "id": "M33",
+      "triple": ["White paths", "run along", "both banks"],
+      "qualifiers": {},
+      "anchor": "Thin white lines on each side of the water.",
+      "importance": "context"
+    },
+    {
+      "id": "M34",
+      "triple": ["Green circles", "depict", "trees on both riverbanks"],
+      "qualifiers": {},
+      "anchor": "Small green circles scattered across the park.",
+      "importance": "context"
+    },
+    {
+      "id": "M35",
+      "triple": ["Walk", "does not cross", "the river"],
+      "qualifiers": {"negated": true},
+      "anchor": "Route ends on Lake Road before the river.",
+      "importance": "context"
+    }
+  ],
+  "text": [
+    {
+      "id": "T1",
+      "triple": ["Walk", "starts at", "Station"],
+      "qualifiers": {},
+      "span": "The map shows a walk from the Station to the Museum along an L-shaped route through a street grid.",
+      "status": "supported",
+      "map_ids": ["M1"],
+      "addresses": ["M1"],
+      "weight": 2
+    },
+    {
+      "id": "T2",
+      "triple": ["Walk", "ends at", "Museum"],
+      "qualifiers": {},
+      "span": "The map shows a walk from the Station to the Museum along an L-shaped route through a street grid.",
+      "status": "supported",
+      "map_ids": ["M2"],
+      "addresses": ["M2"],
+      "weight": 2
+    },
+    {
+      "id": "T3",
+      "triple": ["Walk", "follows", "two perpendicular street segments"],
+      "qualifiers": {},
+      "span": "The map shows a walk from the Station to the Museum along an L-shaped route through a street grid.",
+      "status": "supported",
+      "map_ids": ["M7"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T4",
+      "triple": ["Route line", "uses", "a thick teal stroke"],
+      "qualifiers": {},
+      "span": "A thick teal line starts in the lower part of the map, about 30% of the way across from the left and 80% of the way down.",
+      "status": "supported",
+      "map_ids": ["M8"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T5",
+      "triple": ["Start", "has approximate page position", "30% across and 80% down"],
+      "qualifiers": {"frame": "page", "precision": "approximate"},
+      "span": "A thick teal line starts in the lower part of the map, about 30% of the way across from the left and 80% of the way down.",
+      "status": "supported",
+      "map_ids": ["M9"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T6",
+      "triple": ["Start", "is marked by", "a white disc with a teal rim"],
+      "qualifiers": {},
+      "span": "The starting point is a white disc with a teal rim immediately to the left of the bold Station label.",
+      "status": "supported",
+      "map_ids": ["M10"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T7",
+      "triple": ["Station label", "is right of", "the start marker"],
+      "qualifiers": {},
+      "span": "The starting point is a white disc with a teal rim immediately to the left of the bold Station label.",
+      "status": "supported",
+      "map_ids": ["M11"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T8",
+      "triple": ["Station building", "lies below", "the start marker"],
+      "qualifiers": {},
+      "span": "Just below it, a long beige building overlaps several parallel railway tracks near the bottom edge.",
+      "status": "supported",
+      "map_ids": ["M12"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T9",
+      "triple": ["Station building", "overlaps", "parallel railway tracks"],
+      "qualifiers": {},
+      "span": "Just below it, a long beige building overlaps several parallel railway tracks near the bottom edge.",
+      "status": "supported",
+      "map_ids": ["M13"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T10",
+      "triple": ["Walk", "approaches via", "Hill Street"],
+      "qualifiers": {},
+      "span": "From the station, the route follows Hill Street straight up the page.",
+      "status": "supported",
+      "map_ids": ["M5"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T11",
+      "triple": ["Walk", "heads up along", "Hill Street"],
+      "qualifiers": {"frame": "page"},
+      "span": "From the station, the route follows Hill Street straight up the page.",
+      "status": "supported",
+      "map_ids": ["M14"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T12",
+      "triple": ["Hill Street label", "runs vertically to the left of", "the first segment"],
+      "qualifiers": {},
+      "span": "The street name runs vertically beside the line on its left.",
+      "status": "supported",
+      "map_ids": ["M15"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T13",
+      "triple": ["First route segment", "has", "one arrowhead"],
+      "qualifiers": {},
+      "span": "One arrow points up across the first cross street, labelled Market St.",
+      "status": "supported",
+      "map_ids": ["M16"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T14",
+      "triple": ["Walk", "first crosses", "Market St"],
+      "qualifiers": {},
+      "span": "One arrow points up across the first cross street, labelled Market St.",
+      "status": "supported",
+      "map_ids": ["M17"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T15",
+      "triple": ["Walk", "turns at", "Library"],
+      "qualifiers": {},
+      "span": "At the Library, the walk turns right onto Lake Road.",
+      "status": "supported",
+      "map_ids": ["M3"],
+      "addresses": ["M3"],
+      "weight": 2
+    },
+    {
+      "id": "T16",
+      "triple": ["Walk", "turns", "right"],
+      "qualifiers": {"at": "Library", "from": "Hill Street", "onto": "Lake Road"},
+      "span": "At the Library, the walk turns right onto Lake Road.",
+      "status": "supported",
+      "map_ids": ["M4"],
+      "addresses": ["M4"],
+      "weight": 3
+    },
+    {
+      "id": "T17",
+      "triple": ["Walk", "continues along", "Lake Road"],
+      "qualifiers": {},
+      "span": "At the Library, the walk turns right onto Lake Road.",
+      "status": "supported",
+      "map_ids": ["M6"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T18",
+      "triple": ["Library building", "occupies", "the upper left corner of the junction"],
+      "qualifiers": {"frame": "page"},
+      "span": "The library building occupies the upper left corner of the junction, where a white open book inside a dark circle appears beside the Library label.",
+      "status": "supported",
+      "map_ids": ["M18"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T19",
+      "triple": ["Library symbol", "shows", "a white open book in a dark circle"],
+      "qualifiers": {},
+      "span": "The library building occupies the upper left corner of the junction, where a white open book inside a dark circle appears beside the Library label.",
+      "status": "supported",
+      "map_ids": ["M19"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T20",
+      "triple": ["Junction", "has striped crossings on", "all four approaches"],
+      "qualifiers": {},
+      "span": "Short grey stripes mark crossings on all four approaches.",
+      "status": "supported",
+      "map_ids": ["M20"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T21",
+      "triple": ["Turn", "is about", "a little over a third of the way down the page"],
+      "qualifiers": {"frame": "page", "precision": "approximate"},
+      "span": "The bend is a little over a third of the way down the map.",
+      "status": "supported",
+      "map_ids": ["M21"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T22",
+      "triple": ["Second segment", "extends rightward for about", "twice the drawn length of the first segment"],
+      "qualifiers": {"frame": "page", "precision": "approximate"},
+      "span": "From there the teal line runs horizontally to the right for about twice the length of the first segment.",
+      "status": "supported",
+      "map_ids": ["M22"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T23",
+      "triple": ["Second segment", "has", "two rightward arrowheads"],
+      "qualifiers": {},
+      "span": "Two arrowheads point towards a red pin with a white centre, about four fifths of the way across the page.",
+      "status": "supported",
+      "map_ids": ["M23"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T24",
+      "triple": ["Destination", "is marked by", "a red pin with a white centre"],
+      "qualifiers": {},
+      "span": "Two arrowheads point towards a red pin with a white centre, about four fifths of the way across the page.",
+      "status": "supported",
+      "map_ids": ["M24"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T25",
+      "triple": ["Destination", "is about", "80% across the page"],
+      "qualifiers": {"frame": "page", "precision": "approximate"},
+      "span": "Two arrowheads point towards a red pin with a white centre, about four fifths of the way across the page.",
+      "status": "supported",
+      "map_ids": ["M25"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T26",
+      "triple": ["Lake Road label", "is above", "the first rightward arrow"],
+      "qualifiers": {},
+      "span": "The Lake Road label is above the first arrow, and the large Museum label sits on a pale brown rectangular building above the pin.",
+      "status": "supported",
+      "map_ids": ["M26"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T27",
+      "triple": ["Museum label", "appears on", "a pale rectangular footprint above the pin"],
+      "qualifiers": {},
+      "span": "The Lake Road label is above the first arrow, and the large Museum label sits on a pale brown rectangular building above the pin.",
+      "status": "supported",
+      "map_ids": ["M27"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T28",
+      "triple": ["Hill Street", "meets", "Grove Lane"],
+      "qualifiers": {},
+      "span": "Beyond the turn, Hill Street continues to Grove Lane near the top edge.",
+      "status": "supported",
+      "map_ids": ["M28"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T29",
+      "triple": ["White roads", "separate", "grey blocks with beige building footprints"],
+      "qualifiers": {},
+      "span": "White roads divide grey blocks containing smaller beige building outlines.",
+      "status": "supported",
+      "map_ids": ["M29"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T30",
+      "triple": ["Riverside Park", "lies opposite", "the Museum"],
+      "qualifiers": {},
+      "span": "Opposite the museum, Riverside Park fills the lower right corner in light green.",
+      "status": "supported",
+      "map_ids": ["M30"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T31",
+      "triple": ["Riverside Park", "occupies", "the light green lower right corner"],
+      "qualifiers": {},
+      "span": "Opposite the museum, Riverside Park fills the lower right corner in light green.",
+      "status": "supported",
+      "map_ids": ["M31"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T32",
+      "triple": ["River", "curves between", "bottom and right edges of the park"],
+      "qualifiers": {"frame": "page"},
+      "span": "A broad blue river curves through the park from the bottom edge towards the right edge, with white paths and clusters of circular green tree symbols on both banks.",
+      "status": "supported",
+      "map_ids": ["M32"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T33",
+      "triple": ["White paths", "run along", "both banks"],
+      "qualifiers": {},
+      "span": "A broad blue river curves through the park from the bottom edge towards the right edge, with white paths and clusters of circular green tree symbols on both banks.",
+      "status": "supported",
+      "map_ids": ["M33"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T34",
+      "triple": ["Green circles", "depict", "trees on both riverbanks"],
+      "qualifiers": {},
+      "span": "A broad blue river curves through the park from the bottom edge towards the right edge, with white paths and clusters of circular green tree symbols on both banks.",
+      "status": "supported",
+      "map_ids": ["M34"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T35",
+      "triple": ["Walk", "does not cross", "the river"],
+      "qualifiers": {"negated": true},
+      "span": "The highlighted walk stays on the museum side of the river.",
+      "status": "supported",
+      "map_ids": ["M35"],
+      "addresses": [],
+      "weight": 2
+    }
+  ],
+  "fluency": [
+    {"span": "The map shows a walk from the Station to the Museum along an L-shaped route through a street grid.", "points": 0},
+    {"span": "A thick teal line starts in the lower part of the map, about 30% of the way across from the left and 80% of the way down.", "points": 0},
+    {"span": "The starting point is a white disc with a teal rim immediately to the left of the bold Station label.", "points": 0},
+    {"span": "Just below it, a long beige building overlaps several parallel railway tracks near the bottom edge.", "points": 0},
+    {"span": "From the station, the route follows Hill Street straight up the page.", "points": 0},
+    {"span": "The street name runs vertically beside the line on its left.", "points": 0},
+    {"span": "One arrow points up across the first cross street, labelled Market St.", "points": 0},
+    {"span": "At the Library, the walk turns right onto Lake Road.", "points": 0},
+    {"span": "The library building occupies the upper left corner of the junction, where a white open book inside a dark circle appears beside the Library label.", "points": 0},
+    {"span": "Short grey stripes mark crossings on all four approaches.", "points": 0},
+    {"span": "The bend is a little over a third of the way down the map.", "points": 0},
+    {"span": "From there the teal line runs horizontally to the right for about twice the length of the first segment.", "points": 0},
+    {"span": "Two arrowheads point towards a red pin with a white centre, about four fifths of the way across the page.", "points": 0},
+    {"span": "The Lake Road label is above the first arrow, and the large Museum label sits on a pale brown rectangular building above the pin.", "points": 0},
+    {"span": "Beyond the turn, Hill Street continues to Grove Lane near the top edge.", "points": 0},
+    {"span": "White roads divide grey blocks containing smaller beige building outlines.", "points": 0},
+    {"span": "Opposite the museum, Riverside Park fills the lower right corner in light green.", "points": 0},
+    {"span": "A broad blue river curves through the park from the bottom edge towards the right edge, with white paths and clusters of circular green tree symbols on both banks.", "points": 0},
+    {"span": "The highlighted walk stays on the museum side of the river.", "points": 0}
+  ],
+  "direct_one": false,
+  "review": false
+}

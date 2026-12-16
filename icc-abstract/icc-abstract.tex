@@ -48,64 +48,68 @@
 \maketitle
 \thispagestyle{first}
 
-\paragraph{Abstract:}
-We propose a multimodal LLM-as-a-Judge method that links descriptions to map evidence in two graphs. A Python tool turns these links and fluency assessments into an auditable rating from 1 to 5.
+We propose a multimodal LLM-as-a-Judge method for assessing the compatibility of a textual description with the evidence conveyed by a map. A large language model (LLM) automatically converts the map image and the description into separate graphs and aligns corresponding relations. A Python tool analyses the aligned graphs to count omissions, contradictions and unsupported claims. It combines these weighted counts with an assessment of linguistic fluency to produce an auditable rating from 1 to 5.
 
-\section*{Evaluating map descriptions through spatial relations}
+This work originated in discussions at Dagstuhl Seminar 26512, \emph{Interfacing Maps and Text with AI}.\footnote{\,\url{https://www.dagstuhl.de/en/seminars/seminar-calendar/seminar-details/26512}} The central question is which spatial relations a description must preserve for a given task. A statement that a path encircles a castle may suffice to identify a circular walk. A visitor arriving by car also needs to know whether the path connects to the car park. The statement remains accurate in both cases, but its adequacy depends on the intended use.
 
-A description can name every street on a route and still send the reader the wrong way. On a thematic map, a list of districts can omit the main spatial pattern. The idea for this work arose in a discussion at \href{https://www.dagstuhl.de/en/seminars/seminar-calendar/seminar-details/26512}{Dagstuhl Seminar 26512, \emph{Interfacing Maps and Text with AI}}. Which spatial relationships must a description preserve for a reader to use it in place of the map?
+This distinction motivates an asymmetric comparison. Every assertion requires support from the map, whereas only omissions relevant to the task affect the rating. We combine the LLM-as-a-Judge approach \citep{zheng} with graph comparison techniques from image caption evaluation \citep{spice}. Comparing the text directly with the map avoids reliance on a reference description that would itself reflect a particular selection of map content.
 
-We adapt LLM-as-a-Judge \citep{zheng} to compare text with a map without a reference caption. We draw on SPICE for semantic tuples \citep{spice}, FaithScore for visual verification \citep{faith} and THumB for precision, coverage and fluency \citep{thumb}. Every claim needs evidence. The reader's task determines which omissions matter.
+We call each graph an \emph{Abstracted Map Representation} (AMR). Like Abstract Meaning Representation in natural language processing \citep{nlpamr}, it captures meaning across alternative phrasings. Like scene graphs in computer vision \citep{scene}, it relates entities and their attributes. A map AMR also encodes distinctions established by cartographic conventions. On a subway diagram, for example, two lines may cross without an interchange. The graph must distinguish the geometric intersection from the possibility of transferring between lines.
 
-The judge infers the task from the title, legend and visual emphasis \citep{read,analysis} and fixes a checklist before reading the text. A locator map may require only a landmark and its position \citep{penn}. Routes require endpoints and decisions at junctions \citep{route}. In Figure~\ref{fig:route}, the library identifies the turn. On thematic maps, the main contrast depends on whether symbols encode categories, counts or rates \citep{types,ormeling}.
+Both graphs express topological, directional, metric, network, thematic and temporal relations as (subject, relation, object) triples. Qualifiers specify the reference frame, level of detail, units or period. In Figure~\ref{fig:route}, interpreting \emph{(walk, turns right at, library)} requires the direction of approach along Hill Street.
 
-The model extracts an \emph{Abstracted Map Representation} (AMR) from each input. Like Abstract Meaning Representation in natural language processing \citep{nlpamr}, it abstracts from wording. Like scene graphs in computer vision \citep{scene}, it relates entities and their attributes. Our AMRs record what cartographic conventions allow a reader to infer. A crossing may denote a junction on a street plan and no connection on a subway diagram.
+The prompt instructs the model to infer the map's purpose from its title, legend and visual emphasis before selecting a checklist of relevant relations. For route guidance, this selection depends on the decisions a traveller must make at junctions \citep{route}. For the walk in Figure~\ref{fig:route}, the checklist includes the origin, destination, landmark and turn direction. The library uniquely identifies the junction, so street names are optional.
 
-Both graphs use (subject, relation, object) triples, such as \emph{(walk, turns right at, library)}, with a shared vocabulary for topological, directional, metric, network, thematic and temporal relations. Qualifiers fix units, time, granularity and frame of reference. Here, “right” assumes an approach along Hill Street. Page position differs from geographic direction if north points down. The judge aligns aliases, inverse relations and equivalent summaries before comparing graphs.
-
-\begin{table}[!ht]
+\begingroup
+\captionsetup{hypcap=false}
+\medskip\noindent
+\begin{minipage}[c]{0.388\linewidth}
 \centering
-\begin{minipage}[t]{0.448\linewidth}
-\centering\vspace{0pt}
 \includegraphics[width=\linewidth]{walk.png}
-\captionof{figure}{The walk turns right at the library.}
+\captionof{figure}{Walk from station to museum.}
 \label{fig:route}
 \end{minipage}\hfill
-\begin{minipage}[t]{0.528\linewidth}
-\centering\vspace{0pt}
+\begin{minipage}[c]{0.584\linewidth}
+\centering
 \setlength{\tabcolsep}{3pt}
-\renewcommand{\arraystretch}{1.1}
+\renewcommand{\arraystretch}{1.06}
 \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xr@{}}
 \toprule
 \textbf{Candidate description} & \textbf{Score}\\
 \midrule
-From the station, turn right at the library and walk to the museum. & 5\\[3pt]
-From the station, you turns right at the library and goes to the museum. & 4\\[3pt]
-The walk links the station and the museum. & 3\\[3pt]
-From the station, turn left at the library and walk to the museum. & 2\\[3pt]
+From the station, turn right at the library and walk to the museum. & 5\\[2pt]
+From the station, you turns right at the library and goes to the museum. & 4\\[2pt]
+The walk links the station and the museum. & 3\\[2pt]
+From the station, turn left at the library and walk to the museum. & 2\\[2pt]
 A ferry connects two islands. & 1\\
 \bottomrule
 \end{tabularx}
-\caption{Illustrative ratings for Figure~\ref{fig:route}.}
+\captionof{table}{Illustrative ratings for the route in Figure~\ref{fig:route}.}
 \label{tab:route}
-\end{minipage}
-\end{table}
+\end{minipage}\par
+\endgroup
+\newpage
 
-The judge checks each text claim against the map AMR and re-examines the image for unmatched claims. If Pine's unemployment rate lies between 12\% (inclusive) and 16\% (exclusive), “at least 12\%” is supported, “18\%” contradicted and “exactly 14\%” unsupported. An obscured label is indeterminate. In the reverse comparison a misreported relation counts as addressed, avoiding a second penalty.
+For a thematic map, the checklist may instead specify a contrast between regions. The legend determines whether the contrast concerns counts, rates or categories \citep{ormeling}. Suppose that a district's unemployment rate falls in the interval \([12\%,16\%)\). A claim of “at least 12\%” follows from the map, whereas “18\%” contradicts it. The assertion “exactly 14\%” is compatible with the interval but unsupported at that precision. If the class label is illegible, the claim is indeterminate and contributes neither to factual accuracy nor to coverage.
 
-One prompt covers both captions and long narratives. The judge merges repeated claims across paragraphs and calls a Python tool with both AMRs, their links and the fluency assessments. The tool counts each checklist item once, computes three loss fractions over the whole text and rounds down only at the end.
+A reviewer can fix the checklist across descriptions of the same map. The model aligns aliases, inverse relations and paraphrases, then re-examines the image for unmatched claims. It links each claim to a text passage and each map relation to a visible feature or legend entry. The Python tool checks these links in both directions. From text to map, it counts unsupported and contradicted claims. From map to text, it identifies unaddressed checklist items. A misreported relation incurs only the factual penalty.
+
+To compare texts of different lengths, we normalise each loss by its maximum possible value. Factual loss \(E\) is the weight of contradicted and unsupported claims divided by the total weight of distinct assessable claims. The model weights claims by importance before judging their accuracy. Decisive claims receive weight 3, material details 2 and incidental details 1. Coverage loss \(C\) is the proportion of checklist weight omitted, with weights of 2 for essential relations and 1 for secondary relations. For fluency, the model assigns each sentence or list item 0 for clear expression, 1 for conspicuous awkwardness or repetition and 2 for obscured meaning. Fluency loss \(F\) is the sum of these penalties divided by twice the number of units.
+
+The same prompt applies to captions and extended descriptions. The model merges repeated claims across paragraphs. The tool counts each checklist item once and computes the following score from the unrounded fractions.
 \begin{equation}
+\label{eq:score}
 S=\left\lfloor 1+4(1-E)(1-C)(1-F/2)\right\rfloor .
 \end{equation}
-Factual loss \(E\) divides the weight of contradicted and unsupported claims by that of all distinct assessable claims. Decisive, material and incidental assertions receive weights 3, 2 and 1, regardless of truth. Coverage loss \(C\) is the fraction of checklist weight left unaddressed, with 2 for essential relations and 1 for secondary ones. Fluency loss \(F\) divides the sum of sentence or list-item penalties by twice the number of units. Clear wording costs 0, conspicuous awkwardness or repetition 1, and obscured meaning 2.
+Multiplying the two content terms rewards descriptions that are both accurate and complete. The factor \(1-F/2\) limits the reduction attributable to fluency to half of this credit. A decisive factual error caps the rating at 2, preventing incidental detail from compensating for a misleading instruction. Empty, unrelated or unintelligible descriptions receive 1. Illegible evidence central to the task requires human review.
 
-Only full agreement and clear wording earn 5. Even the maximum fluency loss leaves half the credit for content. A decisive error caps the score at 2 regardless of length. In Table~\ref{tab:route}, naming just the endpoints misses half the checklist and scores 3. Empty, unrelated or unintelligible descriptions receive 1. Unreadable central evidence requires review.
+In Table~\ref{tab:route}, the third description gives both endpoints but omits the landmark and turn direction. With four equally weighted items, \(C=4/8\) and \(E=F=0\), yielding \(S=3\). The fourth addresses all four items but reverses the turn. With \(E=3/9\) and \(C=F=0\), Equation~(\ref{eq:score}) gives 3 before the decisive error cap reduces the rating to 2.
 
-Only the digit reaches the reader. Reviewers can replay the tool call and trace each edge to a quotation or map region. They can thus distinguish an extraction failure from an omission. This matters given the difficulties that vision-language models have reading choropleths \citep{mapwise}.
+Although the judge returns only the rating, the saved tool arguments allow a reviewer to reproduce the calculation. By tracing a disputed relation to its map feature and text passage, the reviewer can distinguish a genuine omission from a relation that the model failed to extract.
 
-Our \href{https://github.com/bgmartins/map2text-evaluation}{public examples} include ten synthetic maps. They test rates, land-cover categories, proportional circles, directed flows, contour spacing, subway transfers and changing legends across panels. A historical harbour plan and an archaeological diagram test the distinction between mapped evidence and later interpretation. In \href{https://github.com/bgmartins/map2text-evaluation/blob/main/examples/audit-D11.json}{example D11}, six errors among 34 claims give \(E=9/56\). With full coverage and fluent prose the score is 4, rising to 5 after correction.
+Our \href{https://github.com/bgmartins/map2text-evaluation}{public collection} pairs ten synthetic maps with 60 descriptions, ranging from short captions to detailed accounts intended to support map reconstruction. The subway diagram isolates network topology. Other examples describe thematic and topographic maps, changes across panels, a historical harbour plan and an archaeological site. In \href{https://github.com/bgmartins/map2text-evaluation/blob/main/examples/audit-D11.json}{example D11}, six errors among 34 claims give \(E=9/56\). With complete coverage and fluent wording, the rating rises from 4 to 5 after correction.
 
-These examples illustrate the rubric. We propose calibrating the weights with independent human ratings and holding out entire maps for testing. We would compare our method with direct ratings and unweighted graph overlap by map family and text length, reporting exact agreement and linearly weighted Cohen's \(\kappa\). A separate test would measure whether readers locate planted errors more reliably with access to the linked evidence.
+We propose calibrating the weights against independent human ratings and holding out entire maps for testing. We would compare the proposed method with direct LLM ratings and unweighted graph overlap, reporting exact agreement and linearly weighted Cohen's \(\kappa\) by map family and description length. A separate experiment would test whether access to the evidence improves reviewers' ability to locate errors.
 
 \begin{spacing}{1.0}
 \setlength{\bibsep}{1.5pt plus 0.5pt minus 0.5pt}

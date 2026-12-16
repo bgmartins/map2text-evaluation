@@ -1,0 +1,292 @@
+{
+  "purpose": "Identify each Linden Metro line’s endpoints and where passengers can change lines.",
+  "map": [
+    {
+      "id": "M1",
+      "triple": ["Line A", "connects", "Harbor and Market"],
+      "qualifiers": {"network": "Linden Metro", "role": "endpoints"},
+      "anchor": "Network title and teal A symbols at Harbor and Market",
+      "importance": "essential"
+    },
+    {
+      "id": "M2",
+      "triple": ["Line B", "connects", "Summit and Arena"],
+      "qualifiers": {"network": "Linden Metro", "role": "endpoints"},
+      "anchor": "Network title and orange B symbols at Summit and Arena",
+      "importance": "essential"
+    },
+    {
+      "id": "M3",
+      "triple": ["Lines A and B", "allow transfers at", "Union"],
+      "qualifiers": {"only": true},
+      "anchor": "The only large dark ring on the lines is at Union and matches the Transfer symbol in the key",
+      "importance": "essential"
+    },
+    {
+      "id": "M4",
+      "triple": ["Lines A and B", "cross without connecting", "between Gardens and Quay"],
+      "qualifiers": {"Line B segment": "Gallery to Lake"},
+      "anchor": "White gap in the teal line where the orange line crosses, matching the No connection symbol",
+      "importance": "context"
+    },
+    {
+      "id": "M5",
+      "triple": ["Linden Metro", "has", "two lines"],
+      "qualifiers": {},
+      "anchor": "Only Line A and Line B appear in the key and network.",
+      "importance": "context"
+    },
+    {
+      "id": "M6",
+      "triple": ["Line A", "has station count", "6"],
+      "qualifiers": {},
+      "anchor": "Two lettered terminals, three teal station rings and Union.",
+      "importance": "context"
+    },
+    {
+      "id": "M7",
+      "triple": ["Line B", "has station count", "6"],
+      "qualifiers": {},
+      "anchor": "Two lettered terminals, three orange station rings and Union.",
+      "importance": "context"
+    },
+    {
+      "id": "M8",
+      "triple": ["Line A", "is drawn in", "teal"],
+      "qualifiers": {},
+      "anchor": "Teal A badge and stroke in the diagram.",
+      "importance": "context"
+    },
+    {
+      "id": "M9",
+      "triple": ["Line A", "serves in order", "Harbor, Mill, Union, Gardens, Quay, Market"],
+      "qualifiers": {},
+      "anchor": "Trace the teal line between the two A symbols.",
+      "importance": "context"
+    },
+    {
+      "id": "M10",
+      "triple": ["Line B", "is drawn in", "orange"],
+      "qualifiers": {},
+      "anchor": "Orange B badge and stroke in the diagram.",
+      "importance": "context"
+    },
+    {
+      "id": "M11",
+      "triple": ["Line B", "serves in order", "Summit, School, Union, Gallery, Lake, Arena"],
+      "qualifiers": {},
+      "anchor": "Trace the orange line between the two B symbols.",
+      "importance": "context"
+    },
+    {
+      "id": "M12",
+      "triple": ["Union", "is marked by", "a large white circle with a dark rim"],
+      "qualifiers": {},
+      "anchor": "Union and the Transfer key.",
+      "importance": "context"
+    },
+    {
+      "id": "M13",
+      "triple": ["Unconnected crossing", "uses", "white gaps in the teal stroke"],
+      "qualifiers": {},
+      "anchor": "No connection key and the crossing beyond Gardens.",
+      "importance": "context"
+    },
+    {
+      "id": "M14",
+      "triple": ["Termini", "carry", "lettered discs in the line colour"],
+      "qualifiers": {},
+      "anchor": "A at Harbor and Market, B at Summit and Arena.",
+      "importance": "context"
+    },
+    {
+      "id": "M15",
+      "triple": ["Ordinary stations", "use", "small white circles with line-coloured rims"],
+      "qualifiers": {},
+      "anchor": "Station key and the six intermediate stops other than Union.",
+      "importance": "context"
+    },
+    {
+      "id": "M16",
+      "triple": ["Network diagram", "is", "not to scale"],
+      "qualifiers": {},
+      "anchor": "Subtitle beside Linden Metro.",
+      "importance": "context"
+    }
+  ],
+  "text": [
+    {
+      "id": "T1",
+      "triple": ["Linden Metro", "has", "two lines"],
+      "qualifiers": {},
+      "span": "The Linden Metro diagram shows two lines with six stations each.",
+      "status": "supported",
+      "map_ids": ["M5"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T2",
+      "triple": ["Line A", "has station count", "6"],
+      "qualifiers": {},
+      "span": "The Linden Metro diagram shows two lines with six stations each.",
+      "status": "supported",
+      "map_ids": ["M6"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T3",
+      "triple": ["Line B", "has station count", "6"],
+      "qualifiers": {},
+      "span": "The Linden Metro diagram shows two lines with six stations each.",
+      "status": "supported",
+      "map_ids": ["M7"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T4",
+      "triple": ["Line A", "connects", "Harbor and Market"],
+      "qualifiers": {"network": "Linden Metro", "role": "endpoints"},
+      "span": "Teal Line A serves Harbor, Mill, Union, Gardens, Quay and Market in that order.",
+      "status": "supported",
+      "map_ids": ["M1"],
+      "addresses": ["M1"],
+      "weight": 2
+    },
+    {
+      "id": "T5",
+      "triple": ["Line A", "is drawn in", "teal"],
+      "qualifiers": {},
+      "span": "Teal Line A serves Harbor, Mill, Union, Gardens, Quay and Market in that order.",
+      "status": "supported",
+      "map_ids": ["M8"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T6",
+      "triple": ["Line A", "serves in order", "Harbor, Mill, Union, Gardens, Quay, Market"],
+      "qualifiers": {},
+      "span": "Teal Line A serves Harbor, Mill, Union, Gardens, Quay and Market in that order.",
+      "status": "supported",
+      "map_ids": ["M9"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T7",
+      "triple": ["Line B", "connects", "Summit and Arena"],
+      "qualifiers": {"network": "Linden Metro", "role": "endpoints"},
+      "span": "Orange Line B serves Summit, School, Union, Gallery, Lake and Arena in that order.",
+      "status": "supported",
+      "map_ids": ["M2"],
+      "addresses": ["M2"],
+      "weight": 2
+    },
+    {
+      "id": "T8",
+      "triple": ["Line B", "is drawn in", "orange"],
+      "qualifiers": {},
+      "span": "Orange Line B serves Summit, School, Union, Gallery, Lake and Arena in that order.",
+      "status": "supported",
+      "map_ids": ["M10"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T9",
+      "triple": ["Line B", "serves in order", "Summit, School, Union, Gallery, Lake, Arena"],
+      "qualifiers": {},
+      "span": "Orange Line B serves Summit, School, Union, Gallery, Lake and Arena in that order.",
+      "status": "supported",
+      "map_ids": ["M11"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T10",
+      "triple": ["Lines A and B", "allow transfers at", "Union"],
+      "qualifiers": {"only": true},
+      "span": "Union is the only interchange, marked by a large white circle with a dark rim.",
+      "status": "supported",
+      "map_ids": ["M3"],
+      "addresses": ["M3"],
+      "weight": 3
+    },
+    {
+      "id": "T11",
+      "triple": ["Union", "is marked by", "a large white circle with a dark rim"],
+      "qualifiers": {},
+      "span": "Union is the only interchange, marked by a large white circle with a dark rim.",
+      "status": "supported",
+      "map_ids": ["M12"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T12",
+      "triple": ["Lines A and B", "cross without connecting", "between Gardens and Quay"],
+      "qualifiers": {"Line B segment": "Gallery to Lake"},
+      "span": "The lines also cross between Gardens and Quay on A and between Gallery and Lake on B, but there is no connection there.",
+      "status": "supported",
+      "map_ids": ["M4"],
+      "addresses": [],
+      "weight": 3
+    },
+    {
+      "id": "T13",
+      "triple": ["Unconnected crossing", "uses", "white gaps in the teal stroke"],
+      "qualifiers": {},
+      "span": "At that crossing a white gap interrupts the teal stroke on either side of the orange line.",
+      "status": "supported",
+      "map_ids": ["M13"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T14",
+      "triple": ["Termini", "carry", "lettered discs in the line colour"],
+      "qualifiers": {},
+      "span": "Each terminus carries its line letter in a solid disc of the line colour.",
+      "status": "supported",
+      "map_ids": ["M14"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T15",
+      "triple": ["Ordinary stations", "use", "small white circles with line-coloured rims"],
+      "qualifiers": {},
+      "span": "The other single-line stations have small white centres with rims matching their lines.",
+      "status": "supported",
+      "map_ids": ["M15"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T16",
+      "triple": ["Network diagram", "is", "not to scale"],
+      "qualifiers": {},
+      "span": "The diagram gives no distance scale.",
+      "status": "supported",
+      "map_ids": ["M16"],
+      "addresses": [],
+      "weight": 1
+    }
+  ],
+  "fluency": [
+    {"span": "The Linden Metro diagram shows two lines with six stations each.", "points": 0},
+    {"span": "Teal Line A serves Harbor, Mill, Union, Gardens, Quay and Market in that order.", "points": 0},
+    {"span": "Orange Line B serves Summit, School, Union, Gallery, Lake and Arena in that order.", "points": 0},
+    {"span": "Union is the only interchange, marked by a large white circle with a dark rim.", "points": 0},
+    {"span": "The lines also cross between Gardens and Quay on A and between Gallery and Lake on B, but there is no connection there.", "points": 0},
+    {"span": "At that crossing a white gap interrupts the teal stroke on either side of the orange line.", "points": 0},
+    {"span": "Each terminus carries its line letter in a solid disc of the line colour.", "points": 0},
+    {"span": "The other single-line stations have small white centres with rims matching their lines.", "points": 0},
+    {"span": "The diagram gives no distance scale.", "points": 0}
+  ],
+  "direct_one": false,
+  "review": false
+}

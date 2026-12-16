@@ -1,0 +1,1507 @@
+{
+  "purpose": "Locate the main features of the two trenches at Alder Bank and distinguish observed remains from inferred walls and unexcavated ground.",
+  "map": [
+    {
+      "id": "M1",
+      "triple": ["Trench 1", "contains", "two-room stone structure"],
+      "qualifiers": {"site": "Alder Bank", "rooms": ["A", "B"]},
+      "anchor": "Site title and the outlines of Rooms A and B in Trench 1 match the stone wall symbol",
+      "importance": "essential"
+    },
+    {
+      "id": "M2",
+      "triple": ["Hearth", "is in", "Room A"],
+      "qualifiers": {},
+      "anchor": "Orange feature and Hearth leader inside the western room match the hearth symbol",
+      "importance": "secondary"
+    },
+    {
+      "id": "M3",
+      "triple": ["Room B", "has", "northeast corner"],
+      "qualifiers": {"evidence": "inferred"},
+      "anchor": "North arrow and dashed lines at the upper right of Room B match Inferred wall in the key",
+      "importance": "secondary"
+    },
+    {
+      "id": "M4",
+      "triple": ["Unexcavated strip", "separates", "Trenches 1 and 2"],
+      "qualifiers": {},
+      "anchor": "Hatched band labeled Unexcavated between the two teal trench edges",
+      "importance": "secondary"
+    },
+    {
+      "id": "M5",
+      "triple": ["Trench 2", "contains", "postholes"],
+      "qualifiers": {"count": 3},
+      "anchor": "P1, P2 and P3 in Trench 2 match the posthole symbol in the key",
+      "importance": "secondary"
+    },
+    {
+      "id": "M6",
+      "triple": ["Trench 2", "contains", "ditch"],
+      "qualifiers": {},
+      "anchor": "The winding band labeled Ditch runs through Trench 2 and matches the ditch in the key",
+      "importance": "essential"
+    },
+    {
+      "id": "M7",
+      "triple": ["Header", "has", "white background"],
+      "qualifiers": {},
+      "anchor": "White strip above the pale horizontal rule",
+      "importance": "context"
+    },
+    {
+      "id": "M8",
+      "triple": ["Alder Bank title", "appears", "bold at left"],
+      "qualifiers": {},
+      "anchor": "Large dark lettering at the upper left",
+      "importance": "context"
+    },
+    {
+      "id": "M9",
+      "triple": ["Subtitle", "identifies", "Area K excavation plan"],
+      "qualifiers": {},
+      "anchor": "Upper right text above the plan key",
+      "importance": "context"
+    },
+    {
+      "id": "M10",
+      "triple": ["Subtitle", "occupies", "right side of header"],
+      "qualifiers": {},
+      "anchor": "Subtitle aligned to the right margin",
+      "importance": "context"
+    },
+    {
+      "id": "M11",
+      "triple": ["Divider", "is", "thin blue-green line"],
+      "qualifiers": {},
+      "anchor": "Pale blue-green rule between header and plan",
+      "importance": "context"
+    },
+    {
+      "id": "M12",
+      "triple": ["Plan", "occupies", "left three quarters of sheet"],
+      "qualifiers": {},
+      "anchor": "Grid beneath the divider, with a narrower column to the right",
+      "importance": "context"
+    },
+    {
+      "id": "M13",
+      "triple": ["North arrow", "uses", "dark and white halves"],
+      "qualifiers": {},
+      "anchor": "Two halves of the upright arrow beneath N",
+      "importance": "context"
+    },
+    {
+      "id": "M14",
+      "triple": ["North", "points", "up"],
+      "qualifiers": {},
+      "anchor": "N over the vertical arrow",
+      "importance": "context"
+    },
+    {
+      "id": "M15",
+      "triple": ["Scale bar", "sits beside", "north arrow"],
+      "qualifiers": {},
+      "anchor": "Bar to the right of arrow above Plan key",
+      "importance": "context"
+    },
+    {
+      "id": "M16",
+      "triple": ["Scale bar", "spans", "five metres"],
+      "qualifiers": {},
+      "anchor": "Left end 0, right end 5 m",
+      "importance": "context"
+    },
+    {
+      "id": "M17",
+      "triple": ["Scale bar", "alternates", "dark and light blocks"],
+      "qualifiers": {},
+      "anchor": "Three dark blocks separated by two unfilled blocks",
+      "importance": "context"
+    },
+    {
+      "id": "M18",
+      "triple": ["Scale blocks", "each span", "one metre"],
+      "qualifiers": {},
+      "anchor": "First two divisions between 0, 1 and 2, five equal divisions overall",
+      "importance": "context"
+    },
+    {
+      "id": "M19",
+      "triple": ["Label at scale bar left end", "reads", "0"],
+      "qualifiers": {},
+      "anchor": "Mark over the left end of the scale bar",
+      "importance": "context"
+    },
+    {
+      "id": "M20",
+      "triple": ["Label at scale bar first break", "reads", "1"],
+      "qualifiers": {},
+      "anchor": "Mark over the first break of the scale bar",
+      "importance": "context"
+    },
+    {
+      "id": "M21",
+      "triple": ["Label at scale bar second break", "reads", "2"],
+      "qualifiers": {},
+      "anchor": "Mark over the second break of the scale bar",
+      "importance": "context"
+    },
+    {
+      "id": "M22",
+      "triple": ["Label at scale bar right end", "reads", "5"],
+      "qualifiers": {},
+      "anchor": "Mark over the right end of the scale bar",
+      "importance": "context"
+    },
+    {
+      "id": "M23",
+      "triple": ["Grid", "uses", "local metres"],
+      "qualifiers": {},
+      "anchor": "Local grid in metres below the southwest corner",
+      "importance": "context"
+    },
+    {
+      "id": "M24",
+      "triple": ["Grid origin", "lies at", "southwest corner"],
+      "qualifiers": {},
+      "anchor": "Zero ticks on both axes at bottom left and north at top",
+      "importance": "context"
+    },
+    {
+      "id": "M25",
+      "triple": ["Grid lines", "have", "faint dashed style"],
+      "qualifiers": {},
+      "anchor": "Broken grey lines between the graduations and small intersection crosses",
+      "importance": "context"
+    },
+    {
+      "id": "M26",
+      "triple": ["Grid lines", "are spaced", "four metres apart"],
+      "qualifiers": {},
+      "anchor": "Labels 0, 4, 8 and 12 on both axes",
+      "importance": "context"
+    },
+    {
+      "id": "M27",
+      "triple": ["Eastings", "are numbered from zero to", "28"],
+      "qualifiers": {"edge": "bottom", "unit": "metres"},
+      "anchor": "Graduations on the bottom edge of the frame",
+      "importance": "context"
+    },
+    {
+      "id": "M28",
+      "triple": ["Northings", "are numbered from zero to", "16"],
+      "qualifiers": {"edge": "left", "unit": "metres"},
+      "anchor": "Graduations on the left edge of the frame",
+      "importance": "context"
+    },
+    {
+      "id": "M29",
+      "triple": ["Top of frame", "lies approximately", "two metres north of the 16 m line"],
+      "qualifiers": {"precision": "approximate"},
+      "anchor": "Half a four-metre interval above the 16 m horizontal",
+      "importance": "context"
+    },
+    {
+      "id": "M30",
+      "triple": ["Trench edges", "use", "teal outlines"],
+      "qualifiers": {},
+      "anchor": "Trench edge key sample and coloured outlines around the excavations",
+      "importance": "context"
+    },
+    {
+      "id": "M31",
+      "triple": ["Trench interiors", "are", "cream with light stippling"],
+      "qualifiers": {},
+      "anchor": "Sparse fine dots inside the warm off-white outlines",
+      "importance": "context"
+    },
+    {
+      "id": "M32",
+      "triple": ["Unexcavated ground", "uses", "grey diagonal hatching"],
+      "qualifiers": {},
+      "anchor": "Hatched swatch in the key matches the ground around both trenches",
+      "importance": "context"
+    },
+    {
+      "id": "M33",
+      "triple": ["Both trenches", "have southern limits near", "2 m north"],
+      "qualifiers": {"precision": "approximate"},
+      "anchor": "Both lower edges sit halfway between the 0 and 4 lines",
+      "importance": "context"
+    },
+    {
+      "id": "M34",
+      "triple": ["Both trenches", "have northern limits near", "16.5 m north"],
+      "qualifiers": {"precision": "approximate"},
+      "anchor": "Both upper edges are slightly above the 16 m line",
+      "importance": "context"
+    },
+    {
+      "id": "M35",
+      "triple": ["Trench 1", "lies west of", "Trench 2"],
+      "qualifiers": {},
+      "anchor": "Trench 1 label over the wider left outline",
+      "importance": "context"
+    },
+    {
+      "id": "M36",
+      "triple": ["Trench 1", "is wider than", "Trench 2"],
+      "qualifiers": {},
+      "anchor": "The left excavation spans over four grid intervals and the right under two",
+      "importance": "context"
+    },
+    {
+      "id": "M37",
+      "triple": ["Trench 1", "has western edge near", "1 m east"],
+      "qualifiers": {"precision": "approximate"},
+      "anchor": "Left edge of Trench 1 a quarter of a grid interval east of the origin",
+      "importance": "context"
+    },
+    {
+      "id": "M38",
+      "triple": ["Trench 1", "has eastern edge near", "18 m east"],
+      "qualifiers": {"precision": "approximate"},
+      "anchor": "Right edge of Trench 1 halfway between 16 and 20 m east",
+      "importance": "context"
+    },
+    {
+      "id": "M39",
+      "triple": ["Trench 1 north edge", "steps south near", "13.5 m east"],
+      "qualifiers": {"precision": "approximate"},
+      "anchor": "Right of the 12 m east line, the upper edge turns down about three quarters of a metre",
+      "importance": "context"
+    },
+    {
+      "id": "M40",
+      "triple": ["Trench 1 south edge", "steps north near", "15.5 m east"],
+      "qualifiers": {"precision": "approximate"},
+      "anchor": "Just before the 16 m east line, the lower edge steps up just over a metre",
+      "importance": "context"
+    },
+    {
+      "id": "M41",
+      "triple": ["Trench 2", "has", "narrow rectangular outline"],
+      "qualifiers": {},
+      "anchor": "Tall straight-sided rectangle under the Trench 2 label",
+      "importance": "context"
+    },
+    {
+      "id": "M42",
+      "triple": ["Trench 2", "has western edge near", "20.5 m east"],
+      "qualifiers": {"precision": "approximate"},
+      "anchor": "Left edge of Trench 2 just beyond the 20 m east line",
+      "importance": "context"
+    },
+    {
+      "id": "M43",
+      "triple": ["Trench 2", "has eastern edge near", "27 m east"],
+      "qualifiers": {"precision": "approximate"},
+      "anchor": "Right edge of Trench 2 one metre inside the frame",
+      "importance": "context"
+    },
+    {
+      "id": "M44",
+      "triple": ["Long walls", "slope slightly", "up to the right on the page"],
+      "qualifiers": {},
+      "anchor": "North and south walls each rise about a metre from left to right on the grid",
+      "importance": "context"
+    },
+    {
+      "id": "M45",
+      "triple": ["Exposed stone walls", "are drawn as", "two rows of irregular grey blocks with dark outlines"],
+      "qualifiers": {},
+      "anchor": "Stone wall swatch and paired rows of individual stones around both rooms",
+      "importance": "context"
+    },
+    {
+      "id": "M46",
+      "triple": ["Wall thickness", "measures about", "0.8 m"],
+      "qualifiers": {"precision": "approximate"},
+      "anchor": "Stone bands are slightly narrower than one scale block",
+      "importance": "context"
+    },
+    {
+      "id": "M47",
+      "triple": ["Structure northwest corner", "lies near", "(3, 13.5)"],
+      "qualifiers": {"precision": "approximate wall centreline", "coordinates": "metres east, metres north"},
+      "anchor": "Left end of upper wall just west of 4 m east and above 12 m north",
+      "importance": "context"
+    },
+    {
+      "id": "M48",
+      "triple": ["Structure southwest corner", "lies near", "(4, 5)"],
+      "qualifiers": {"precision": "approximate wall centreline", "coordinates": "metres east, metres north"},
+      "anchor": "Lower left joint close to 4 m east and a metre above 4 m north",
+      "importance": "context"
+    },
+    {
+      "id": "M49",
+      "triple": ["Structure southeast corner", "lies near", "(16.5, 6)"],
+      "qualifiers": {"precision": "approximate wall centreline", "coordinates": "metres east, metres north"},
+      "anchor": "Lower right joint just east of 16 m and halfway between 4 and 8 m north",
+      "importance": "context"
+    },
+    {
+      "id": "M50",
+      "triple": ["Room A", "occupies", "western half"],
+      "qualifiers": {},
+      "anchor": "Room A in the space left of the partition",
+      "importance": "context"
+    },
+    {
+      "id": "M51",
+      "triple": ["Room B", "occupies", "eastern half"],
+      "qualifiers": {},
+      "anchor": "Room B in the space right of the partition",
+      "importance": "context"
+    },
+    {
+      "id": "M52",
+      "triple": ["Inferred walls", "use", "paired dashed lines"],
+      "qualifiers": {},
+      "anchor": "Two dashed traces around the corner match the Inferred wall key sample",
+      "importance": "context"
+    },
+    {
+      "id": "M53",
+      "triple": ["Inferred corner", "turns near", "(15.5, 14.5)"],
+      "qualifiers": {"precision": "approximate", "coordinates": "metres east, metres north"},
+      "anchor": "Midway between dashed corner turns just west of 16 m east and above 14 m north",
+      "importance": "context"
+    },
+    {
+      "id": "M54",
+      "triple": ["Gap in partition", "connects", "Rooms A and B"],
+      "qualifiers": {},
+      "anchor": "Break in the central wall between the two room labels",
+      "importance": "context"
+    },
+    {
+      "id": "M55",
+      "triple": ["Partition gap", "lies near", "(10, 9.5)"],
+      "qualifiers": {"precision": "approximate", "coordinates": "metres east, metres north"},
+      "anchor": "Break midway between 8 and 12 m east, just below 10 m north",
+      "importance": "context"
+    },
+    {
+      "id": "M56",
+      "triple": ["Room B", "has opening in", "south wall"],
+      "qualifiers": {},
+      "anchor": "Opening leader from the lower right ends in the break in the southern wall",
+      "importance": "context"
+    },
+    {
+      "id": "M57",
+      "triple": ["South opening", "lies near", "(13, 6)"],
+      "qualifiers": {"precision": "approximate", "coordinates": "metres east, metres north"},
+      "anchor": "Break a little beyond 12 m east halfway between 4 and 8 m north",
+      "importance": "context"
+    },
+    {
+      "id": "M58",
+      "triple": ["Partition gap", "has width near", "1.5 m"],
+      "qualifiers": {"precision": "approximate"},
+      "anchor": "Vertical opening spans about one and a half scale blocks",
+      "importance": "context"
+    },
+    {
+      "id": "M59",
+      "triple": ["South opening", "has width near", "1.5 m"],
+      "qualifiers": {"precision": "approximate"},
+      "anchor": "Horizontal break spans about one and a half scale blocks",
+      "importance": "context"
+    },
+    {
+      "id": "M60",
+      "triple": ["Hearth", "is centred near", "(6, 8.5)"],
+      "qualifiers": {"precision": "approximate", "coordinates": "metres east, metres north"},
+      "anchor": "Orange feature between 4 and 8 m east with centre slightly above the 8 m north line",
+      "importance": "context"
+    },
+    {
+      "id": "M61",
+      "triple": ["Hearth", "has", "orange stone ring"],
+      "qualifiers": {},
+      "anchor": "Orange irregular pieces around the Hearth symbol in Room A and the key",
+      "importance": "context"
+    },
+    {
+      "id": "M62",
+      "triple": ["Hearth interior", "contains", "dark speckles"],
+      "qualifiers": {},
+      "anchor": "Dark dots and strokes inside the orange ring",
+      "importance": "context"
+    },
+    {
+      "id": "M63",
+      "triple": ["Hearth diameter", "measures about", "two metres including rim"],
+      "qualifiers": {"precision": "approximate"},
+      "anchor": "Outer diameter spans about half a grid interval",
+      "importance": "context"
+    },
+    {
+      "id": "M64",
+      "triple": ["Isolated stone outlines", "occur inside", "room walls"],
+      "qualifiers": {},
+      "anchor": "Small outlined pieces just inside the southwest corner and near the north wall of Room B",
+      "importance": "context"
+    },
+    {
+      "id": "M65",
+      "triple": ["Isolated stone outlines", "occur outside", "room walls"],
+      "qualifiers": {},
+      "anchor": "Outlined fragments southwest and southeast of the structure",
+      "importance": "context"
+    },
+    {
+      "id": "M66",
+      "triple": ["Hearth leader", "runs southeast towards", "Hearth label"],
+      "qualifiers": {},
+      "anchor": "Brown line from the orange feature to the label down and right of it",
+      "importance": "context"
+    },
+    {
+      "id": "M67",
+      "triple": ["Three postholes", "lie west of", "ditch"],
+      "qualifiers": {},
+      "anchor": "P1 through P3 are left of the winding band with north up",
+      "importance": "context"
+    },
+    {
+      "id": "M68",
+      "triple": ["Postholes", "have", "dark brown centres and lighter rims"],
+      "qualifiers": {},
+      "anchor": "Three round features matching the brown posthole swatch in the key",
+      "importance": "context"
+    },
+    {
+      "id": "M69",
+      "triple": ["P1", "lies near", "(22, 13.25)"],
+      "qualifiers": {"precision": "approximate", "coordinates": "metres east, metres north"},
+      "anchor": "Upper posthole between 20 and 24 m east, just over a metre above 12 m north",
+      "importance": "context"
+    },
+    {
+      "id": "M70",
+      "triple": ["P2", "lies near", "(22.75, 10.75)"],
+      "qualifiers": {"precision": "approximate", "coordinates": "metres east, metres north"},
+      "anchor": "Middle posthole about 1.25 m west of 24 m east and about 1.25 m below 12 m north",
+      "importance": "context"
+    },
+    {
+      "id": "M71",
+      "triple": ["P3", "lies near", "(21.75, 8)"],
+      "qualifiers": {"precision": "approximate", "coordinates": "metres east, metres north"},
+      "anchor": "Lower posthole almost on the 8 m north line and just west of 22 m east",
+      "importance": "context"
+    },
+    {
+      "id": "M72",
+      "triple": ["P1 label", "is above", "its posthole symbol"],
+      "qualifiers": {},
+      "anchor": "Brown P1 lettering above the posthole in Trench 2",
+      "importance": "context"
+    },
+    {
+      "id": "M73",
+      "triple": ["P3 label", "is below", "its posthole symbol"],
+      "qualifiers": {},
+      "anchor": "Brown P3 lettering below the posthole in Trench 2",
+      "importance": "context"
+    },
+    {
+      "id": "M74",
+      "triple": ["P2 label", "is left of", "its posthole symbol"],
+      "qualifiers": {},
+      "anchor": "Brown P2 lettering left of the posthole in Trench 2",
+      "importance": "context"
+    },
+    {
+      "id": "M75",
+      "triple": ["Ditch", "has", "short inward strokes on both margins"],
+      "qualifiers": {},
+      "anchor": "Short dark hachures from both edges of the Ditch band match the final key sample",
+      "importance": "context"
+    },
+    {
+      "id": "M76",
+      "triple": ["Ditch", "has", "tan dotted fill"],
+      "qualifiers": {},
+      "anchor": "Brown stippling within the buff band",
+      "importance": "context"
+    },
+    {
+      "id": "M77",
+      "triple": ["Ditch", "runs between", "north and south trench edges"],
+      "qualifiers": {},
+      "anchor": "Winding band meets both horizontal edges of Trench 2",
+      "importance": "context"
+    },
+    {
+      "id": "M78",
+      "triple": ["Ditch label", "runs vertically within", "ditch"],
+      "qualifiers": {},
+      "anchor": "Vertical brown lettering at the eastward bend opposite P2",
+      "importance": "context"
+    },
+    {
+      "id": "M79",
+      "triple": ["Ditch centre at north edge", "lies near", "25 m east"],
+      "qualifiers": {"precision": "approximate"},
+      "anchor": "Centre of ditch meets north edge about one metre right of 24 m east",
+      "importance": "context"
+    },
+    {
+      "id": "M80",
+      "triple": ["Ditch", "curves east", "opposite P2"],
+      "qualifiers": {},
+      "anchor": "Easternmost bow of the ditch near the level of P2",
+      "importance": "context"
+    },
+    {
+      "id": "M81",
+      "triple": ["Ditch", "bends southwest", "south of P2"],
+      "qualifiers": {},
+      "anchor": "Band curves left towards the 24 m line below P2",
+      "importance": "context"
+    },
+    {
+      "id": "M82",
+      "triple": ["Ditch", "turns southeast", "near south edge"],
+      "qualifiers": {},
+      "anchor": "Lowermost section curves back to the right near the bottom edge",
+      "importance": "context"
+    },
+    {
+      "id": "M83",
+      "triple": ["Plan key", "occupies", "right margin"],
+      "qualifiers": {},
+      "anchor": "Vertical symbol column below the arrow and scale",
+      "importance": "context"
+    },
+    {
+      "id": "M84",
+      "triple": ["Plan key", "lists in order", "Trench edge, Unexcavated, Stone wall, Inferred wall, Hearth, Posthole, Ditch"],
+      "qualifiers": {},
+      "anchor": "Top-to-bottom sequence of the seven labelled samples",
+      "importance": "context"
+    },
+    {
+      "id": "M85",
+      "triple": ["Caption", "identifies", "fictional excavation plan"],
+      "qualifiers": {},
+      "anchor": "Fictional excavation plan at the lower right below the grid",
+      "importance": "context"
+    },
+    {
+      "id": "M86",
+      "triple": ["Caption", "appears in", "italic type below the grid"],
+      "qualifiers": {},
+      "anchor": "Slanted lettering near the lower right corner of the frame",
+      "importance": "context"
+    }
+  ],
+  "text": [
+    {
+      "id": "T1",
+      "triple": ["Header", "has", "white background"],
+      "qualifiers": {},
+      "span": "white header",
+      "status": "supported",
+      "map_ids": ["M7"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T2",
+      "triple": ["Alder Bank title", "appears", "bold at left"],
+      "qualifiers": {},
+      "span": "“Alder Bank” appears in bold at left",
+      "status": "supported",
+      "map_ids": ["M8"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T3",
+      "triple": ["Subtitle", "identifies", "Area K excavation plan"],
+      "qualifiers": {},
+      "span": "“Area K excavation plan”",
+      "status": "supported",
+      "map_ids": ["M9"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T4",
+      "triple": ["Subtitle", "occupies", "right side of header"],
+      "qualifiers": {},
+      "span": "“Area K excavation plan” at right",
+      "status": "supported",
+      "map_ids": ["M10"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T5",
+      "triple": ["Divider", "is", "thin blue-green line"],
+      "qualifiers": {},
+      "span": "thin blue-green line",
+      "status": "supported",
+      "map_ids": ["M11"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T6",
+      "triple": ["Plan", "occupies", "left three quarters of sheet"],
+      "qualifiers": {},
+      "span": "plan fills the left three quarters of the sheet",
+      "status": "supported",
+      "map_ids": ["M12"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T7",
+      "triple": ["North arrow", "uses", "dark and white halves"],
+      "qualifiers": {},
+      "span": "navy and white north arrow",
+      "status": "supported",
+      "map_ids": ["M13"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T8",
+      "triple": ["North", "points", "up"],
+      "qualifiers": {},
+      "span": "north arrow points straight up",
+      "status": "supported",
+      "map_ids": ["M14"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T9",
+      "triple": ["Scale bar", "sits beside", "north arrow"],
+      "qualifiers": {},
+      "span": "beside a five-metre scale bar",
+      "status": "supported",
+      "map_ids": ["M15"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T10",
+      "triple": ["Scale bar", "spans", "five metres"],
+      "qualifiers": {},
+      "span": "five-metre scale bar",
+      "status": "supported",
+      "map_ids": ["M16"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T11",
+      "triple": ["Scale bar", "alternates", "dark and light blocks"],
+      "qualifiers": {},
+      "span": "alternates dark and light",
+      "status": "supported",
+      "map_ids": ["M17"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T12",
+      "triple": ["Scale blocks", "each span", "one metre"],
+      "qualifiers": {},
+      "span": "one-metre blocks",
+      "status": "supported",
+      "map_ids": ["M18"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T13",
+      "triple": ["Label at scale bar left end", "reads", "0"],
+      "qualifiers": {},
+      "span": "labels at 0, 1, 2 and 5 m",
+      "status": "supported",
+      "map_ids": ["M19"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T14",
+      "triple": ["Label at scale bar first break", "reads", "1"],
+      "qualifiers": {},
+      "span": "labels at 0, 1, 2 and 5 m",
+      "status": "supported",
+      "map_ids": ["M20"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T15",
+      "triple": ["Label at scale bar second break", "reads", "2"],
+      "qualifiers": {},
+      "span": "labels at 0, 1, 2 and 5 m",
+      "status": "supported",
+      "map_ids": ["M21"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T16",
+      "triple": ["Label at scale bar right end", "reads", "5"],
+      "qualifiers": {},
+      "span": "labels at 0, 1, 2 and 5 m",
+      "status": "supported",
+      "map_ids": ["M22"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T17",
+      "triple": ["Grid", "uses", "local metres"],
+      "qualifiers": {},
+      "span": "local metre grid",
+      "status": "supported",
+      "map_ids": ["M23"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T18",
+      "triple": ["Grid origin", "lies at", "southwest corner"],
+      "qualifiers": {},
+      "span": "zero in the southwest corner",
+      "status": "supported",
+      "map_ids": ["M24"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T19",
+      "triple": ["Grid lines", "have", "faint dashed style"],
+      "qualifiers": {},
+      "span": "Faint dashed lines",
+      "status": "supported",
+      "map_ids": ["M25"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T20",
+      "triple": ["Grid lines", "are spaced", "four metres apart"],
+      "qualifiers": {},
+      "span": "four-metre intervals",
+      "status": "supported",
+      "map_ids": ["M26"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T21",
+      "triple": ["Eastings", "are numbered from zero to", "28"],
+      "qualifiers": {"edge": "bottom", "unit": "metres"},
+      "span": "eastings numbered from 0 to 28 along the bottom",
+      "status": "supported",
+      "map_ids": ["M27"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T22",
+      "triple": ["Northings", "are numbered from zero to", "16"],
+      "qualifiers": {"edge": "left", "unit": "metres"},
+      "span": "northings from 0 to 16 up the left edge",
+      "status": "supported",
+      "map_ids": ["M28"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T23",
+      "triple": ["Top of frame", "lies approximately", "two metres north of the 16 m line"],
+      "qualifiers": {"precision": "approximate"},
+      "span": "The frame extends about two metres beyond the 16 m line.",
+      "status": "supported",
+      "map_ids": ["M29"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T24",
+      "triple": ["Trench edges", "use", "teal outlines"],
+      "qualifiers": {},
+      "span": "Teal outlines",
+      "status": "supported",
+      "map_ids": ["M30"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T25",
+      "triple": ["Trench interiors", "are", "cream with light stippling"],
+      "qualifiers": {},
+      "span": "cream, lightly stippled trenches",
+      "status": "supported",
+      "map_ids": ["M31"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T26",
+      "triple": ["Unexcavated ground", "uses", "grey diagonal hatching"],
+      "qualifiers": {},
+      "span": "Grey diagonal hatching covers the ground outside them",
+      "status": "supported",
+      "map_ids": ["M32"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T27",
+      "triple": ["Unexcavated strip", "separates", "Trenches 1 and 2"],
+      "qualifiers": {},
+      "span": "strip marked “Unexcavated” between the trenches",
+      "status": "supported",
+      "map_ids": ["M4"],
+      "addresses": ["M4"],
+      "weight": 2
+    },
+    {
+      "id": "T28",
+      "triple": ["Both trenches", "have southern limits near", "2 m north"],
+      "qualifiers": {"precision": "approximate"},
+      "span": "trenches share a southern limit near 2 m",
+      "status": "supported",
+      "map_ids": ["M33"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T29",
+      "triple": ["Both trenches", "have northern limits near", "16.5 m north"],
+      "qualifiers": {"precision": "approximate"},
+      "span": "16.5 m north of the origin",
+      "status": "supported",
+      "map_ids": ["M34"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T30",
+      "triple": ["Trench 1", "lies west of", "Trench 2"],
+      "qualifiers": {},
+      "span": "western Trench 1",
+      "status": "supported",
+      "map_ids": ["M35"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T31",
+      "triple": ["Trench 1", "is wider than", "Trench 2"],
+      "qualifiers": {},
+      "span": "broad western Trench 1",
+      "status": "supported",
+      "map_ids": ["M36"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T32",
+      "triple": ["Trench 1", "has western edge near", "1 m east"],
+      "qualifiers": {"precision": "approximate"},
+      "span": "roughly 1 to 18 m east",
+      "status": "supported",
+      "map_ids": ["M37"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T33",
+      "triple": ["Trench 1", "has eastern edge near", "18 m east"],
+      "qualifiers": {"precision": "approximate"},
+      "span": "roughly 1 to 18 m east",
+      "status": "supported",
+      "map_ids": ["M38"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T34",
+      "triple": ["Trench 1 north edge", "steps south near", "13.5 m east"],
+      "qualifiers": {"precision": "approximate"},
+      "span": "top edge steps south near 13.5 m east",
+      "status": "supported",
+      "map_ids": ["M39"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T35",
+      "triple": ["Trench 1 south edge", "steps north near", "15.5 m east"],
+      "qualifiers": {"precision": "approximate"},
+      "span": "bottom edge steps north near 15.5 m east",
+      "status": "supported",
+      "map_ids": ["M40"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T36",
+      "triple": ["Trench 2", "has", "narrow rectangular outline"],
+      "qualifiers": {},
+      "span": "Trench 2 is a narrow rectangle",
+      "status": "supported",
+      "map_ids": ["M41"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T37",
+      "triple": ["Trench 2", "has western edge near", "20.5 m east"],
+      "qualifiers": {"precision": "approximate"},
+      "span": "about 20.5 to 27 m east",
+      "status": "supported",
+      "map_ids": ["M42"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T38",
+      "triple": ["Trench 2", "has eastern edge near", "27 m east"],
+      "qualifiers": {"precision": "approximate"},
+      "span": "about 20.5 to 27 m east",
+      "status": "supported",
+      "map_ids": ["M43"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T39",
+      "triple": ["Trench 1", "contains", "two-room stone structure"],
+      "qualifiers": {"site": "Alder Bank", "rooms": ["A", "B"]},
+      "span": "At Alder Bank, Trench 1 contains a two-room stone structure",
+      "status": "supported",
+      "map_ids": ["M1"],
+      "addresses": ["M1"],
+      "weight": 3
+    },
+    {
+      "id": "T40",
+      "triple": ["Long walls", "slope slightly", "up to the right on the page"],
+      "qualifiers": {},
+      "span": "long walls rise slightly towards the east on the page",
+      "status": "supported",
+      "map_ids": ["M44"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T41",
+      "triple": ["Exposed stone walls", "are drawn as", "two rows of irregular grey blocks with dark outlines"],
+      "qualifiers": {},
+      "span": "Two rows of irregular, dark-edged grey stones",
+      "status": "supported",
+      "map_ids": ["M45"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T42",
+      "triple": ["Wall thickness", "measures about", "0.8 m"],
+      "qualifiers": {"precision": "approximate"},
+      "span": "about 0.8 m thick",
+      "status": "supported",
+      "map_ids": ["M46"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T43",
+      "triple": ["Structure northwest corner", "lies near", "(3, 13.5)"],
+      "qualifiers": {"precision": "approximate wall centreline", "coordinates": "metres east, metres north"},
+      "span": "(3, 13.5) in the northwest",
+      "status": "supported",
+      "map_ids": ["M47"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T44",
+      "triple": ["Structure southwest corner", "lies near", "(4, 5)"],
+      "qualifiers": {"precision": "approximate wall centreline", "coordinates": "metres east, metres north"},
+      "span": "(4, 5) in the southwest",
+      "status": "supported",
+      "map_ids": ["M48"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T45",
+      "triple": ["Structure southeast corner", "lies near", "(16.5, 6)"],
+      "qualifiers": {"precision": "approximate wall centreline", "coordinates": "metres east, metres north"},
+      "span": "(16.5, 6) in the southeast",
+      "status": "supported",
+      "map_ids": ["M49"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T46",
+      "triple": ["Room A", "occupies", "western half"],
+      "qualifiers": {},
+      "span": "Room A occupies the west half",
+      "status": "supported",
+      "map_ids": ["M50"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T47",
+      "triple": ["Room B", "occupies", "eastern half"],
+      "qualifiers": {},
+      "span": "Room B the east",
+      "status": "supported",
+      "map_ids": ["M51"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T48",
+      "triple": ["Room B", "has", "northeast corner"],
+      "qualifiers": {"evidence": "inferred"},
+      "span": "At the northeast corner of Room B, paired dashed lines turn near (15.5, 14.5), indicating an inferred wall.",
+      "status": "supported",
+      "map_ids": ["M3"],
+      "addresses": ["M3"],
+      "weight": 2
+    },
+    {
+      "id": "T49",
+      "triple": ["Inferred walls", "use", "paired dashed lines"],
+      "qualifiers": {},
+      "span": "paired dashed lines",
+      "status": "supported",
+      "map_ids": ["M52"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T50",
+      "triple": ["Inferred corner", "turns near", "(15.5, 14.5)"],
+      "qualifiers": {"precision": "approximate", "coordinates": "metres east, metres north"},
+      "span": "turn near (15.5, 14.5)",
+      "status": "supported",
+      "map_ids": ["M53"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T51",
+      "triple": ["Gap in partition", "connects", "Rooms A and B"],
+      "qualifiers": {},
+      "span": "gap in the partition connects the rooms",
+      "status": "supported",
+      "map_ids": ["M54"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T52",
+      "triple": ["Partition gap", "lies near", "(10, 9.5)"],
+      "qualifiers": {"precision": "approximate", "coordinates": "metres east, metres north"},
+      "span": "near (10, 9.5)",
+      "status": "supported",
+      "map_ids": ["M55"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T53",
+      "triple": ["Room B", "has opening in", "south wall"],
+      "qualifiers": {},
+      "span": "leader labelled “Opening” points to a second gap in Room B’s south wall",
+      "status": "supported",
+      "map_ids": ["M56"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T54",
+      "triple": ["South opening", "lies near", "(13, 6)"],
+      "qualifiers": {"precision": "approximate", "coordinates": "metres east, metres north"},
+      "span": "near (13, 6)",
+      "status": "supported",
+      "map_ids": ["M57"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T55",
+      "triple": ["Partition gap", "has width near", "1.5 m"],
+      "qualifiers": {"precision": "approximate"},
+      "span": "Both gaps are roughly 1.5 m wide.",
+      "status": "supported",
+      "map_ids": ["M58"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T56",
+      "triple": ["South opening", "has width near", "1.5 m"],
+      "qualifiers": {"precision": "approximate"},
+      "span": "Both gaps are roughly 1.5 m wide.",
+      "status": "supported",
+      "map_ids": ["M59"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T57",
+      "triple": ["Hearth", "is in", "Room A"],
+      "qualifiers": {},
+      "span": "Room A contains a hearth",
+      "status": "supported",
+      "map_ids": ["M2"],
+      "addresses": ["M2"],
+      "weight": 2
+    },
+    {
+      "id": "T58",
+      "triple": ["Hearth", "is centred near", "(6, 8.5)"],
+      "qualifiers": {"precision": "approximate", "coordinates": "metres east, metres north"},
+      "span": "centred near (6, 8.5)",
+      "status": "supported",
+      "map_ids": ["M60"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T59",
+      "triple": ["Hearth", "has", "orange stone ring"],
+      "qualifiers": {},
+      "span": "ring of orange stones",
+      "status": "supported",
+      "map_ids": ["M61"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T60",
+      "triple": ["Hearth interior", "contains", "dark speckles"],
+      "qualifiers": {},
+      "span": "dark-speckled centre",
+      "status": "supported",
+      "map_ids": ["M62"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T61",
+      "triple": ["Hearth diameter", "measures about", "two metres including rim"],
+      "qualifiers": {"precision": "approximate"},
+      "span": "about two metres across, including a ring of orange stones",
+      "status": "supported",
+      "map_ids": ["M63"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T62",
+      "triple": ["Isolated stone outlines", "occur inside", "room walls"],
+      "qualifiers": {},
+      "span": "Small clusters of stone outlines appear inside",
+      "status": "supported",
+      "map_ids": ["M64"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T63",
+      "triple": ["Isolated stone outlines", "occur outside", "room walls"],
+      "qualifiers": {},
+      "span": "outside the walls",
+      "status": "supported",
+      "map_ids": ["M65"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T64",
+      "triple": ["Hearth leader", "runs southeast towards", "Hearth label"],
+      "qualifiers": {},
+      "span": "A short line runs southeast from the hearth to its label.",
+      "status": "supported",
+      "map_ids": ["M66"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T65",
+      "triple": ["Trench 2", "contains", "postholes"],
+      "qualifiers": {"count": 3},
+      "span": "Trench 2 contains three postholes",
+      "status": "supported",
+      "map_ids": ["M5"],
+      "addresses": ["M5"],
+      "weight": 2
+    },
+    {
+      "id": "T66",
+      "triple": ["Three postholes", "lie west of", "ditch"],
+      "qualifiers": {},
+      "span": "three postholes west of a winding ditch",
+      "status": "supported",
+      "map_ids": ["M67"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T67",
+      "triple": ["Trench 2", "contains", "ditch"],
+      "qualifiers": {},
+      "span": "Trench 2 contains three postholes west of a winding ditch.",
+      "status": "supported",
+      "map_ids": ["M6"],
+      "addresses": ["M6"],
+      "weight": 2
+    },
+    {
+      "id": "T68",
+      "triple": ["Postholes", "have", "dark brown centres and lighter rims"],
+      "qualifiers": {},
+      "span": "Each posthole has a dark brown centre and a lighter rim.",
+      "status": "supported",
+      "map_ids": ["M68"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T69",
+      "triple": ["P1", "lies near", "(22, 13.25)"],
+      "qualifiers": {"precision": "approximate", "coordinates": "metres east, metres north"},
+      "span": "P1 at (22, 13.25)",
+      "status": "supported",
+      "map_ids": ["M69"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T70",
+      "triple": ["P2", "lies near", "(22.75, 10.75)"],
+      "qualifiers": {"precision": "approximate", "coordinates": "metres east, metres north"},
+      "span": "P2 at (22.75, 10.75)",
+      "status": "supported",
+      "map_ids": ["M70"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T71",
+      "triple": ["P3", "lies near", "(21.75, 8)"],
+      "qualifiers": {"precision": "approximate", "coordinates": "metres east, metres north"},
+      "span": "P3 at (21.75, 8)",
+      "status": "supported",
+      "map_ids": ["M71"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T72",
+      "triple": ["P1 label", "is above", "its posthole symbol"],
+      "qualifiers": {},
+      "span": "P1 and P3 sit above and below their respective symbols",
+      "status": "supported",
+      "map_ids": ["M72"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T73",
+      "triple": ["P3 label", "is below", "its posthole symbol"],
+      "qualifiers": {},
+      "span": "P1 and P3 sit above and below their respective symbols",
+      "status": "supported",
+      "map_ids": ["M73"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T74",
+      "triple": ["P2 label", "is left of", "its posthole symbol"],
+      "qualifiers": {},
+      "span": "P2 is labelled on the left",
+      "status": "supported",
+      "map_ids": ["M74"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T75",
+      "triple": ["Ditch", "has", "short inward strokes on both margins"],
+      "qualifiers": {},
+      "span": "Short inward strokes edge",
+      "status": "supported",
+      "map_ids": ["M75"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T76",
+      "triple": ["Ditch", "has", "tan dotted fill"],
+      "qualifiers": {},
+      "span": "tan, dotted ditch",
+      "status": "supported",
+      "map_ids": ["M76"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T77",
+      "triple": ["Ditch", "runs between", "north and south trench edges"],
+      "qualifiers": {},
+      "span": "runs the full length of the trench",
+      "status": "supported",
+      "map_ids": ["M77"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T78",
+      "triple": ["Ditch label", "runs vertically within", "ditch"],
+      "qualifiers": {},
+      "span": "The word “Ditch” runs vertically within the band.",
+      "status": "supported",
+      "map_ids": ["M78"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T79",
+      "triple": ["Ditch centre at north edge", "lies near", "25 m east"],
+      "qualifiers": {"precision": "approximate"},
+      "span": "near 25 m east on the northern edge",
+      "status": "supported",
+      "map_ids": ["M79"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T80",
+      "triple": ["Ditch", "curves east", "opposite P2"],
+      "qualifiers": {},
+      "span": "swings east opposite P2",
+      "status": "supported",
+      "map_ids": ["M80"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T81",
+      "triple": ["Ditch", "bends southwest", "south of P2"],
+      "qualifiers": {},
+      "span": "then bends southwest",
+      "status": "supported",
+      "map_ids": ["M81"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T82",
+      "triple": ["Ditch", "turns southeast", "near south edge"],
+      "qualifiers": {},
+      "span": "turning slightly southeast at the bottom",
+      "status": "supported",
+      "map_ids": ["M82"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T83",
+      "triple": ["Plan key", "occupies", "right margin"],
+      "qualifiers": {},
+      "span": "“Plan key” lists the symbols down the right margin",
+      "status": "supported",
+      "map_ids": ["M83"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T84",
+      "triple": ["Plan key", "lists in order", "Trench edge, Unexcavated, Stone wall, Inferred wall, Hearth, Posthole, Ditch"],
+      "qualifiers": {},
+      "span": "Trench edge, Unexcavated, Stone wall, Inferred wall, Hearth, Posthole and Ditch",
+      "status": "supported",
+      "map_ids": ["M84"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T85",
+      "triple": ["Caption", "identifies", "fictional excavation plan"],
+      "qualifiers": {},
+      "span": "The italic caption below the grid identifies the excavation plan as fictional.",
+      "status": "supported",
+      "map_ids": ["M85"],
+      "addresses": [],
+      "weight": 2
+    },
+    {
+      "id": "T86",
+      "triple": ["Caption", "appears in", "italic type below the grid"],
+      "qualifiers": {},
+      "span": "italic caption below the grid",
+      "status": "supported",
+      "map_ids": ["M86"],
+      "addresses": [],
+      "weight": 1
+    }
+  ],
+  "fluency": [
+    {"span": "Across the white header, “Alder Bank” appears in bold at left and “Area K excavation plan” at right.", "points": 0},
+    {"span": "Below a thin blue-green line, the plan fills the left three quarters of the sheet.", "points": 0},
+    {"span": "A navy and white north arrow points straight up beside a five-metre scale bar.", "points": 0},
+    {"span": "The bar alternates dark and light one-metre blocks, with labels at 0, 1, 2 and 5 m.", "points": 0},
+    {"span": "The local metre grid starts at zero in the southwest corner.", "points": 0},
+    {"span": "Faint dashed lines run at four-metre intervals, with eastings numbered from 0 to 28 along the bottom and northings from 0 to 16 up the left edge.", "points": 0},
+    {"span": "The frame extends about two metres beyond the 16 m line.", "points": 0},
+    {"span": "Teal outlines enclose two cream, lightly stippled trenches.", "points": 0},
+    {"span": "Grey diagonal hatching covers the ground outside them, including the strip marked “Unexcavated” between the trenches.", "points": 0},
+    {"span": "The trenches share a southern limit near 2 m and a northern limit near 16.5 m north of the origin.", "points": 0},
+    {"span": "The broad western Trench 1 spans roughly 1 to 18 m east.", "points": 0},
+    {"span": "Its top edge steps south near 13.5 m east and its bottom edge steps north near 15.5 m east.", "points": 0},
+    {"span": "Trench 2 is a narrow rectangle from about 20.5 to 27 m east.", "points": 0},
+    {"span": "At Alder Bank, Trench 1 contains a two-room stone structure whose long walls rise slightly towards the east on the page.", "points": 0},
+    {"span": "Two rows of irregular, dark-edged grey stones form walls about 0.8 m thick.", "points": 0},
+    {"span": "With eastings given first, the wall centrelines meet at approximately (3, 13.5) in the northwest, (4, 5) in the southwest and (16.5, 6) in the southeast.", "points": 0},
+    {"span": "Room A occupies the west half and Room B the east.", "points": 0},
+    {"span": "At the northeast corner of Room B, paired dashed lines turn near (15.5, 14.5), indicating an inferred wall.", "points": 0},
+    {"span": "A gap in the partition connects the rooms near (10, 9.5).", "points": 0},
+    {"span": "A leader labelled “Opening” points to a second gap in Room B’s south wall near (13, 6).", "points": 0},
+    {"span": "Both gaps are roughly 1.5 m wide.", "points": 0},
+    {"span": "Room A contains a hearth centred near (6, 8.5).", "points": 0},
+    {"span": "The hearth measures about two metres across, including a ring of orange stones around a dark-speckled centre.", "points": 0},
+    {"span": "Small clusters of stone outlines appear inside and outside the walls.", "points": 0},
+    {"span": "A short line runs southeast from the hearth to its label.", "points": 0},
+    {"span": "Trench 2 contains three postholes west of a winding ditch.", "points": 0},
+    {"span": "Each posthole has a dark brown centre and a lighter rim.", "points": 0},
+    {"span": "From north to south their approximate positions are P1 at (22, 13.25), P2 at (22.75, 10.75) and P3 at (21.75, 8).", "points": 0},
+    {"span": "The labels for P1 and P3 sit above and below their respective symbols, while P2 is labelled on the left.", "points": 0},
+    {"span": "Short inward strokes edge the tan, dotted ditch, which runs the full length of the trench.", "points": 0},
+    {"span": "The word “Ditch” runs vertically within the band.", "points": 0},
+    {"span": "The ditch centreline starts near 25 m east on the northern edge, swings east opposite P2, then bends southwest before turning slightly southeast at the bottom.", "points": 0},
+    {"span": "The “Plan key” lists the symbols down the right margin in the order Trench edge, Unexcavated, Stone wall, Inferred wall, Hearth, Posthole and Ditch.", "points": 0},
+    {"span": "The italic caption below the grid identifies the excavation plan as fictional.", "points": 0}
+  ],
+  "direct_one": false,
+  "review": false
+}
