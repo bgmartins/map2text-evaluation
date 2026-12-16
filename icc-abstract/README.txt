@@ -7,10 +7,10 @@ https://www.ica-conference-publications.net/ica-abstracts_latex_template.zip
 The main document is main.tex. For Overleaf, upload the source ZIP as a project
 and choose pdfLaTeX. For a local build, run these commands in the project folder.
 
-    pdflatex main
-    bibtex main
-    pdflatex main
-    pdflatex main
+    pdflatex icc-abstract
+    bibtex icc-abstract.tex
+    pdflatex icc-abstract.tex
+    pdflatex icc-abstract.tex
 
 References are in refs.bib. The supplied main.bbl is the compiled bibliography.
 The manuscript has no figures. For a copy with no header logo, change
