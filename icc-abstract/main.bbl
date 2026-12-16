@@ -1,0 +1,79 @@
+\begin{thebibliography}{xx}
+
+\bibitem[Agrawala and Stolte, 2000]{route}
+Agrawala, M. and Stolte, C., 2000.
+\newblock {{\href{https://graphics.stanford.edu/papers/maps/maps.pdf}{A Design
+  and Implementation for Effective Computer-Generated Route Maps}}}.
+\newblock In: \emph{AAAI Spring Symposium on Smart Graphics}, pp.~61--65.
+
+\bibitem[Anderson et al., 2016]{spice}
+Anderson, P., Fernando, B., Johnson, M. and Gould, S., 2016.
+\newblock {{\href{https://panderson.me/spice/}{SPICE: Semantic Propositional
+  Image Caption Evaluation}}}.
+\newblock In: \emph{ECCV}, pp.~382--398.
+
+\bibitem[Buckley and Kimerling, 2021]{read}
+Buckley, A.~R. and Kimerling, A.~J., 2021.
+\newblock {{\href{https://gistbok-ltb.ucgis.org/current/concept/CV-06-021}{Map
+  Reading}}}.
+\newblock {\em GIS\&T Body of Knowledge}.
+
+\bibitem[Go{\l}{\k{e}}biowska et al., 2021]{types}
+Go{\l}{\k{e}}biowska, I., Korycka-Skorupa, J. and S{\l}omska-Przech, K., 2021.
+\newblock
+  {{\href{https://gistbok-ltb.ucgis.org/current/concept/CV-04-011}{Common
+  Thematic Map Types}}}.
+\newblock {\em GIS\&T Body of Knowledge}.
+
+\bibitem[Jing et al., 2024]{faith}
+Jing, L., Li, R., Chen, Y. and Du, X., 2024.
+\newblock
+  {{\href{https://aclanthology.org/2024.findings-emnlp.290/}{FaithScore:
+  Fine-grained Evaluations of Hallucinations in Large Vision-Language
+  Models}}}.
+\newblock In: \emph{Findings of ACL: EMNLP}, pp.~5042--5063.
+
+\bibitem[Kasai et al., 2022]{thumb}
+Kasai, J., Sakaguchi, K., Dunagan, L., Morrison, J., {Le Bras}, R., Choi, Y.
+  and Smith, N.~A., 2022.
+\newblock {{\href{https://aclanthology.org/2022.naacl-main.254/}{Transparent
+  Human Evaluation for Image Captioning}}}.
+\newblock In: \emph{NAACL-HLT}, pp.~3464--3478.
+
+\bibitem[Mukhopadhyay et al., 2025]{mapwise}
+Mukhopadhyay, S., Rajgaria, A., Khatiwada, P., Shrivastava, M., Roth, D. and
+  Gupta, V., 2025.
+\newblock {{\href{https://aclanthology.org/2025.naacl-long.473/}{MAPWise:
+  Evaluating Vision-Language Models for Advanced Map Queries}}}.
+\newblock In: \emph{NAACL-HLT}, pp.~9348--9378.
+
+\bibitem[Ormeling, 2014]{ormeling}
+Ormeling, F., 2014.
+\newblock
+  {{\href{https://icaci.org/files/documents/wom/06_IMY_WoM_en.pdf}{Thematic
+  Maps}}}.
+\newblock In: \emph{The World of Maps}, International Cartographic Association,
+  chapter~6.
+
+\bibitem[{Penn State}, n.d.]{penn}
+{Penn State}, n.d.
+\newblock
+  {{\href{https://www.ems.psu.edu/accessibility/map-meaning-accessibility-spatial-design}{From
+  Map to Meaning: Accessibility in Spatial Design}}}.
+\newblock College of Earth and Mineral Sciences.
+
+\bibitem[Rock, 2024]{analysis}
+Rock, A.~E., 2024.
+\newblock {{\href{https://gistbok-ltb.ucgis.org/current/concept/CV-06-023}{Map
+  Analysis}}}.
+\newblock {\em GIS\&T Body of Knowledge}.
+
+\bibitem[Zheng et al., 2023]{zheng}
+Zheng, L., Chiang, W.-L., Sheng, Y., Zhuang, S., Wu, Z., Zhuang, Y., Lin, Z.,
+  Li, Z., Li, D., Xing, E.~P., Zhang, H., Gonzalez, J.~E. and Stoica, I., 2023.
+\newblock
+  {{\href{https://proceedings.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html}{Judging
+  LLM-as-a-Judge with MT-Bench and Chatbot Arena}}}.
+\newblock In: \emph{NeurIPS}, Vol.~36, pp.~46595--46623.
+
+\end{thebibliography}

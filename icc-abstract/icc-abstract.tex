@@ -1,0 +1,94 @@
+% Based on the supplied Abstracts of the ICA LaTeX template.
+% Compile with pdflatex, bibtex, pdflatex, pdflatex (job name: main).
+\documentclass[onecolumn]{ica}
+\usepackage[round,authoryear,comma]{natbib}
+\usepackage{mathptmx}
+\usepackage[T1]{fontenc}
+\usepackage{setspace}
+\usepackage{geometry}
+\usepackage[labelsep=period]{caption}
+\geometry{a4paper, top=25mm, left=20mm, right=20mm, bottom=28mm}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={An Auditable LLM Judge for Map Descriptions},
+            pdfauthor={Anonymous},
+            pdfsubject={An extended abstract on evaluating map descriptions}}
+% Set \icalogofalse to omit the header logo for an image-free reading copy.
+\newif\ificalogo
+\icalogotrue
+\fancyhf{}
+\fancypagestyle{first}{%
+    \fancyhead[L]{\ificalogo\includegraphics[height=1.19cm]{ica-logo.pdf}\fi}
+    \fancyhead[R]{}
+    \renewcommand{\headrulewidth}{0.4pt}
+}
+\fancyhead[R]{\fontfamily{\sfdefault}\footnotesize\selectfont\thepage~of~\pageref{LastPage}{\vskip 18pt}}
+\renewcommand{\headrulewidth}{0pt}
+\pagestyle{fancy}
+
+\begin{document}
+\onecolumn
+\title{An Auditable LLM Judge for Map Descriptions}
+% Anonymous draft. Leave the address and corresponding-author footnote empty.
+\author{Anonymous}
+\address{}
+\keywords{map description, LLM-as-a-Judge, cartographic interpretation, symbolic representation, auditability}
+\maketitle
+\thispagestyle{first}
+
+\paragraph{Abstract:}
+A description can name every street on a route and still send the reader the wrong way. On a thematic map, a list of districts can omit the main spatial pattern. We propose a multimodal LLM-as-a-Judge method that evaluates a map image \(M\) and a description \(T\). The model returns one integer from 1 to 5 reflecting factual support, coverage of the map's purpose and fluency. A separate audit links disputed claims to evidence through symbolic representations.
+
+We adapt the LLM-as-a-Judge paradigm \citep{zheng} to let a large language model evaluate a description without a reference caption. The map provides the geographic evidence, even when it depicts a historical or fictional setting. Our approach draws on three strands of caption evaluation. SPICE compares semantic tuples extracted from candidate and reference captions \citep{spice}. FaithScore verifies individual claims against the image \citep{faith}. THumB distinguishes factual precision, coverage of salient information and fluency \citep{thumb}. We propose an asymmetric comparison. Every assertion needs support, but only omissions that impair the reader's task should reduce the score.
+
+The judge uses the title, legend, geographic extent and annotations to distinguish the principal theme from the basemap. It decodes the symbols and identifies the spatial patterns central to the reader's task \citep{read,analysis}. A locator map may require only a landmark and its position relative to familiar surroundings \citep{penn}. On a marked route, the judge checks endpoints, direction of travel, segment order and decisions at junctions \citep{route}. A landmark can identify a turn even if the street name is omitted. On a transit diagram, station order and marked transfers matter. A crossing alone does not establish a connection.
+
+For a thematic map, the judge identifies the variable, time period, geographic unit and measurement scale. A useful account captures the principal contrast, cluster or absence of variation. The legend determines whether colors denote categories or ordered classes \citep{types}. A district with a higher unemployment rate may have fewer unemployed residents \citep{ormeling}. A missing value supplies no evidence of zero. On a map with several layers, the judge gives priority to the one emphasized in the title and legend.
+
+The judge represents salient map facts in a graph \(G_M\) and distinct textual claims in a graph \(G_T\). Each edge expresses a triple \((s,r,o)\) of subject, relation and object, with qualifiers for time, units, direction or negation. For a turn, qualifiers identify the incoming and outgoing roads. For a measurement, they distinguish an exact value from a range.
+
+Comparing text to map, the judge classifies each assertion as \emph{supported}, \emph{contradicted}, \emph{unsupported} or \emph{indeterminate}. It rechecks unmatched claims against the image because the graph may omit relevant evidence. An obscured label is indeterminate. The illustrative triple \emph{(Pine, unemployment rate, 12\% to under 16\%)} supports the claim that Pine's rate is at least 12\%. A rate of 18\% contradicts the legend. Exactly 14\% is possible, but the map cannot establish it.
+
+The reverse comparison tests whether the description conveys the essential relationships. Paraphrases, inverse relations and summaries are valid. If Oak shares Pine's class and both Elm and Ash fall below 8\%, the text can state that Pine and Oak have higher rates than Elm and Ash. Incidental labels are optional.
+
+The proposed ordinal score combines deductions for factual errors \(E\), omissions \(C\) and fluency problems \(F\).
+\begin{equation}
+S(M,T)=\max\{1,\,5-E-C-F\}.
+\end{equation}
+A score of 5 indicates full agreement and fluent expression. Empty, unrelated or unintelligible descriptions receive 1 directly. The proposed weights require calibration.
+
+The judge sums factual penalties across independent contradictions and unsupported additions. It deducts one point for a minor error such as an invented scale bar, two for a material local error such as false numerical precision, and three for reversing the main pattern or directing the reader down the wrong road. Each underlying error counts once. Indeterminate claims incur no factual penalty. In the Pine example, adding the unsupported value of exactly 14\% to an otherwise complete and fluent description lowers its score from 5 to 3.
+
+The coverage deduction is 0 for sufficient coverage, 1 for a consequential secondary omission, 2 for a missing central relationship and 3 when only incidental details remain. A misreported fact already penalized in \(E\) counts as addressed. The judge evaluates fluency in the original language, assigning 0 for natural wording, 1 for conspicuous awkwardness or repetition, and 2 when phrasing obscures key relationships. Table~\ref{tab:route} separates errors in wording from errors in navigation. The second example deliberately includes grammatical errors.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+Candidate description & \(E\) & \(C\) & \(F\) & Score\\
+\hline
+From the station, turn right at the library and walk to the museum. & 0 & 0 & 0 & 5\\
+From the station, you turns right at the library and goes to the museum. & 0 & 0 & 1 & 4\\
+The walk links the station and the museum. & 0 & 2 & 0 & 3\\
+From the station, turn left at the library and walk to the museum. & 3 & 0 & 0 & 2\\
+A ferry connects two islands. & \multicolumn{3}{c|}{Direct} & 1\\
+\hline
+\end{tabular}
+\caption{Illustrative scores for a walk from the station to the museum with a right turn at the library.}
+\label{tab:route}
+\end{table}
+
+To audit a judgment, a separate model call receives the same inputs without seeing the score. It records map triples with visual anchors, text triples with verbatim quotations and the links between them. The auditor groups related errors, identifies omissions and quotes passages that hinder comprehension. A checker recomputes the score from these deductions. Disagreement triggers human review. A reviewer could overturn the deduction for Pine by locating an explicit 14\% label. Identical scores can reflect different errors. The omitted turn in Table~\ref{tab:route} and the invented district rate each yield a score of 3, but they call for different corrections. This procedure reconstructs the evidence independently, without assuming access to the judge's private reasoning.
+
+MAPWise documents difficulties in answering questions about choropleth maps \citep{mapwise}. The judge and auditor could both misread the same symbol. Maps with illegible central evidence should therefore go to human review before scoring.
+
+We propose sampling maps by family and asking two human raters to assess descriptions independently, blinded to the model's output. We would keep all descriptions of each map together when separating calibration and test sets. On held-out maps, we would report exact agreement and linearly weighted Cohen's \(\kappa\) both between raters and between the judge and adjudicated human ratings.
+
+A comparison with a simple rating prompt on the same model would test the contribution of the rubric. Reversing a turn or substituting counts for rates should lower scores. Replacing “A is west of B” with “B is east of A” should preserve them. We would test the value of the audit by measuring how often reviewers locate a deliberately introduced error with and without the evidence record.
+
+\begin{spacing}{1.0}
+\bibliography{refs}
+\end{spacing}
+\label{LastPage}
+\end{document}
+
