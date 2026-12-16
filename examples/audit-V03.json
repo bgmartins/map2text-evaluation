@@ -1,0 +1,132 @@
+{
+  "purpose": "Compare April 2025 library visits across Lark County’s branches, including the busiest branch and the tie for fewest visits.",
+  "map": [
+    {
+      "id": "M1",
+      "triple": ["Lark County", "shows", "library visits by branch"],
+      "qualifiers": {"period": "April 2025"},
+      "anchor": "County title, subtitle and Library visits legend",
+      "importance": "essential"
+    },
+    {
+      "id": "M2",
+      "triple": ["Western branches", "recorded more visits than", "eastern branches"],
+      "qualifiers": {"period": "April 2025"},
+      "anchor": "North arrow and the larger circles at West End and Summit compared with Brook and Vale",
+      "importance": "essential"
+    },
+    {
+      "id": "M3",
+      "triple": ["West End", "recorded", "the most visits"],
+      "qualifiers": {"period": "April 2025"},
+      "anchor": "Largest circle at West End, matching 1,600 in the legend",
+      "importance": "secondary"
+    },
+    {
+      "id": "M4",
+      "triple": ["Brook and Vale", "tied for", "the fewest visits"],
+      "qualifiers": {"period": "April 2025"},
+      "anchor": "Identical smallest circles at Brook and Vale, matching 100 in the legend",
+      "importance": "secondary"
+    },
+    {
+      "id": "M5",
+      "triple": ["Circle area", "is proportional to", "library visits"],
+      "qualifiers": {},
+      "anchor": "Legend circle diameters increase in the ratio 1 to 2 to 3 to 4 for 100, 400, 900 and 1,600 visits",
+      "importance": "context"
+    },
+    {
+      "id": "M6",
+      "triple": ["West End", "recorded", "1,600 visits"],
+      "qualifiers": {"period": "April 2025"},
+      "anchor": "West End circle matches the 1,600 reference circle",
+      "importance": "context"
+    },
+    {
+      "id": "M7",
+      "triple": ["Central", "recorded", "400 visits"],
+      "qualifiers": {"period": "April 2025"},
+      "anchor": "Central circle matches the 400 reference circle",
+      "importance": "context"
+    },
+    {
+      "id": "M8",
+      "triple": ["Summit", "recorded", "900 visits"],
+      "qualifiers": {"period": "April 2025"},
+      "anchor": "Summit circle matches the 900 reference circle",
+      "importance": "context"
+    },
+    {
+      "id": "M9",
+      "triple": ["Glen", "recorded", "400 visits"],
+      "qualifiers": {"period": "April 2025"},
+      "anchor": "Glen circle matches the 400 reference circle",
+      "importance": "context"
+    },
+    {
+      "id": "M10",
+      "triple": ["Brook", "recorded", "100 visits"],
+      "qualifiers": {"period": "April 2025"},
+      "anchor": "Brook circle matches the 100 reference circle",
+      "importance": "context"
+    },
+    {
+      "id": "M11",
+      "triple": ["Vale", "recorded", "100 visits"],
+      "qualifiers": {"period": "April 2025"},
+      "anchor": "Vale circle matches the 100 reference circle",
+      "importance": "context"
+    }
+  ],
+  "text": [
+    {
+      "id": "T1",
+      "triple": ["Western branches", "recorded more visits than", "eastern branches"],
+      "qualifiers": {"county": "Lark County", "period": "April 2025"},
+      "span": "In April 2025, Lark County’s western library branches recorded more visits than the eastern ones.",
+      "status": "supported",
+      "map_ids": ["M1", "M2"],
+      "addresses": ["M1", "M2"],
+      "weight": 3
+    },
+    {
+      "id": "T2",
+      "triple": ["West End", "recorded", "the most visits"],
+      "qualifiers": {"period": "April 2025"},
+      "span": "West End had the most visits.",
+      "status": "supported",
+      "map_ids": ["M3"],
+      "addresses": ["M3"],
+      "weight": 2
+    },
+    {
+      "id": "T3",
+      "triple": ["Brook and Vale", "tied for", "the fewest visits"],
+      "qualifiers": {"period": "April 2025"},
+      "span": "Brook and Vale tied for the fewest.",
+      "status": "supported",
+      "map_ids": ["M4"],
+      "addresses": ["M4"],
+      "weight": 2
+    },
+    {
+      "id": "T4",
+      "triple": ["West End", "recorded twice as many visits as", "Central"],
+      "qualifiers": {"period": "April 2025"},
+      "span": "West End had twice as many visits as Central.",
+      "status": "contradicted",
+      "map_ids": ["M5", "M6", "M7"],
+      "addresses": [],
+      "weight": 2
+    }
+  ],
+  "fluency": [
+    {"span": "In April 2025, Lark County’s western library branches recorded more visits than the eastern ones.", "points": 0},
+    {"span": "West End had the most visits.", "points": 0},
+    {"span": "Brook and Vale tied for the fewest.", "points": 0},
+    {"span": "West End had twice as many visits as Central.", "points": 0}
+  ],
+  "direct_one": false,
+  "review": false
+}

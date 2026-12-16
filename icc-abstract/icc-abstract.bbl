@@ -12,6 +12,14 @@ Anderson, P., Fernando, B., Johnson, M. and Gould, S., 2016.
   Image Caption Evaluation}}}.
 \newblock In: \emph{ECCV}, pp.~382--398.
 
+\bibitem[Banarescu et al., 2013]{nlpamr}
+Banarescu, L., Bonial, C., Cai, S., Georgescu, M., Griffitt, K., Hermjakob, U.,
+  Knight, K., Koehn, P., Palmer, M. and Schneider, N., 2013.
+\newblock {{\href{https://aclanthology.org/W13-2322/}{Abstract Meaning
+  Representation for Sembanking}}}.
+\newblock In: \emph{7th Linguistic Annotation Workshop and Interoperability
+  with Discourse}, pp.~178--186.
+
 \bibitem[Buckley and Kimerling, 2021]{read}
 Buckley, A.~R. and Kimerling, A.~J., 2021.
 \newblock {{\href{https://gistbok-ltb.ucgis.org/current/concept/CV-06-021}{Map
@@ -32,6 +40,14 @@ Jing, L., Li, R., Chen, Y. and Du, X., 2024.
   Fine-grained Evaluations of Hallucinations in Large Vision-Language
   Models}}}.
 \newblock In: \emph{Findings of ACL: EMNLP}, pp.~5042--5063.
+
+\bibitem[Johnson et al., 2015]{scene}
+Johnson, J., Krishna, R., Stark, M., Li, L.-J., Shamma, D.~A., Bernstein, M.~S.
+  and Fei-Fei, L., 2015.
+\newblock
+  {{\href{https://openaccess.thecvf.com/content_cvpr_2015/papers/Johnson_Image_Retrieval_Using_2015_CVPR_paper.pdf}{Image
+  Retrieval Using Scene Graphs}}}.
+\newblock In: \emph{CVPR}, pp.~3668--3678.
 
 \bibitem[Kasai et al., 2022]{thumb}
 Kasai, J., Sakaguchi, K., Dunagan, L., Morrison, J., {Le Bras}, R., Choi, Y.

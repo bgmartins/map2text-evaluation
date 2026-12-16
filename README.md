@@ -1,62 +1,113 @@
 # Judging a map description
 
-Use [map-judge.txt](map-judge.txt) as the **system prompt** for a vision-capable model. In a fresh user message, attach the map image and supply the candidate as a separate text part. Send one pair per call. For example, attach [walk.png](examples/walk.png) and provide the following text.
+Given a **map image** and a **description**, the judge returns **one integer from 1 to 5**. The same [system prompt](map-judge.txt) handles a caption, directions, a list or a long narrative. The model extracts evidence. [Python](check_audit.py) calculates the score. No reference caption or second audit prompt is needed.
+
+[Read the two-page ICC paper](icc-abstract/icc-abstract.pdf) · [LaTeX source](icc-abstract/icc-abstract.tex) · [Example descriptions and targets](examples/cases.jsonl)
+
+![Walking route from the station along Hill Street, turning right at the library onto Lake Road to the museum.](examples/walk.png)
 
 > From the station, follow Hill Street to the library. Turn left onto Lake Road and continue to the museum.
 
-The expected response is `2`. Every place and road is present, but the one decision that determines whether the reader reaches the museum is reversed. Changing **left** to **right** gives `5`.
+The expected score is **2**. Every place and road is present, but turning left sends the walker away from the destination. Changing **left** to **right** gives **5**. [Inspect the evidence for the wrong turn](examples/audit-W02.json).
 
-The rubric assumes a concise, self-contained description for a general reader. It is designed to evaluate agreement with the image. An accurate description of a flawed or historical map can score 5. If your actual task involves an exhaustive transcription or turn-by-turn directions, specify that purpose in the system prompt and recalibrate coverage.
+## Run the judge
 
-## How to interpret a score
+### Replay a recorded call offline
 
-| Score | Interpretation | Example on the walking map |
+The scorer and tests use the Python standard library. Run these commands from the repository root with Python 3.9 or later.
+
+~~~sh
+python3 check_audit.py examples/audit-W02.json
+python3 check_audit.py examples/audit-D11.json --details
+python3 -m unittest discover -s tests -v
+~~~
+
+The first command prints `2`. The second shows the loss numerators, denominators, missing map facts, critical flag and score. For a saved record, add `--text candidate.txt` to validate quotations and the order and completeness of fluency spans. Use `-` as the record path to read tool arguments from standard input.
+
+### Score a new pair
+
+[The example runner](judge.py) uses a vision model that accepts images and named function calls through the [Chat Completions interface](https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create/). Install the optional client in your environment, set `OPENAI_API_KEY` and set `MODEL` to a compatible model identifier. This command sends the image and description to the configured model provider. Use only inputs you may share with it.
+
+~~~sh
+python3 -m pip install openai
+printf '%s\n' 'From the station, turn right at the library and walk to the museum.' > candidate.txt
+python3 judge.py --model "$MODEL" examples/walk.png candidate.txt --audit run.json
+python3 check_audit.py run.json --text candidate.txt --details
+~~~
+
+The runner sends one pair with one system prompt. It requires a single call to [`score_map_description`](score-map-description.tool.json), passes its arguments and the original candidate to Python, and prints the tool result directly. It does not ask the model to repeat the score. The optional `--audit` file contains quoted text and map evidence, so keep it with the original inputs and protect it accordingly. Use a fresh filename for each run.
+
+For a different host, register the function schema and bind it to `check_audit.score_map_description(candidate, **arguments)`. Keep the original text under host control. Never execute model-generated code. Save the arguments if you want to inspect or replay a judgment. In a conversational host the assistant should relay only the returned digit. A missing, truncated or invalid call, an unreadable central feature or a record flagged for review must stop scoring. Correct the input or integration and rerun. Never turn these failures into low scores.
+
+### Hold coverage priorities fixed
+
+For several descriptions of one map, review the task and checklist once, independently of the candidates. Pass the same file with `--checklist reviewed.json` on each run. The file may contain just `purpose` and `map`, or be a reviewed evidence record for the same image. Only the purpose and the essential and secondary map facts go to the judge. Context, earlier descriptions, judgments and scores stay out. The runner rejects changes to the fixed checklist, while allowing new context to check extra assertions.
+
+For example, the [Alder Bank checklist](examples/audit-A03.json) asks which remains are exposed, inferred or unexcavated. The exact position of the opening in the south wall is context for that task. It could be essential for a different question about access to Room B. Select the task before comparing descriptions.
+
+## What the judge compares
+
+The judge reads the title, legend, extent, orientation, scale and visual emphasis to fix the reader’s task and a checklist of important relationships. It constructs a separate **Abstracted Map Representation (AMR)** for the map and for the description. Each graph contains triples with qualifiers, grounded in an image region or a verbatim phrase.
+
+This parallels [Abstract Meaning Representation in NLP](https://aclanthology.org/W13-2322/) and [scene graphs in computer vision](https://openaccess.thecvf.com/content_cvpr_2015/papers/Johnson_Image_Retrieval_Using_2015_CVPR_paper.pdf). Map AMRs also record what symbols, scales and cartographic conventions allow a reader to infer. The [paper](icc-abstract/icc-abstract.pdf) traces the proposal to discussions at [Dagstuhl Seminar 26512](https://www.dagstuhl.de/en/seminars/seminar-calendar/seminar-details/26512).
+
+| Relation family | Example of the distinction to preserve |
+|---|---|
+| Topology and part–whole | A trench contains a wall. A wall may form part of a building. |
+| Network and sequence | Two lines can cross without a connection. A marked interchange permits transfer. |
+| Direction and position | “Right at the library” depends on the approach. Page up and geographic north can differ. |
+| Metric | A distance along a route differs from straight-line distance. Schematic spacing alone justifies neither. |
+| Thematic and quantitative | A rate differs from a count. Circle area can encode visits. |
+| Time and cross-panel links | Identify the same place in both panels, then read each panel’s key before inferring change. |
+
+**Text to map.** Check every distinct assertion, including details missing from the first graph. On the [district map](examples/districts.png), the triple `(Pine, unemployment rate, 12% to under 16%)` has the year 2024 and the legend as evidence. “At least 12%” is supported. “Exactly 14%” adds unsupported precision. “18%” contradicts the interval. An illegible relevant label is indeterminate. An unsupported addition counts even if plausible in the real world.
+
+**Map to text.** Mark which checklist relationships the description addresses. Accept translations, inverse relations and summaries entailed by the image. “East is lower than west” can convey the same pattern as “west is higher than east”. A false assertion still addresses the relation it gets wrong. Count that error once. Ignore omitted context such as incidental labels.
+
+## Scoring short and long descriptions
+
+Each loss is a fraction of the maximum possible loss **for that dimension**. Store the integer pair `[lost, possible]` and round only at the end.
+
+| Loss | Numerator | Denominator |
 |---|---|---|
-| 5 | Faithful, useful and clear | The directions above with the correct right turn |
-| 4 | Minor problem | Correct directions with conspicuous grammatical errors |
-| 3 | Partial agreement | Correct endpoints alone, or otherwise accurate directions with an invented walking time |
-| 2 | Poor agreement | One decisive wrong turn, or only a description of a background landmark |
-| 1 | No meaningful agreement or severe combined problems | A description of an unrelated sailing route |
+| Factual error E | Weight of contradicted or unsupported claims | Weight of all distinct assessable claims, including correct ones |
+| Omission C | Weight of checklist items left unaddressed | Total checklist weight for this map and task |
+| Fluency F | Sum of wording penalties | Twice the number of sentences or standalone list items |
 
-The judge starts at 5, subtracts the sum of distinct factual errors **E**, one coverage penalty **C** and one fluency penalty **F**, and floors the result at 1. Empty, unrelated or unintelligible descriptions go directly to 1. The checks are asymmetric. Every added claim needs evidence, while only important omissions matter. The score is ordinal. Its numerical weights are proposed design choices for calibration.
+* Assign claim weights by the role of each claim before judging its truth. Decisive claims weigh 3, material local details 2 and incidental details 1. Count paraphrases and dependent consequences once. Exclude indeterminate claims from both sides of E.
+* Fix coverage priorities independently of the description. Essential relationships weigh 2, secondary ones 1 and context 0. Take the union of addressed items across the whole text. For a controlled comparison, verify that runs on the same map use the same checklist. Separate model calls can disagree about salience.
+* Give each fluency unit 0 for natural wording, 1 for conspicuous awkwardness or needless repetition, or 2 for obscured meaning. Evaluate in the original language. A clear arrow sequence can be a single fluent unit.
 
-## Method based on comping triples in both directions
+~~~text
+score = floor(1 + 4 × (1 − E) × (1 − C) × (1 − F/2))
+~~~
 
-First identify the relationships that distinguish the input map from others. Then check each claim in the description against the actual image, including any claim missing from the first extraction. Finally, check what the reader would lose by relying on the description alone. Exact graph overlap would let incidental labels dominate and would miss equivalent formulations.
+A decisive factual error caps the result at **2**. Empty, unrelated or unintelligible descriptions and those with no meaningful agreement receive **1** directly. A **5** requires zero loss. Fluency can remove at most half the remaining credit. These weights, the cap and the rounding rule are proposed choices for calibration.
 
-The [district map](examples/districts.png) illustrates three possible readings of a single map fact. The qualifiers are district, unemployment rate, percent and 2024. The visible evidence is Pine’s dark fill and the matching legend interval.
+For a short example, [D02](examples/audit-D02.json) loses 2 of 7 factual weight units for the unsupported 14% figure and scores **3**. In [D11](examples/audit-D11.json), six errors among 34 claims give E = 9/56, C = 0/5 and F = 0/42. The result is **4**. [D12](examples/audit-D12.json) corrects those six errors and scores **5**. Five errors are never a cutoff. Identical weighted loss rates give identical scores under the same cap.
 
-| Map triple | Text claim about Pine | Classification |
+The scorer has no fixed claim limit. The model must accommodate the image, text and complete tool call. For longer inputs that require segmentation, preserve a common map checklist, reconcile claims and references across segments, combine the fluency units in order, and score the merged record once. The sample runner handles one complete input and rejects truncated calls. It does not automatically segment inputs.
+
+## Examples and validation
+
+[The 59 cases](examples/cases.jsonl) cover ten original, fictional maps. Each row has an ID, an image path relative to the file, the candidate description, the three loss pairs, flags, the expected rating and a note. Direct ratings use null loss pairs. For a blind run send **only the image and description**. The targets illustrate the rubric and are not independent human judgments.
+
+| Map and case IDs | What to check | Recorded tool call |
 |---|---|---|
-| `(Pine, unemployment rate, 12% to under 16%)` | At least 12% | Supported by the full interval |
-| Same | Exactly 14% | Unsupported precision, even though 14% is possible |
-| Same | 18% | Contradicted by the interval |
+| [Alder County choropleth](examples/districts.png) · D01–D12 | Rates versus counts, missing data, class limits and the long pair | [D02](examples/audit-D02.json), [D11](examples/audit-D11.json), [D12](examples/audit-D12.json) |
+| [Walking map](examples/walk.png) · W01–W15 | Travel direction, landmark, optional road names, repetition and fluency. W11–W15 reproduce Table 1. | [W02](examples/audit-W02.json), [W11](examples/audit-W11.json), [W12](examples/audit-W12.json), [W13](examples/audit-W13.json), [W14](examples/audit-W14.json), [W15](examples/audit-W15.json) |
+| [Mere Island land cover](examples/landcover.png) · L01–L04 | Forest in the west and cropland in the east are categories without rank. | [L03](examples/audit-L03.json) |
+| [Library visits](examples/symbols.png) · V01–V04 | West End’s circle has twice Central’s diameter and four times its count. | [V03](examples/audit-V03.json) |
+| [Ferry flows](examples/flows.png) · F01–F04 | Width gives passenger volume. The largest flow runs from Northbay to Haven. | [F03](examples/audit-F03.json) |
+| [Fell Range topography](examples/terrain.png) · T01–T04 | Summit heights, the 50 m contour interval and steep descent to Fox Pass | [T03](examples/audit-T03.json) |
+| [Linden Metro schematic](examples/subway.png) · S01–S04 | Union is the only interchange. The crossing between Gardens and Quay has no transfer. | [S03](examples/audit-S03.json) |
+| [Glenford panels](examples/panels.png) · P01–P04 | Oak’s shade is unchanged, but the percentage interval rises between 2010 and 2020. | [P03](examples/audit-P03.json) |
+| [Bellwick Harbour, 1796](examples/historical.png) · H01–H04 | The historical-style reconstruction uses fathoms for depths and yards for horizontal distances. | [H03](examples/audit-H03.json) |
+| [Alder Bank excavation](examples/archaeology.png) · A01–A04 | Distinguish excavated stonework from an inferred corner and unexcavated ground. | [A03](examples/audit-A03.json) |
 
-“Eastern districts had lower rates than western ones” is also supported, by combining several shapes and the legend. A claim about numbers of unemployed residents requires information beyond those rates. A missing-data symbol describes data availability. It supplies no numerical rate.
+The saved records expose evidence used in scoring without relying on private reasoning traces. Python checks links, spans, weights, arithmetic and exact duplicate claims. A reviewer still needs to check symbol interpretation, semantic duplication, completeness of extraction and the choice of task. Inspect evidence even when two scores agree.
 
-For a route, keep a maneuver connected to its approach, junction and outgoing street. A triple such as `(turn at Library, direction, right)` needs the qualifiers `from Hill Street` and `onto Lake Road`. An unqualified right turn could belong to a different journey.
-
-## Auditing scores
-
-The scoring call returns only a digit. For a sample of cases, run [audit-prompt.txt](audit-prompt.txt) **in a separate call** with the same two inputs, withholding both the judge score and the expected score. Save the resulting evidence record. It identifies claims, visual anchors, text spans, missing content, grouped errors and fluency issues. An independent audit can disagree with the judge. It cannot establish what the original model internally considered.
-
-[Example audit D02](examples/audit-D02.json) links the assertion of exactly 14% to the interval in the legend. Its one material error yields 3. From this directory, the optional Python 3 checker reconstructs that rating.
-
-```sh
-python3 check_audit.py examples/audit-D02.json
-```
-
-Pass `--text candidate.txt` to check that quoted spans occur in a candidate file. The checker verifies links, penalty consistency and arithmetic. It cannot verify the visual evidence. It stops for records marked for review. Investigate discrepancies at the claim level, including cases where independent errors happen to produce the same score. For multiple captions of one map, you can have a reviewer establish the essential map facts once, before seeing any captions, and use that fixed list to check coverage across audits.
-
-## Strategy for running and validating the judge
-
-1. Preserve the full image and readable legend, labels and insets. If the central evidence cannot be read, obtain a better image or send the pair for review before scoring. A forced low score would confound image quality with caption quality.
-
-2. Keep the model version, decoding settings, prompt and image processing fixed during comparisons. Accept a response only if it matches `[1-5]` in full after trimming whitespace. Retry or flag invalid output. Never convert a parsing failure into a 1.
-
-3. [cases.jsonl](examples/cases.jsonl) contains 20 synthetic checks. For each row, load its image relative to that file and pass only the image and the description to the judge. Keep the other fields for evaluation. The targets illustrate the rubric. A blind model check on both sets reproduced these targets after two wording clarifications. These examples were used in development.
-
-4. For validation, sample real maps from each target family and include brief, detailed, awkward, and plausible but wrong descriptions. Have two human readers independently apply the rubric, resolve disagreements and keep a separate test set split by **map**. Compare the judge with adjudicated scores using exact agreement and [linearly weighted Cohen’s kappa](https://pmc.ncbi.nlm.nih.gov/articles/PMC11660713/). Also report agreement between the human readers, per-family results and the frequency of high scores on central errors. Repeat on a subset to check stability.
+For empirical validation, collect real maps and descriptions spanning different lengths and error rates. Obtain independent human ratings, adjudicate disagreements and hold out entire maps. Compare with direct ratings and unweighted graph overlap under fixed model and image settings. Report exact agreement, [linearly weighted Cohen’s kappa](https://pmc.ncbi.nlm.nih.gov/articles/PMC11660713/), stability, review rates and performance by family and length. Test whether access to the evidence helps reviewers locate deliberately inserted errors.
 
 ## Basis for the criteria
 
@@ -66,5 +117,5 @@ Pass `--text candidate.txt` to check that quoted spans occur in a candidate file
 | Decode thematic maps according to what the symbols actually represent. | Ferjan Ormeling’s [Thematic Maps, International Cartographic Association, ch. 6](https://icaci.org/files/documents/wom/06_IMY_WoM_en.pdf) illustrates how unemployment percentages and counts can lead to different conclusions. UCGIS describes the strengths and limits of each encoding in [Common Thematic Map Types](https://gistbok-ltb.ucgis.org/current/concept/CV-04-011). |
 | Judge route decisions, interchanges and terrain with different evidence. | Agrawala and Stolte discuss [route decision points](https://graphics.stanford.edu/papers/maps/maps.pdf). Kenneth Field illustrates [transit interchange symbols](https://www.esri.com/arcgis-blog/products/arcgis-pro/mapping/mind-the-map-a-new-design-for-the-london-underground-map). The USGS explains [contours and slope](https://pubs.usgs.gov/publication/fs03501). |
 | Select content for the reader’s task. | [Penn State’s spatial design guidance](https://www.ems.psu.edu/accessibility/map-meaning-accessibility-spatial-design) distinguishes directions, locations and spatial takeaways. [NCAM’s map guidelines](https://www.wgbh.org/ncam-resources/2026-08-21/specific-guidelines-maps) show that the same map can warrant different levels of detail. |
-| Separate semantic accuracy, coverage and fluency. | [SPICE](https://panderson.me/spice/) compares two caption graphs. [FaithScore](https://aclanthology.org/2024.findings-emnlp.290/) checks atomic claims against images. [THumB](https://aclanthology.org/2022.naacl-main.254/) separates correctness and coverage from text quality. This rubric adapts those ideas to maps, with purpose-specific coverage and severity deductions. |
+| Separate semantic accuracy, coverage and fluency. | [SPICE](https://panderson.me/spice/) compares two caption graphs. [FaithScore](https://aclanthology.org/2024.findings-emnlp.290/) checks atomic claims against images. [THumB](https://aclanthology.org/2022.naacl-main.254/) separates correctness and coverage from text quality. This rubric adapts those ideas to maps, with purpose-specific coverage and normalized losses. |
 | Check performance on real data. | [MAPWise](https://aclanthology.org/2025.naacl-long.473/) documents limitations of vision-language models on choropleth questions. The cited works do not establish the reliability of this particular 1–5 rubric. |

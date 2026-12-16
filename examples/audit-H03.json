@@ -1,0 +1,134 @@
+{
+  "purpose": "Describe the crossings and settlements shown in the reconstruction of Bellwick Harbour in 1796.",
+  "map": [
+    {
+      "id": "M1",
+      "triple": ["Reconstruction", "depicts", "Bellwick Harbour"],
+      "qualifiers": {"year": 1796, "setting": "fictional"},
+      "anchor": "Upper left title and date, plus the reconstruction notice below the frame",
+      "importance": "essential"
+    },
+    {
+      "id": "M2",
+      "triple": ["Ferry", "connects", "Bellwick and Salt End"],
+      "qualifiers": {},
+      "anchor": "Red dashes between the quay at Bellwick and the landing at Salt End match the ferry passage in the key",
+      "importance": "essential"
+    },
+    {
+      "id": "M3",
+      "triple": ["Bellwick", "lies on", "north bank"],
+      "qualifiers": {},
+      "anchor": "Bellwick label above the quay and north at the top of the compass rose",
+      "importance": "secondary"
+    },
+    {
+      "id": "M4",
+      "triple": ["Salt End", "lies on", "south bank"],
+      "qualifiers": {},
+      "anchor": "Salt End label below the ferry landing and north at the top of the compass rose",
+      "importance": "secondary"
+    },
+    {
+      "id": "M5",
+      "triple": ["Stone Bridge", "crosses", "River Lume"],
+      "qualifiers": {},
+      "anchor": "Stone Bridge label points to the solid crossing on the left of the plan by the River Lume label",
+      "importance": "secondary"
+    },
+    {
+      "id": "M6",
+      "triple": ["Stone Bridge", "lies west of", "ferry"],
+      "qualifiers": {},
+      "anchor": "Compass rose and bridge to the left of the red dashed crossing",
+      "importance": "secondary"
+    },
+    {
+      "id": "M7",
+      "triple": ["Depths", "are given in", "fathoms"],
+      "qualifiers": {},
+      "anchor": "Lower left key pairs the numbers 3 and 5 with “Depth in fathoms”",
+      "importance": "context"
+    }
+  ],
+  "text": [
+    {
+      "id": "T1",
+      "triple": ["Reconstruction", "depicts", "Bellwick Harbour"],
+      "qualifiers": {"year": 1796},
+      "span": "The reconstruction shows Bellwick Harbour in 1796.",
+      "status": "supported",
+      "map_ids": ["M1"],
+      "addresses": ["M1"],
+      "weight": 2
+    },
+    {
+      "id": "T2",
+      "triple": ["Ferry", "connects", "Bellwick and Salt End"],
+      "qualifiers": {},
+      "span": "A ferry links Bellwick on the north bank to Salt End on the south.",
+      "status": "supported",
+      "map_ids": ["M2"],
+      "addresses": ["M2"],
+      "weight": 3
+    },
+    {
+      "id": "T3",
+      "triple": ["Bellwick", "lies on", "north bank"],
+      "qualifiers": {},
+      "span": "Bellwick on the north bank",
+      "status": "supported",
+      "map_ids": ["M3"],
+      "addresses": ["M3"],
+      "weight": 2
+    },
+    {
+      "id": "T4",
+      "triple": ["Salt End", "lies on", "south bank"],
+      "qualifiers": {},
+      "span": "Salt End on the south",
+      "status": "supported",
+      "map_ids": ["M4"],
+      "addresses": ["M4"],
+      "weight": 2
+    },
+    {
+      "id": "T5",
+      "triple": ["Stone Bridge", "crosses", "River Lume"],
+      "qualifiers": {},
+      "span": "Stone Bridge crosses the River Lume",
+      "status": "supported",
+      "map_ids": ["M5"],
+      "addresses": ["M5"],
+      "weight": 2
+    },
+    {
+      "id": "T6",
+      "triple": ["Stone Bridge", "lies west of", "ferry"],
+      "qualifiers": {},
+      "span": "farther west",
+      "status": "supported",
+      "map_ids": ["M6"],
+      "addresses": ["M6"],
+      "weight": 2
+    },
+    {
+      "id": "T7",
+      "triple": ["Depths", "are given in", "yards"],
+      "qualifiers": {},
+      "span": "The plan gives depths in yards.",
+      "status": "contradicted",
+      "map_ids": ["M7"],
+      "addresses": [],
+      "weight": 2
+    }
+  ],
+  "fluency": [
+    {"span": "The reconstruction shows Bellwick Harbour in 1796.", "points": 0},
+    {"span": "A ferry links Bellwick on the north bank to Salt End on the south.", "points": 0},
+    {"span": "Stone Bridge crosses the River Lume farther west.", "points": 0},
+    {"span": "The plan gives depths in yards.", "points": 0}
+  ],
+  "direct_one": false,
+  "review": false
+}

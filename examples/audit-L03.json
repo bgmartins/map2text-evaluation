@@ -1,0 +1,86 @@
+{
+  "purpose": "Describe the main land cover pattern on Mere Island in 2024 and locate the built-up areas and lake.",
+  "map": [
+    {
+      "id": "M1",
+      "triple": ["Mere Island", "shows", "land cover"],
+      "qualifiers": {"year": 2024},
+      "anchor": "Title, 2024 subtitle and four land cover swatches",
+      "importance": "essential"
+    },
+    {
+      "id": "M2",
+      "triple": ["Mere Island", "has a west-to-east contrast of", "forest to cropland"],
+      "qualifiers": {"year": 2024, "distribution": "dominant cover on each side"},
+      "anchor": "North arrow, green western area and yellow eastern fields matched to the legend",
+      "importance": "essential"
+    },
+    {
+      "id": "M3",
+      "triple": ["Lake Orla", "lies near", "the center of Mere Island"],
+      "qualifiers": {},
+      "anchor": "Lake Orla label on the central blue lake",
+      "importance": "secondary"
+    },
+    {
+      "id": "M4",
+      "triple": ["Two built-up areas", "lie on", "the coast"],
+      "qualifiers": {"year": 2024},
+      "anchor": "Red built-up patches around Aster and Benton meet the shoreline",
+      "importance": "secondary"
+    },
+    {
+      "id": "M5",
+      "triple": ["Aster", "lies on", "the northeast coast"],
+      "qualifiers": {},
+      "anchor": "Aster label in the northeastern red patch",
+      "importance": "context"
+    },
+    {
+      "id": "M6",
+      "triple": ["Benton", "lies on", "the south coast"],
+      "qualifiers": {},
+      "anchor": "Benton label in the southern red patch",
+      "importance": "context"
+    }
+  ],
+  "text": [
+    {
+      "id": "T1",
+      "triple": ["Mere Island", "has a west-to-east contrast of", "cropland to forest"],
+      "qualifiers": {"year": 2024, "distribution": "dominant cover on each side"},
+      "span": "In 2024, cropland dominated western Mere Island and forest the east.",
+      "status": "contradicted",
+      "map_ids": ["M1", "M2"],
+      "addresses": ["M1", "M2"],
+      "weight": 3
+    },
+    {
+      "id": "T2",
+      "triple": ["Lake Orla", "lies near", "the center of Mere Island"],
+      "qualifiers": {},
+      "span": "Lake Orla lay near the center.",
+      "status": "supported",
+      "map_ids": ["M3"],
+      "addresses": ["M3"],
+      "weight": 2
+    },
+    {
+      "id": "T3",
+      "triple": ["Two built-up areas", "lie on", "the coast"],
+      "qualifiers": {"year": 2024},
+      "span": "Two built-up areas lay on the coast.",
+      "status": "supported",
+      "map_ids": ["M4"],
+      "addresses": ["M4"],
+      "weight": 2
+    }
+  ],
+  "fluency": [
+    {"span": "In 2024, cropland dominated western Mere Island and forest the east.", "points": 0},
+    {"span": "Lake Orla lay near the center.", "points": 0},
+    {"span": "Two built-up areas lay on the coast.", "points": 0}
+  ],
+  "direct_one": false,
+  "review": false
+}

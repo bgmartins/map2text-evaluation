@@ -1,0 +1,93 @@
+{
+  "purpose": "Describe the directions and relative sizes of the morning ferry passenger flows in Haven Sound on 14 May 2025.",
+  "map": [
+    {
+      "id": "M1",
+      "triple": ["Haven Sound", "shows", "morning ferry passengers"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning"},
+      "anchor": "Title, date and Passengers legend",
+      "importance": "essential"
+    },
+    {
+      "id": "M2",
+      "triple": ["Largest ferry passenger flow", "ran from Northbay to", "Haven"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning"},
+      "anchor": "Widest arrow starts at Northbay and points southeast toward Haven",
+      "importance": "essential"
+    },
+    {
+      "id": "M3",
+      "triple": ["Ferry passengers", "travelled from Cliff to", "Haven"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning"},
+      "anchor": "Middle-width arrow points east from Cliff toward Haven",
+      "importance": "secondary"
+    },
+    {
+      "id": "M4",
+      "triple": ["Smallest ferry passenger flow", "ran from Haven to", "Pine"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning"},
+      "anchor": "Narrowest arrow points southwest toward Pine",
+      "importance": "secondary"
+    },
+    {
+      "id": "M5",
+      "triple": ["Northbay to Haven", "carried", "600 passengers"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning"},
+      "anchor": "Arrow from Northbay to Haven matches the 600 reference width",
+      "importance": "context"
+    },
+    {
+      "id": "M6",
+      "triple": ["Cliff to Haven", "carried", "400 passengers"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning"},
+      "anchor": "Arrow from Cliff to Haven matches the 400 reference width",
+      "importance": "context"
+    },
+    {
+      "id": "M7",
+      "triple": ["Haven to Pine", "carried", "200 passengers"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning"},
+      "anchor": "Arrow from Haven to Pine matches the 200 reference width",
+      "importance": "context"
+    }
+  ],
+  "text": [
+    {
+      "id": "T1",
+      "triple": ["Largest ferry passenger flow", "ran from Haven to", "Northbay"],
+      "qualifiers": {"area": "Haven Sound", "date": "14 May 2025", "period": "morning"},
+      "span": "On the morning of 14 May 2025, the largest ferry passenger flow in Haven Sound ran from Haven to Northbay.",
+      "status": "contradicted",
+      "map_ids": ["M1", "M2"],
+      "addresses": ["M1", "M2"],
+      "weight": 3
+    },
+    {
+      "id": "T2",
+      "triple": ["Ferry passengers", "travelled from Cliff to", "Haven"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning"},
+      "span": "Passengers also traveled from Cliff to Haven.",
+      "status": "supported",
+      "map_ids": ["M3"],
+      "addresses": ["M3"],
+      "weight": 2
+    },
+    {
+      "id": "T3",
+      "triple": ["Smallest ferry passenger flow", "ran from Haven to", "Pine"],
+      "qualifiers": {"date": "14 May 2025", "period": "morning"},
+      "span": "The smallest flow ran from Haven to Pine.",
+      "status": "supported",
+      "map_ids": ["M4"],
+      "addresses": ["M4"],
+      "weight": 2
+    }
+  ],
+  "fluency": [
+    {"span": "On the morning of 14 May 2025, the largest ferry passenger flow in Haven Sound ran from Haven to Northbay.", "points": 0},
+    {"span": "Passengers also traveled from Cliff to Haven.", "points": 0},
+    {"span": "The smallest flow ran from Haven to Pine.", "points": 0}
+  ],
+  "direct_one": false,
+  "review": false
+}

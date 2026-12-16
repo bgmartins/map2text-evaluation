@@ -1,0 +1,81 @@
+{
+  "purpose": "Identify each Linden Metro line’s endpoints and where passengers can change lines.",
+  "map": [
+    {
+      "id": "M1",
+      "triple": ["Line A", "connects", "Harbor and Market"],
+      "qualifiers": {"network": "Linden Metro", "role": "endpoints"},
+      "anchor": "Network title and teal A symbols at Harbor and Market",
+      "importance": "essential"
+    },
+    {
+      "id": "M2",
+      "triple": ["Line B", "connects", "Summit and Arena"],
+      "qualifiers": {"network": "Linden Metro", "role": "endpoints"},
+      "anchor": "Network title and orange B symbols at Summit and Arena",
+      "importance": "essential"
+    },
+    {
+      "id": "M3",
+      "triple": ["Lines A and B", "allow transfers at", "Union"],
+      "qualifiers": {"only": true},
+      "anchor": "The only large dark ring on the lines is at Union and matches the Transfer symbol in the key",
+      "importance": "essential"
+    },
+    {
+      "id": "M4",
+      "triple": ["Lines A and B", "cross without connecting", "between Gardens and Quay"],
+      "qualifiers": {"Line B segment": "Gallery to Lake"},
+      "anchor": "White gap in the teal line where the orange line crosses, matching the No connection symbol",
+      "importance": "context"
+    }
+  ],
+  "text": [
+    {
+      "id": "T1",
+      "triple": ["Line A", "connects", "Harbor and Market"],
+      "qualifiers": {"network": "Linden Metro"},
+      "span": "On Linden Metro, Line A connects Harbor to Market",
+      "status": "supported",
+      "map_ids": ["M1"],
+      "addresses": ["M1"],
+      "weight": 2
+    },
+    {
+      "id": "T2",
+      "triple": ["Line B", "connects", "Summit and Arena"],
+      "qualifiers": {"network": "Linden Metro"},
+      "span": "Line B connects Summit to Arena",
+      "status": "supported",
+      "map_ids": ["M2"],
+      "addresses": ["M2"],
+      "weight": 2
+    },
+    {
+      "id": "T3",
+      "triple": ["Lines A and B", "allow transfers at", "Union"],
+      "qualifiers": {},
+      "span": "Passengers can transfer at Union",
+      "status": "supported",
+      "map_ids": ["M3"],
+      "addresses": ["M3"],
+      "weight": 3
+    },
+    {
+      "id": "T4",
+      "triple": ["Lines A and B", "allow a second transfer", "between Gardens and Quay"],
+      "qualifiers": {},
+      "span": "and again between Gardens and Quay",
+      "status": "contradicted",
+      "map_ids": ["M3", "M4"],
+      "addresses": ["M3"],
+      "weight": 3
+    }
+  ],
+  "fluency": [
+    {"span": "On Linden Metro, Line A connects Harbor to Market and Line B connects Summit to Arena.", "points": 0},
+    {"span": "Passengers can transfer at Union and again between Gardens and Quay.", "points": 0}
+  ],
+  "direct_one": false,
+  "review": false
+}

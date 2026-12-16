@@ -1,0 +1,166 @@
+{
+  "type": "function",
+  "function": {
+    "name": "score_map_description",
+    "description": "Score both Abstracted Map Representations and the fluency of one description. Return the resulting integer from 1 to 5.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "purpose": {
+          "type": "string",
+          "minLength": 1
+        },
+        "map": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "triple": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "qualifiers": {
+                "type": "object",
+                "description": "Only the qualifiers expressed in this source, or {}."
+              },
+              "anchor": {
+                "type": "string",
+                "minLength": 1
+              },
+              "importance": {
+                "type": "string",
+                "enum": [
+                  "essential",
+                  "secondary",
+                  "context"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "triple",
+              "qualifiers",
+              "anchor",
+              "importance"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "text": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "triple": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "qualifiers": {
+                "type": "object",
+                "description": "Only the qualifiers expressed in this source, or {}."
+              },
+              "span": {
+                "type": "string",
+                "minLength": 1
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "supported",
+                  "contradicted",
+                  "unsupported",
+                  "indeterminate"
+                ]
+              },
+              "weight": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 3
+              },
+              "map_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "addresses": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "required": [
+              "id",
+              "triple",
+              "qualifiers",
+              "span",
+              "status",
+              "weight",
+              "map_ids",
+              "addresses"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "fluency": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "span": {
+                "type": "string",
+                "minLength": 1
+              },
+              "points": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 2
+              }
+            },
+            "required": [
+              "span",
+              "points"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "direct_one": {
+          "type": "boolean"
+        },
+        "review": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "purpose",
+        "map",
+        "text",
+        "fluency",
+        "direct_one",
+        "review"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

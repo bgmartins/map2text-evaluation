@@ -1,0 +1,121 @@
+{
+  "purpose": "Follow the highlighted walk from the station to the museum.",
+  "map": [
+    {
+      "id": "M1",
+      "triple": [
+        "Walk",
+        "starts at",
+        "Station"
+      ],
+      "qualifiers": {},
+      "anchor": "Open start circle at Station, with arrows away from it.",
+      "importance": "essential"
+    },
+    {
+      "id": "M2",
+      "triple": [
+        "Walk",
+        "ends at",
+        "Museum"
+      ],
+      "qualifiers": {},
+      "anchor": "Red destination pin at the right end of the line.",
+      "importance": "essential"
+    },
+    {
+      "id": "M3",
+      "triple": [
+        "Walk",
+        "turns at",
+        "Library"
+      ],
+      "qualifiers": {},
+      "anchor": "Book symbol and Library label at the bend.",
+      "importance": "essential"
+    },
+    {
+      "id": "M4",
+      "triple": [
+        "Walk",
+        "turns",
+        "right"
+      ],
+      "qualifiers": {
+        "at": "Library",
+        "from": "Hill Street",
+        "onto": "Lake Road"
+      },
+      "anchor": "Upward arrow on Hill Street followed by rightward arrows on Lake Road.",
+      "importance": "essential"
+    },
+    {
+      "id": "M5",
+      "triple": [
+        "Walk",
+        "approaches via",
+        "Hill Street"
+      ],
+      "qualifiers": {},
+      "anchor": "Vertical street label beside the first segment.",
+      "importance": "context"
+    },
+    {
+      "id": "M6",
+      "triple": [
+        "Walk",
+        "continues along",
+        "Lake Road"
+      ],
+      "qualifiers": {},
+      "anchor": "Street label above the horizontal segment.",
+      "importance": "context"
+    }
+  ],
+  "text": [
+    {
+      "id": "T1",
+      "triple": [
+        "Walk",
+        "starts at",
+        "Station"
+      ],
+      "qualifiers": {},
+      "span": "The walk links the station and the museum.",
+      "status": "supported",
+      "weight": 2,
+      "map_ids": [
+        "M1"
+      ],
+      "addresses": [
+        "M1"
+      ]
+    },
+    {
+      "id": "T2",
+      "triple": [
+        "Walk",
+        "ends at",
+        "Museum"
+      ],
+      "qualifiers": {},
+      "span": "The walk links the station and the museum.",
+      "status": "supported",
+      "weight": 2,
+      "map_ids": [
+        "M2"
+      ],
+      "addresses": [
+        "M2"
+      ]
+    }
+  ],
+  "fluency": [
+    {
+      "span": "The walk links the station and the museum.",
+      "points": 0
+    }
+  ],
+  "direct_one": false,
+  "review": false
+}

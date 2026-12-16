@@ -1,0 +1,117 @@
+{
+  "purpose": "Locate the main features of the two trenches at Alder Bank and distinguish observed remains from inferred walls and unexcavated ground.",
+  "map": [
+    {
+      "id": "M1",
+      "triple": ["Trench 1", "contains", "two-room stone structure"],
+      "qualifiers": {"site": "Alder Bank", "rooms": ["A", "B"]},
+      "anchor": "Site title and the outlines of Rooms A and B in Trench 1 match the stone wall symbol",
+      "importance": "essential"
+    },
+    {
+      "id": "M2",
+      "triple": ["Hearth", "is in", "Room A"],
+      "qualifiers": {},
+      "anchor": "Orange feature and Hearth leader inside the western room match the hearth symbol",
+      "importance": "secondary"
+    },
+    {
+      "id": "M3",
+      "triple": ["Room B", "has", "northeast corner"],
+      "qualifiers": {"evidence": "inferred"},
+      "anchor": "North arrow and dashed lines at the upper right of Room B match Inferred wall in the key",
+      "importance": "secondary"
+    },
+    {
+      "id": "M4",
+      "triple": ["Unexcavated strip", "separates", "Trenches 1 and 2"],
+      "qualifiers": {},
+      "anchor": "Hatched band labeled Unexcavated between the two teal trench edges",
+      "importance": "secondary"
+    },
+    {
+      "id": "M5",
+      "triple": ["Trench 2", "contains", "postholes"],
+      "qualifiers": {"count": 3},
+      "anchor": "P1, P2 and P3 in Trench 2 match the posthole symbol in the key",
+      "importance": "secondary"
+    },
+    {
+      "id": "M6",
+      "triple": ["Trench 2", "contains", "ditch"],
+      "qualifiers": {},
+      "anchor": "The winding band labeled Ditch runs through Trench 2 and matches the ditch in the key",
+      "importance": "essential"
+    }
+  ],
+  "text": [
+    {
+      "id": "T1",
+      "triple": ["Trench 1", "contains", "two-room stone structure"],
+      "qualifiers": {"site": "Alder Bank"},
+      "span": "At Alder Bank, Trench 1 contains a two-room stone structure",
+      "status": "supported",
+      "map_ids": ["M1"],
+      "addresses": ["M1"],
+      "weight": 3
+    },
+    {
+      "id": "T2",
+      "triple": ["Hearth", "is in", "Room A"],
+      "qualifiers": {},
+      "span": "a hearth in Room A",
+      "status": "supported",
+      "map_ids": ["M2"],
+      "addresses": ["M2"],
+      "weight": 2
+    },
+    {
+      "id": "T3",
+      "triple": ["Room B", "has", "northeast corner"],
+      "qualifiers": {"evidence": "confirmed by exposed masonry"},
+      "span": "Exposed masonry confirms the northeast corner of Room B.",
+      "status": "contradicted",
+      "map_ids": ["M3"],
+      "addresses": ["M3"],
+      "weight": 2
+    },
+    {
+      "id": "T4",
+      "triple": ["Unexcavated strip", "separates", "Trenches 1 and 2"],
+      "qualifiers": {},
+      "span": "An unexcavated strip separates the trenches.",
+      "status": "supported",
+      "map_ids": ["M4"],
+      "addresses": ["M4"],
+      "weight": 2
+    },
+    {
+      "id": "T5",
+      "triple": ["Trench 2", "contains", "postholes"],
+      "qualifiers": {"count": 3},
+      "span": "Trench 2 contains three postholes",
+      "status": "supported",
+      "map_ids": ["M5"],
+      "addresses": ["M5"],
+      "weight": 2
+    },
+    {
+      "id": "T6",
+      "triple": ["Trench 2", "contains", "ditch"],
+      "qualifiers": {},
+      "span": "Trench 2 contains three postholes and a ditch.",
+      "status": "supported",
+      "map_ids": ["M6"],
+      "addresses": ["M6"],
+      "weight": 2
+    }
+  ],
+  "fluency": [
+    {"span": "At Alder Bank, Trench 1 contains a two-room stone structure with a hearth in Room A.", "points": 0},
+    {"span": "Exposed masonry confirms the northeast corner of Room B.", "points": 0},
+    {"span": "An unexcavated strip separates the trenches.", "points": 0},
+    {"span": "Trench 2 contains three postholes and a ditch.", "points": 0}
+  ],
+  "direct_one": false,
+  "review": false
+}

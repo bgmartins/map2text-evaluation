@@ -1,0 +1,81 @@
+{
+  "purpose": "Compare the share of land covered by trees across Glenford’s districts in 2010 and 2020.",
+  "map": [
+    {
+      "id": "M1",
+      "triple": ["Tree cover", "fell in", "western Glenford"],
+      "qualifiers": {"districts": ["Heath", "Vale"], "measure": "share of land area", "2010": "30% to under 40%", "2020": "20% to under 30%"},
+      "anchor": "North arrows, dark green Heath and Vale in 2010, pale green Heath and Vale in 2020 and the two panel legends",
+      "importance": "essential"
+    },
+    {
+      "id": "M2",
+      "triple": ["Tree cover", "rose in", "eastern Glenford"],
+      "qualifiers": {"districts": ["Bay", "Port"], "measure": "share of land area", "2010": "10% to under 20%", "2020": "40% to under 50%"},
+      "anchor": "North arrows, pale green Bay and Port in 2010, dark green Bay and Port in 2020 and the two panel legends",
+      "importance": "essential"
+    },
+    {
+      "id": "M3",
+      "triple": ["Oak", "has the same shade in", "both panels"],
+      "qualifiers": {"shade": "medium green", "years": [2010, 2020]},
+      "anchor": "Oak in the upper middle of both maps matches the middle swatch in each key",
+      "importance": "context"
+    },
+    {
+      "id": "M4",
+      "triple": ["Tree cover", "rose in", "Oak"],
+      "qualifiers": {"measure": "share of land area", "2010": "20% to under 30%", "2020": "30% to under 40%"},
+      "anchor": "The middle swatch for Oak has a lower bound of 20% in 2010 and 30% in 2020 with no overlap between the ranges",
+      "importance": "context"
+    }
+  ],
+  "text": [
+    {
+      "id": "T1",
+      "triple": ["Tree cover", "fell in", "western Glenford"],
+      "qualifiers": {"from": 2010, "to": 2020},
+      "span": "From 2010 to 2020, tree cover in Glenford fell in the west",
+      "status": "supported",
+      "map_ids": ["M1"],
+      "addresses": ["M1"],
+      "weight": 3
+    },
+    {
+      "id": "T2",
+      "triple": ["Tree cover", "rose in", "eastern Glenford"],
+      "qualifiers": {"from": 2010, "to": 2020},
+      "span": "rose in the east",
+      "status": "supported",
+      "map_ids": ["M2"],
+      "addresses": ["M2"],
+      "weight": 3
+    },
+    {
+      "id": "T3",
+      "triple": ["Oak", "has the same shade in", "both panels"],
+      "qualifiers": {"years": [2010, 2020]},
+      "span": "Oak kept the same shade",
+      "status": "supported",
+      "map_ids": ["M3"],
+      "addresses": [],
+      "weight": 1
+    },
+    {
+      "id": "T4",
+      "triple": ["Oak’s tree cover", "remained", "constant"],
+      "qualifiers": {"from": 2010, "to": 2020, "measure": "share of land area"},
+      "span": "so its share stayed constant",
+      "status": "contradicted",
+      "map_ids": ["M3", "M4"],
+      "addresses": [],
+      "weight": 2
+    }
+  ],
+  "fluency": [
+    {"span": "From 2010 to 2020, tree cover in Glenford fell in the west and rose in the east.", "points": 0},
+    {"span": "Oak kept the same shade, so its share stayed constant.", "points": 0}
+  ],
+  "direct_one": false,
+  "review": false
+}

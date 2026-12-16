@@ -1,18 +1,22 @@
 An Auditable LLM Judge for Map Descriptions
 
-This anonymous extended abstract uses the Abstracts of the ICA template.
-The class, BibTeX style and official header logo are the original files from
+The main file is icc-abstract.tex. It uses the Abstracts of the ICA class,
+bibliography style and logo from the conference template.
 https://www.ica-conference-publications.net/ica-abstracts_latex_template.zip
 
-The main document is main.tex. For Overleaf, upload the source ZIP as a project
-and choose pdfLaTeX. For a local build, run these commands in the project folder.
+Build from this directory with pdfLaTeX and BibTeX.
 
-    pdflatex icc-abstract
-    bibtex icc-abstract.tex
+    pdflatex icc-abstract.tex
+    bibtex icc-abstract
     pdflatex icc-abstract.tex
     pdflatex icc-abstract.tex
 
-References are in refs.bib. The supplied main.bbl is the compiled bibliography.
-The manuscript has no figures. For a copy with no header logo, change
-\icalogotrue to \icalogofalse in main.tex. The byline and PDF author are
-both set to Anonymous. No affiliation, contact or author footnote is supplied.
+The source looks for walk.png beside the manuscript or in ../examples/.
+For Overleaf, upload the contents of this directory and copy the original
+../examples/walk.png into the project root. Select icc-abstract.tex as the
+main document and use pdfLaTeX. The standalone source ZIP already contains
+the map. The bibliography source is refs.bib. The compiled bibliography
+is icc-abstract.bbl.
+
+Table 1 reproduces W11 through W15 in examples/cases.jsonl. Figure 1 uses
+the same walking map that the judge sees.

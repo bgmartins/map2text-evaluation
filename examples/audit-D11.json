@@ -1,0 +1,1086 @@
+{
+  "purpose": "Compare 2024 unemployment rates across Alder County’s districts.",
+  "map": [
+    {
+      "id": "M1",
+      "triple": [
+        "Alder County",
+        "shows",
+        "unemployment rate by district"
+      ],
+      "qualifiers": {
+        "year": 2024,
+        "unit": "percent"
+      },
+      "anchor": "County title, subtitle and percentage legend",
+      "importance": "essential"
+    },
+    {
+      "id": "M2",
+      "triple": [
+        "Western districts",
+        "have higher unemployment rates than",
+        "eastern districts"
+      ],
+      "qualifiers": {
+        "year": 2024,
+        "west": "12% to under 16%",
+        "east": "4% to under 8%"
+      },
+      "anchor": "North arrow, dark teal Pine and Oak, pale teal Elm and Ash, legend",
+      "importance": "essential"
+    },
+    {
+      "id": "M3",
+      "triple": [
+        "Cedar",
+        "has",
+        "no unemployment rate data"
+      ],
+      "qualifiers": {
+        "year": 2024
+      },
+      "anchor": "Hatched Cedar district labeled No data",
+      "importance": "secondary"
+    },
+    {
+      "id": "M4",
+      "triple": [
+        "Pine",
+        "has unemployment rate in",
+        "12% to under 16%"
+      ],
+      "qualifiers": {
+        "year": 2024,
+        "precision": "class only"
+      },
+      "anchor": "Dark teal Pine and matching legend swatch",
+      "importance": "context"
+    },
+    {
+      "id": "M5",
+      "triple": [
+        "Alder County",
+        "is divided into",
+        "six districts"
+      ],
+      "qualifiers": {
+        "layout": "two rows of three"
+      },
+      "anchor": "Two rows of three named polygons",
+      "importance": "context"
+    },
+    {
+      "id": "M6",
+      "triple": [
+        "Internal district boundaries",
+        "are drawn in",
+        "white"
+      ],
+      "qualifiers": {},
+      "anchor": "White lines between the six districts",
+      "importance": "context"
+    },
+    {
+      "id": "M7",
+      "triple": [
+        "County boundary",
+        "has",
+        "a solid outline"
+      ],
+      "qualifiers": {},
+      "anchor": "Continuous thin dark stroke around the six polygons",
+      "importance": "context"
+    },
+    {
+      "id": "M8",
+      "triple": [
+        "North arrow",
+        "sits above",
+        "the legend"
+      ],
+      "qualifiers": {},
+      "anchor": "Arrow and N in the upper right",
+      "importance": "context"
+    },
+    {
+      "id": "M9",
+      "triple": [
+        "North",
+        "points toward",
+        "the top of the page"
+      ],
+      "qualifiers": {},
+      "anchor": "Upward tip of the north arrow",
+      "importance": "context"
+    },
+    {
+      "id": "M10",
+      "triple": [
+        "Legend",
+        "is located to the right of",
+        "the county"
+      ],
+      "qualifiers": {},
+      "anchor": "Legend beside Elm and Ash",
+      "importance": "context"
+    },
+    {
+      "id": "M11",
+      "triple": [
+        "Legend",
+        "shows",
+        "three unemployment rate bands"
+      ],
+      "qualifiers": {
+        "year": 2024
+      },
+      "anchor": "Three solid swatches labeled with percentage ranges",
+      "importance": "context"
+    },
+    {
+      "id": "M12",
+      "triple": [
+        "Each unemployment rate band",
+        "has width",
+        "four percentage points"
+      ],
+      "qualifiers": {},
+      "anchor": "Legend limits 4, 8, 12 and 16 percent",
+      "importance": "context"
+    },
+    {
+      "id": "M13",
+      "triple": [
+        "Legend swatches for rates",
+        "run from top to bottom",
+        "light teal to dark teal"
+      ],
+      "qualifiers": {},
+      "anchor": "Three solid teal swatches above the hatched key",
+      "importance": "context"
+    },
+    {
+      "id": "M14",
+      "triple": [
+        "Darker teal",
+        "denotes",
+        "higher unemployment rates"
+      ],
+      "qualifiers": {},
+      "anchor": "Pale 4% to under 8%, medium 8% to under 12%, dark 12% to under 16%",
+      "importance": "context"
+    },
+    {
+      "id": "M15",
+      "triple": [
+        "Unemployment rate bands",
+        "include",
+        "the lower bound only"
+      ],
+      "qualifiers": {
+        "lower": "inclusive",
+        "upper": "exclusive"
+      },
+      "anchor": "Each printed interval uses the wording “to under”",
+      "importance": "context"
+    },
+    {
+      "id": "M16",
+      "triple": [
+        "Hatched legend swatch",
+        "represents",
+        "missing data"
+      ],
+      "qualifiers": {
+        "position": "bottom"
+      },
+      "anchor": "Hatching beside “No data” below the three solid swatches",
+      "importance": "context"
+    },
+    {
+      "id": "M17",
+      "triple": [
+        "Pine",
+        "occupies",
+        "the northwest corner of Alder County"
+      ],
+      "qualifiers": {},
+      "anchor": "Pine at top left and north arrow pointing up",
+      "importance": "context"
+    },
+    {
+      "id": "M18",
+      "triple": [
+        "Oak",
+        "lies immediately south of",
+        "Pine"
+      ],
+      "qualifiers": {},
+      "anchor": "Shared boundary between the two western districts",
+      "importance": "context"
+    },
+    {
+      "id": "M19",
+      "triple": [
+        "Oak",
+        "has unemployment rate in",
+        "12% to under 16%"
+      ],
+      "qualifiers": {
+        "year": 2024,
+        "precision": "class only"
+      },
+      "anchor": "Dark teal Oak and matching legend swatch",
+      "importance": "context"
+    },
+    {
+      "id": "M20",
+      "triple": [
+        "Pine and Oak",
+        "have",
+        "the darkest teal fill"
+      ],
+      "qualifiers": {},
+      "anchor": "Two dark western districts and the darkest legend swatch",
+      "importance": "context"
+    },
+    {
+      "id": "M21",
+      "triple": [
+        "Pine and Oak labels",
+        "are printed in",
+        "white"
+      ],
+      "qualifiers": {},
+      "anchor": "White district names in both western polygons",
+      "importance": "context"
+    },
+    {
+      "id": "M22",
+      "triple": [
+        "Elm",
+        "occupies",
+        "the northeast corner of Alder County"
+      ],
+      "qualifiers": {},
+      "anchor": "Elm at top right and upward north arrow",
+      "importance": "context"
+    },
+    {
+      "id": "M23",
+      "triple": [
+        "Ash",
+        "borders",
+        "the southern side of Elm"
+      ],
+      "qualifiers": {},
+      "anchor": "White line between Elm above and Ash below",
+      "importance": "context"
+    },
+    {
+      "id": "M24",
+      "triple": [
+        "Elm and Ash",
+        "have",
+        "pale teal fill"
+      ],
+      "qualifiers": {},
+      "anchor": "Pale eastern polygons and first solid legend swatch",
+      "importance": "context"
+    },
+    {
+      "id": "M25",
+      "triple": [
+        "Elm",
+        "has unemployment rate in",
+        "4% to under 8%"
+      ],
+      "qualifiers": {
+        "year": 2024,
+        "precision": "class only"
+      },
+      "anchor": "Pale teal Elm and matching legend swatch",
+      "importance": "context"
+    },
+    {
+      "id": "M26",
+      "triple": [
+        "Ash",
+        "has unemployment rate in",
+        "4% to under 8%"
+      ],
+      "qualifiers": {
+        "year": 2024,
+        "precision": "class only"
+      },
+      "anchor": "Pale teal Ash and matching legend swatch",
+      "importance": "context"
+    },
+    {
+      "id": "M27",
+      "triple": [
+        "Birch",
+        "lies between",
+        "Pine and Elm"
+      ],
+      "qualifiers": {
+        "position": "northern edge"
+      },
+      "anchor": "Top row reads Pine, Birch, Elm from west to east",
+      "importance": "context"
+    },
+    {
+      "id": "M28",
+      "triple": [
+        "Birch",
+        "has",
+        "the medium teal fill"
+      ],
+      "qualifiers": {},
+      "anchor": "Middle shade in the north central polygon",
+      "importance": "context"
+    },
+    {
+      "id": "M29",
+      "triple": [
+        "Birch",
+        "has unemployment rate in",
+        "8% to under 12%"
+      ],
+      "qualifiers": {
+        "year": 2024,
+        "precision": "class only"
+      },
+      "anchor": "Medium teal Birch and matching legend interval",
+      "importance": "context"
+    },
+    {
+      "id": "M30",
+      "triple": [
+        "Cedar",
+        "lies directly south of",
+        "Birch"
+      ],
+      "qualifiers": {},
+      "anchor": "Shared boundary of the two central districts",
+      "importance": "context"
+    },
+    {
+      "id": "M31",
+      "triple": [
+        "Cedar",
+        "lies between",
+        "Oak and Ash"
+      ],
+      "qualifiers": {},
+      "anchor": "Bottom row reads Oak, Cedar, Ash from west to east",
+      "importance": "context"
+    },
+    {
+      "id": "M32",
+      "triple": [
+        "Cedar",
+        "is filled with",
+        "thin diagonal stripes"
+      ],
+      "qualifiers": {},
+      "anchor": "Light diagonal hatching inside Cedar",
+      "importance": "context"
+    },
+    {
+      "id": "M33",
+      "triple": [
+        "“No data”",
+        "appears below",
+        "the Cedar label"
+      ],
+      "qualifiers": {},
+      "anchor": "Two lines of text in the south central district",
+      "importance": "context"
+    }
+  ],
+  "text": [
+    {
+      "id": "T1",
+      "triple": [
+        "Alder County’s western districts",
+        "have higher unemployment rates than",
+        "Alder County’s eastern districts"
+      ],
+      "qualifiers": {
+        "year": 2024
+      },
+      "span": "In 2024, Alder County’s western districts had higher unemployment rates than its eastern districts.",
+      "status": "supported",
+      "weight": 3,
+      "map_ids": [
+        "M1",
+        "M2"
+      ],
+      "addresses": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "id": "T2",
+      "triple": [
+        "Alder County",
+        "is divided into",
+        "six districts"
+      ],
+      "qualifiers": {
+        "layout": "two rows of three"
+      },
+      "span": "The county is divided into six districts in two rows of three.",
+      "status": "supported",
+      "weight": 2,
+      "map_ids": [
+        "M5"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T3",
+      "triple": [
+        "Internal district boundaries",
+        "are drawn in",
+        "white"
+      ],
+      "qualifiers": {},
+      "span": "White lines separate neighboring districts",
+      "status": "supported",
+      "weight": 1,
+      "map_ids": [
+        "M6"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T4",
+      "triple": [
+        "County boundary",
+        "has",
+        "a dashed outline"
+      ],
+      "qualifiers": {},
+      "span": "a dashed outline marks the county boundary",
+      "status": "contradicted",
+      "weight": 1,
+      "map_ids": [
+        "M7"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T5",
+      "triple": [
+        "North arrow",
+        "sits above",
+        "the legend"
+      ],
+      "qualifiers": {},
+      "span": "The north arrow above the legend",
+      "status": "supported",
+      "weight": 1,
+      "map_ids": [
+        "M8"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T6",
+      "triple": [
+        "North",
+        "points toward",
+        "the top of the page"
+      ],
+      "qualifiers": {},
+      "span": "The north arrow above the legend points to the top of the page.",
+      "status": "supported",
+      "weight": 1,
+      "map_ids": [
+        "M9"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T7",
+      "triple": [
+        "Legend",
+        "is located to the right of",
+        "the county"
+      ],
+      "qualifiers": {},
+      "span": "The legend on the right",
+      "status": "supported",
+      "weight": 1,
+      "map_ids": [
+        "M10"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T8",
+      "triple": [
+        "Legend",
+        "shows",
+        "three unemployment rate bands"
+      ],
+      "qualifiers": {
+        "year": 2024
+      },
+      "span": "The legend on the right groups rates into three bands",
+      "status": "supported",
+      "weight": 2,
+      "map_ids": [
+        "M11"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T9",
+      "triple": [
+        "Each unemployment rate band",
+        "has width",
+        "four percentage points"
+      ],
+      "qualifiers": {},
+      "span": "each four percentage points wide",
+      "status": "supported",
+      "weight": 2,
+      "map_ids": [
+        "M12"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T10",
+      "triple": [
+        "Legend swatches for rates",
+        "run from top to bottom",
+        "light teal to dark teal"
+      ],
+      "qualifiers": {},
+      "span": "The swatches progress from light teal at the top to dark teal",
+      "status": "supported",
+      "weight": 1,
+      "map_ids": [
+        "M13"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T11",
+      "triple": [
+        "Darker teal",
+        "denotes",
+        "higher unemployment rates"
+      ],
+      "qualifiers": {},
+      "span": "The swatches progress from light teal at the top to dark teal as rates increase.",
+      "status": "supported",
+      "weight": 2,
+      "map_ids": [
+        "M14"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T12",
+      "triple": [
+        "Unemployment rate bands",
+        "include",
+        "the lower bound only"
+      ],
+      "qualifiers": {
+        "lower": "inclusive",
+        "upper": "exclusive"
+      },
+      "span": "Each band includes its lower limit and excludes its upper limit.",
+      "status": "supported",
+      "weight": 2,
+      "map_ids": [
+        "M15"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T13",
+      "triple": [
+        "Legend",
+        "has a separate symbol for",
+        "missing data"
+      ],
+      "qualifiers": {
+        "position": "bottom"
+      },
+      "span": "A separate symbol at the bottom marks districts without data.",
+      "status": "supported",
+      "weight": 1,
+      "map_ids": [
+        "M16"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T14",
+      "triple": [
+        "Pine",
+        "occupies",
+        "the northwest corner of Alder County"
+      ],
+      "qualifiers": {},
+      "span": "Pine occupies the northwest corner of the county.",
+      "status": "supported",
+      "weight": 2,
+      "map_ids": [
+        "M17"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T15",
+      "triple": [
+        "Pine",
+        "has unemployment rate",
+        "14%"
+      ],
+      "qualifiers": {
+        "year": 2024,
+        "precision": "exact"
+      },
+      "span": "Its unemployment rate was exactly 14%.",
+      "status": "unsupported",
+      "weight": 2,
+      "map_ids": [
+        "M4"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T16",
+      "triple": [
+        "Oak",
+        "lies immediately south of",
+        "Pine"
+      ],
+      "qualifiers": {},
+      "span": "Oak, directly south of Pine",
+      "status": "supported",
+      "weight": 2,
+      "map_ids": [
+        "M18"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T17",
+      "triple": [
+        "Oak",
+        "has unemployment rate in",
+        "12% to under 16%"
+      ],
+      "qualifiers": {
+        "year": 2024
+      },
+      "span": "Oak, directly south of Pine, falls in the 12% to under 16% band.",
+      "status": "supported",
+      "weight": 2,
+      "map_ids": [
+        "M19"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T18",
+      "triple": [
+        "Pine and Oak",
+        "have",
+        "the darkest teal fill"
+      ],
+      "qualifiers": {},
+      "span": "These two districts share the darkest shade",
+      "status": "supported",
+      "weight": 1,
+      "map_ids": [
+        "M20"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T19",
+      "triple": [
+        "Pine and Oak labels",
+        "are printed in",
+        "black"
+      ],
+      "qualifiers": {},
+      "span": "their names appear in black",
+      "status": "contradicted",
+      "weight": 1,
+      "map_ids": [
+        "M21"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T20",
+      "triple": [
+        "Elm",
+        "occupies",
+        "the northeast corner of Alder County"
+      ],
+      "qualifiers": {},
+      "span": "In the northeast, Elm",
+      "status": "supported",
+      "weight": 2,
+      "map_ids": [
+        "M22"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T21",
+      "triple": [
+        "Ash",
+        "borders",
+        "the southern side of Elm"
+      ],
+      "qualifiers": {},
+      "span": "Elm shares a boundary with Ash to its south",
+      "status": "supported",
+      "weight": 2,
+      "map_ids": [
+        "M23"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T22",
+      "triple": [
+        "Elm and Ash",
+        "have",
+        "pale teal fill"
+      ],
+      "qualifiers": {},
+      "span": "Both districts are pale teal",
+      "status": "supported",
+      "weight": 1,
+      "map_ids": [
+        "M24"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T23",
+      "triple": [
+        "Elm",
+        "has unemployment rate in",
+        "4% to under 8%"
+      ],
+      "qualifiers": {
+        "year": 2024
+      },
+      "span": "Both districts are pale teal, indicating rates from 4% to under 8%.",
+      "status": "supported",
+      "weight": 2,
+      "map_ids": [
+        "M25"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T24",
+      "triple": [
+        "Ash",
+        "has unemployment rate in",
+        "4% to under 8%"
+      ],
+      "qualifiers": {
+        "year": 2024
+      },
+      "span": "Both districts are pale teal, indicating rates from 4% to under 8%.",
+      "status": "supported",
+      "weight": 2,
+      "map_ids": [
+        "M26"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T25",
+      "triple": [
+        "Elm",
+        "has the same unemployment rate as",
+        "Ash"
+      ],
+      "qualifiers": {
+        "year": 2024
+      },
+      "span": "The two rates were identical.",
+      "status": "unsupported",
+      "weight": 2,
+      "map_ids": [
+        "M25",
+        "M26"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T26",
+      "triple": [
+        "Birch",
+        "lies between",
+        "Pine and Elm"
+      ],
+      "qualifiers": {
+        "position": "northern edge"
+      },
+      "span": "Birch lies between Pine and Elm along the northern edge.",
+      "status": "supported",
+      "weight": 2,
+      "map_ids": [
+        "M27"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T27",
+      "triple": [
+        "Birch",
+        "has",
+        "the medium teal fill"
+      ],
+      "qualifiers": {},
+      "span": "Shown in medium teal",
+      "status": "supported",
+      "weight": 1,
+      "map_ids": [
+        "M28"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T28",
+      "triple": [
+        "Birch",
+        "is the only district in",
+        "8% to under 12%"
+      ],
+      "qualifiers": {
+        "year": 2024,
+        "measure": "mapped unemployment rate"
+      },
+      "span": "Shown in medium teal, it is the only district in the 8% to under 12% band.",
+      "status": "supported",
+      "weight": 2,
+      "map_ids": [
+        "M29",
+        "M4",
+        "M19",
+        "M25",
+        "M26",
+        "M3"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T29",
+      "triple": [
+        "Birch’s unemployment rate",
+        "exceeded Elm’s by",
+        "at least two percentage points"
+      ],
+      "qualifiers": {
+        "year": 2024
+      },
+      "span": "Birch’s unemployment rate exceeded Elm’s by at least two percentage points.",
+      "status": "unsupported",
+      "weight": 2,
+      "map_ids": [
+        "M29",
+        "M25"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T30",
+      "triple": [
+        "Cedar",
+        "lies directly south of",
+        "Birch"
+      ],
+      "qualifiers": {},
+      "span": "Cedar lies directly below Birch",
+      "status": "supported",
+      "weight": 2,
+      "map_ids": [
+        "M30"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T31",
+      "triple": [
+        "Cedar",
+        "lies between",
+        "Oak and Ash"
+      ],
+      "qualifiers": {},
+      "span": "Cedar lies directly below Birch, between Oak and Ash.",
+      "status": "supported",
+      "weight": 2,
+      "map_ids": [
+        "M31"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T32",
+      "triple": [
+        "Cedar",
+        "is the only district without",
+        "a reported unemployment rate"
+      ],
+      "qualifiers": {
+        "year": 2024
+      },
+      "span": "It is the only district without a reported unemployment rate.",
+      "status": "supported",
+      "weight": 2,
+      "map_ids": [
+        "M3",
+        "M4",
+        "M19",
+        "M25",
+        "M26",
+        "M29"
+      ],
+      "addresses": [
+        "M3"
+      ]
+    },
+    {
+      "id": "T33",
+      "triple": [
+        "Cedar",
+        "is filled with",
+        "thin diagonal stripes"
+      ],
+      "qualifiers": {},
+      "span": "Thin diagonal stripes cover Cedar",
+      "status": "supported",
+      "weight": 1,
+      "map_ids": [
+        "M32"
+      ],
+      "addresses": []
+    },
+    {
+      "id": "T34",
+      "triple": [
+        "“No data”",
+        "appears above",
+        "the Cedar label"
+      ],
+      "qualifiers": {},
+      "span": "the words “No data” appear above its name",
+      "status": "contradicted",
+      "weight": 1,
+      "map_ids": [
+        "M33"
+      ],
+      "addresses": []
+    }
+  ],
+  "fluency": [
+    {
+      "span": "In 2024, Alder County’s western districts had higher unemployment rates than its eastern districts.",
+      "points": 0
+    },
+    {
+      "span": "The county is divided into six districts in two rows of three.",
+      "points": 0
+    },
+    {
+      "span": "White lines separate neighboring districts, while a dashed outline marks the county boundary.",
+      "points": 0
+    },
+    {
+      "span": "The north arrow above the legend points to the top of the page.",
+      "points": 0
+    },
+    {
+      "span": "The legend on the right groups rates into three bands, each four percentage points wide.",
+      "points": 0
+    },
+    {
+      "span": "The swatches progress from light teal at the top to dark teal as rates increase.",
+      "points": 0
+    },
+    {
+      "span": "Each band includes its lower limit and excludes its upper limit.",
+      "points": 0
+    },
+    {
+      "span": "A separate symbol at the bottom marks districts without data.",
+      "points": 0
+    },
+    {
+      "span": "Pine occupies the northwest corner of the county.",
+      "points": 0
+    },
+    {
+      "span": "Its unemployment rate was exactly 14%.",
+      "points": 0
+    },
+    {
+      "span": "Oak, directly south of Pine, falls in the 12% to under 16% band.",
+      "points": 0
+    },
+    {
+      "span": "These two districts share the darkest shade, and their names appear in black.",
+      "points": 0
+    },
+    {
+      "span": "In the northeast, Elm shares a boundary with Ash to its south.",
+      "points": 0
+    },
+    {
+      "span": "Both districts are pale teal, indicating rates from 4% to under 8%.",
+      "points": 0
+    },
+    {
+      "span": "The two rates were identical.",
+      "points": 0
+    },
+    {
+      "span": "Birch lies between Pine and Elm along the northern edge.",
+      "points": 0
+    },
+    {
+      "span": "Shown in medium teal, it is the only district in the 8% to under 12% band.",
+      "points": 0
+    },
+    {
+      "span": "Birch’s unemployment rate exceeded Elm’s by at least two percentage points.",
+      "points": 0
+    },
+    {
+      "span": "Cedar lies directly below Birch, between Oak and Ash.",
+      "points": 0
+    },
+    {
+      "span": "It is the only district without a reported unemployment rate.",
+      "points": 0
+    },
+    {
+      "span": "Thin diagonal stripes cover Cedar, and the words “No data” appear above its name.",
+      "points": 0
+    }
+  ],
+  "direct_one": false,
+  "review": false
+}

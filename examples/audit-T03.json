@@ -1,0 +1,64 @@
+{
+  "purpose": "Compare the summits of the Fell Range and identify the steep descent to Fox Pass.",
+  "map": [
+    {
+      "id": "M1",
+      "triple": ["Thorn Peak", "is higher than", "Kite Hill"],
+      "qualifiers": {"range": "Fell Range", "Thorn Peak": "684 m", "Kite Hill": "524 m"},
+      "anchor": "Fell Range title and elevations beside the two summit triangles",
+      "importance": "essential"
+    },
+    {
+      "id": "M2",
+      "triple": ["Thorn Peak", "descends steeply toward", "Fox Pass"],
+      "qualifiers": {"direction": "east", "summit": "684 m", "pass": "370 m"},
+      "anchor": "North arrow, Fox Pass spot height and closely spaced contours east of Thorn Peak compared with its west slope",
+      "importance": "essential"
+    },
+    {
+      "id": "M3",
+      "triple": ["Contour interval", "is", "50 m"],
+      "qualifiers": {},
+      "anchor": "Elevation legend above the scale bar reads Contour interval 50 m",
+      "importance": "context"
+    }
+  ],
+  "text": [
+    {
+      "id": "T1",
+      "triple": ["Thorn Peak", "is higher than", "Kite Hill"],
+      "qualifiers": {"range": "Fell Range"},
+      "span": "In the Fell Range, Thorn Peak is higher than Kite Hill",
+      "status": "supported",
+      "map_ids": ["M1"],
+      "addresses": ["M1"],
+      "weight": 3
+    },
+    {
+      "id": "T2",
+      "triple": ["Thorn Peak", "descends steeply toward", "Fox Pass"],
+      "qualifiers": {"direction": "east"},
+      "span": "with a steep drop east to Fox Pass",
+      "status": "supported",
+      "map_ids": ["M2"],
+      "addresses": ["M2"],
+      "weight": 3
+    },
+    {
+      "id": "T3",
+      "triple": ["Contour interval", "is", "25 m"],
+      "qualifiers": {},
+      "span": "The contour interval is 25 m.",
+      "status": "contradicted",
+      "map_ids": ["M3"],
+      "addresses": [],
+      "weight": 2
+    }
+  ],
+  "fluency": [
+    {"span": "In the Fell Range, Thorn Peak is higher than Kite Hill, with a steep drop east to Fox Pass.", "points": 0},
+    {"span": "The contour interval is 25 m.", "points": 0}
+  ],
+  "direct_one": false,
+  "review": false
+}
