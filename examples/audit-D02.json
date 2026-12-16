@@ -1,0 +1,68 @@
+{
+  "purpose": "Compare 2024 unemployment rates across Alder County’s districts.",
+  "map": [
+    {
+      "id": "M1",
+      "triple": ["Alder County", "shows", "unemployment rate by district"],
+      "qualifiers": {"year": 2024, "unit": "percent"},
+      "anchor": "County title, subtitle and percentage legend",
+      "importance": "essential"
+    },
+    {
+      "id": "M2",
+      "triple": ["Western districts", "have higher unemployment rates than", "eastern districts"],
+      "qualifiers": {"year": 2024, "west": "12% to under 16%", "east": "4% to under 8%"},
+      "anchor": "North arrow, dark teal Pine and Oak, pale teal Elm and Ash, legend",
+      "importance": "essential"
+    },
+    {
+      "id": "M3",
+      "triple": ["Cedar", "has", "no unemployment rate data"],
+      "qualifiers": {"year": 2024},
+      "anchor": "Hatched Cedar district labeled No data",
+      "importance": "secondary"
+    },
+    {
+      "id": "M4",
+      "triple": ["Pine", "has unemployment rate in", "12% to under 16%"],
+      "qualifiers": {"year": 2024, "precision": "class only"},
+      "anchor": "Dark teal Pine and matching legend swatch",
+      "importance": "context"
+    }
+  ],
+  "text": [
+    {
+      "id": "T1",
+      "triple": ["Alder County’s western districts", "have higher unemployment rates than", "Alder County’s eastern districts"],
+      "qualifiers": {"year": 2024},
+      "span": "In 2024, Alder County’s western districts had higher unemployment rates than its eastern districts.",
+      "status": "supported",
+      "map_ids": ["M1", "M2"]
+    },
+    {
+      "id": "T2",
+      "triple": ["Cedar", "has", "no unemployment rate data"],
+      "qualifiers": {"year": 2024},
+      "span": "Cedar has no data.",
+      "status": "supported",
+      "map_ids": ["M3"]
+    },
+    {
+      "id": "T3",
+      "triple": ["Pine", "has unemployment rate", "14%"],
+      "qualifiers": {"year": 2024, "precision": "exact"},
+      "span": "Pine’s rate was exactly 14%.",
+      "status": "unsupported",
+      "map_ids": ["M4"]
+    }
+  ],
+  "errors": [
+    {"text_ids": ["T3"], "kind": "unsupported exact district rate", "points": 2}
+  ],
+  "omitted_map_ids": [],
+  "C": 0,
+  "F": 0,
+  "fluency_spans": [],
+  "direct_one": false,
+  "review": false
+}
